@@ -15,7 +15,7 @@
  const preferred=['skladic','fubgun','zizaran','poebota','dr3adful','madarapoe','jungroan','mistercop','kondyss','lowepe'];
  const nicks={magefist:'магeфист магефист мейджфист мейдж фист',mathilification:'матил матхил',jorgenpoe:'йорген джорген',aer0:'аэро аэрo',unclejay69:'анклджей анкл джей',forefinger404:'форфингер',asmodeusclips:'асмодеус',poebota:'поебота пое бота батон',fubgun:'фубган фубгун фабган фабгун',jungroan:'джангроан жангроан джангроуан',skladic:'складик',mistercop:'мистер коп мистеркоп коп',kingpinuwu:'кингпин',ronarray:'ронаррей',mordarim:'мордарим',zizaran:'зизаран зиз',madarapoe:'мадара',spicysushi:'спайси суши спайсисуши',ruetoo:'руету руэто руиту',cardiff:'кардифф кардиф',coldvision:'колдвижн колдвизион',dr3adful:'дредфул дредфулл dreadful',lowepe:'ловепе',kondyss:'кондис кондыс'};
  const terms={Duelist:'дуалист дуэлянт дуэлист дуелист',Shadow:'шадоу',Ranger:'рейнджер охотница с луком',Huntress:'huntress охотница амазонка',Knight:'рыцарь',Infiltrator:'инфильтратор',Assassin:'ассасин',Deadeye:'снайпер',Witch:'ведьма',Druid:'друид',Warrior:'вар воин',Mercenary:'наемник',Monk:'монах',Sorceress:'сорка',Ловушки:'траппер трапер трапы ловушки ловушками trap trapper traps',Мечи:'мечник мечами sword swords','Миньоны':'миньонщик приспешники summoner minions',Cyclone:'циклон вихрь',Тотемы:'тотемщик totems'};
- const stateDefault={tab:'catalog',q:'',lang:[],topic:'',cls:'',spec:'',arch:'',role:'',trust:'',exile:false,play:false,fav:false,sort:'default',group:'none',mapMode:'start',mapClass:'',mapAxis:'class'};
+ const stateDefault={tab:'catalog',build:'',buildClass:'',buildSpec:'',buildQ:'',buildSort:'',act1:false,ownStart:false,ownTest:false,q:'',lang:[],topic:'',cls:'',spec:'',arch:'',role:'',trust:'',exile:false,play:false,fav:false,sort:'default',group:'none',mapMode:'start',mapClass:'',mapAxis:'class'};
  const empty=()=>({...stateDefault,lang:[]});
  const escape=s=>String(s??'').replace(/[&<>"']/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
  const norm=s=>String(s??'').toLowerCase().replaceAll('ё','е').normalize('NFKC');
@@ -27,10 +27,10 @@
  try{const list=JSON.parse(localStorage.getItem(favoriteKey)||'[]');if(Array.isArray(list))saved=new Set(list.filter(x=>typeof x==='string'))}catch{}
  function readURL(){
   const params=new URLSearchParams(location.search),s=empty();
-  for(const k of ['q','topic','arch','cls','spec','trust','role','sort','group','mapMode','mapClass','mapAxis','tab'])if(params.has(k))s[k]=params.get(k);
+  for(const k of ['q','topic','arch','cls','spec','trust','role','sort','group','mapMode','mapClass','mapAxis','tab','build','buildClass','buildSpec','buildQ','buildSort'])if(params.has(k))s[k]=params.get(k);
   s.lang=(params.get('lang')||'').split(',').filter(k=>Object.hasOwn(languages,k));
-  for(const k of ['exile','play','fav'])s[k]=params.get(k)==='1';
-  if(!['catalog','map'].includes(s.tab))s.tab='catalog';
+  for(const k of ['exile','play','fav','act1','ownStart','ownTest'])s[k]=params.get(k)==='1';
+  if(!['catalog','map','starters'].includes(s.tab))s.tab='catalog';
   if(!Object.hasOwn(classes,s.cls))s.cls='';
   if(!Object.hasOwn(roles,s.role))s.role='';
   if(!Object.hasOwn(roles,s.mapMode))s.mapMode='start';
@@ -46,6 +46,8 @@
  function writeURL(method='replaceState',author=openId){
   const u=new URL(location.href);u.search='';
   for(const [k,v] of Object.entries(state)){
+   const buildField=k.startsWith('build')||['act1','ownStart','ownTest'].includes(k);
+   if(state.tab==='starters'&&k!=='tab'&&!buildField||state.tab!=='starters'&&buildField)continue;
    if(k==='lang'){if(v.length)u.searchParams.set(k,v.join(','));continue}
    if(v!==stateDefault[k]&&v!=='')u.searchParams.set(k,typeof v==='boolean'?'1':v);
   }
@@ -154,10 +156,12 @@
  }
  function render(){
   if(!ready)return;
-  const onMap=state.tab==='map';$('catalog').hidden=onMap;$('map').hidden=!onMap;
-  for(const [id,on] of [['nav-map',onMap],['nav-catalog',!onMap&&!state.fav]]){$(id).classList.toggle('on',on);$(id).setAttribute('aria-pressed',String(on))}
-  $('top-fav').setAttribute('aria-pressed',String(!onMap&&state.fav));$('fav-count').textContent=String(saved.size);
+  const onMap=state.tab==='map',onStarters=state.tab==='starters';
+  $('catalog').hidden=onMap||onStarters;$('map').hidden=!onMap;$('starters').hidden=!onStarters;
+  for(const [id,on] of [['nav-map',onMap],['nav-catalog',!onMap&&!onStarters&&!state.fav],['nav-starters',onStarters]]){$(id).classList.toggle('on',on);$(id).setAttribute('aria-pressed',String(on))}
+  $('top-fav').setAttribute('aria-pressed',String(!onMap&&!onStarters&&state.fav));$('fav-count').textContent=String(saved.size);
   $('catalog-title').textContent=state.fav?'Избранные авторы':'Каталог авторов';
+  if(onStarters){window.Starters.render(state);return}
   if(onMap){renderMap();return}
   syncControls();paintActive();renderCards();
  }
@@ -170,6 +174,7 @@
   else{el.removeAttribute('role');el.removeAttribute('aria-modal');document.body.style.overflow='';if(filterOpener?.isConnected)filterOpener.focus({preventScroll:true});filterOpener=null}
  }
  $('open-filters').onclick=()=>showFilters(true);['close-filters','apply-filters','filter-scrim'].forEach(id=>$(id).onclick=()=>showFilters(false));
+ $('nav-starters').onclick=()=>changeTab('starters');
  $('nav-map').onclick=()=>changeTab('map');$('nav-catalog').onclick=()=>changeTab('catalog');
  $('top-fav').onclick=()=>{if(state.tab==='catalog'&&state.fav)state.fav=false;else state={...empty(),fav:true,sort:state.sort};state.tab='catalog';commit('pushState')};
  $('reset').onclick=clearFilters;$('to-top').onclick=()=>window.scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'});
@@ -199,7 +204,7 @@
    return;
   }
   if(e.key==='/'&&!e.metaKey&&!e.ctrlKey&&!e.altKey&&!openId&&!['INPUT','SELECT','TEXTAREA'].includes(e.target.tagName)){
-   e.preventDefault();if(state.tab!=='catalog')changeTab('catalog');$('q').focus();
+   e.preventDefault();if(state.tab==='starters'){window.Starters.focusSearch();return}if(state.tab!=='catalog')changeTab('catalog');$('q').focus();
   }
  });
  matchMedia('(min-width:851px)').addEventListener('change',()=>{if($('filters').classList.contains('is-open'))showFilters(false)});
@@ -212,6 +217,9 @@
    creators.forEach((c,i)=>{c.order=i;c.searchable=searchText(c)});
    const ps=creators.filter(c=>c.original.prerelease_hands_on_poe2_1_0.status==='yes').length,ec=creators.filter(c=>c.original.exilecon_2026_auckland.status==='yes').length;
    $('hero-stats').innerHTML='<span><strong>'+creators.length+'</strong> '+plural(creators.length,'автор','автора','авторов')+'</span><span><strong>'+ps+'</strong> на плейтестах</span><span><strong>'+ec+'</strong> на ExileCon</span>';
+   window.Starters.init($('starters'),data.starters||[],creators,classes,(patch,method='replaceState')=>{
+    Object.assign(state,patch);writeURL(method);
+   });
    controls();readURL();ready=true;render();const id=new URLSearchParams(location.search).get('author');if(id)openAuthor(id,false);
   }catch(e){$('cards').innerHTML='<div class="empty"><h3>Справочник не загрузился</h3><p>Попробуй обновить страницу.</p><button type="button" id="again">Обновить</button></div>';$('again').onclick=()=>location.reload()}
  }

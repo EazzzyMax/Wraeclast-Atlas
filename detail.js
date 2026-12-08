@@ -138,6 +138,14 @@
       }
       frag.append(box);
     }
+    if(c.starterBuilds?.length){
+      const box=section('В каталоге стартеров'), list=el('ul','acd-evidence');
+      for(const build of c.starterBuilds){
+        const li=el('li'), a=el('a','',build.title);
+        a.href='?tab=starters&build='+encodeURIComponent(build.id);li.append(a);list.append(li);
+      }
+      box.append(list);frag.append(box);
+    }
     const events = section('Участие в событиях');
     events.append(eventRow('ExileCon 2026 · Окленд', o.exilecon_2026_auckland), eventRow('Предрелизный плейтест 1.0', o.prerelease_hands_on_poe2_1_0));
     frag.append(events);

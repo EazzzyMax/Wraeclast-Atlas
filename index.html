@@ -4,13 +4,13 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#211f1c">
 <title>Атлас стартеров — Path of Exile 2</title><meta name="description" content="Кого выбирают авторы к старту Path of Exile 2: классы, сборки, плейтесты и первоисточники.">
 <link rel="icon" href="brand.svg" type="image/svg+xml"><link rel="stylesheet" href="assets/fonts/fonts.css"><link rel="stylesheet" href="atlas.css"><link rel="stylesheet" href="detail.css"><link rel="stylesheet" href="opinions.css">
-<script defer src="detail.js"></script><script defer src="opinions.js"></script><script defer src="atlas.js"></script>
+<script defer src="detail.js"></script><script defer src="opinions.js"></script><link rel="stylesheet" href="starters.css"><script defer src="starters.js"></script><script defer src="atlas.js"></script>
 </head>
 <body>
 <a class="skip" href="#workspace">К каталогу</a>
 <header class="masthead"><div class="wrap mastinner">
 <a class="brand" href="./" aria-label="Wraeclast Atlas, главная"><img src="brand.svg" width="39" height="39" alt=""><span>Wraeclast <b>Atlas</b></span></a>
-<nav class="topnav" aria-label="Разделы"><button type="button" id="nav-catalog" class="nav-item on" aria-pressed="true">Каталог авторов</button><button type="button" id="nav-map" class="nav-item" aria-pressed="false">Карта мнений</button></nav>
+<nav class="topnav" aria-label="Разделы"><button type="button" id="nav-catalog" class="nav-item on" aria-pressed="true">Каталог авторов</button><button type="button" id="nav-map" class="nav-item" aria-pressed="false">Карта мнений</button><button type="button" id="nav-starters" class="nav-item" aria-pressed="false">Стартеры</button></nav>
 <button id="top-fav" type="button" class="saved" aria-pressed="false"><span data-icon="bookmark"></span><span>Избранное</span><b id="fav-count">0</b></button>
 </div></header>
 <section class="hero" aria-labelledby="title"><div class="heroart" aria-hidden="true"></div><div class="wrap hero-inner">
@@ -40,6 +40,7 @@
 <div class="toolbar-actions"><label class="compact-select"><span data-icon="sort"></span><select id="sort" aria-label="Сортировка"><option value="default">По умолчанию</option><option value="weight">По доверию</option><option value="alpha">По алфавиту</option><option value="sources">По числу ссылок</option></select></label><label class="compact-select"><span data-icon="group"></span><select id="group" aria-label="Группировка"><option value="none">Без групп</option><option value="topic">По теме канала</option><option value="language">По языку</option><option value="class">По классу</option><option value="role">По позиции</option><option value="arch">По архетипу</option></select></label></div></div>
 <div id="active-filters" class="active-filters"></div><div id="cards"><p class="loading" role="status">Загружаем справочник…</p></div></div></div>
 </section>
+<section id="starters" hidden aria-label="Каталог стартеров"></section>
 <section id="map" hidden aria-label="Карта мнений"></section>
 </main>
 <footer><div class="wrap"><span>Wraeclast Atlas</span><span>Path of Exile 2 <b>·</b> 1.0</span><button id="to-top" type="button">Наверх</button></div></footer>

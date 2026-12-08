@@ -10263,5 +10263,1853 @@
     "not_verified": "Автоматический запрос не дал однозначного ответа.",
     "not_found": "При автоматической проверке сервер вернул 404/410. Сверить свежую ссылку в первоисточнике.",
     "login": "Ссылка перенаправляет на вход."
-  }
+  },
+  "starters": [
+    {
+      "id": "cyclone-knight",
+      "title": "Cyclone + Worldcutter",
+      "cls": "Duelist",
+      "spec": "Knight",
+      "tags": [
+        "Мечи",
+        "Cyclone",
+        "Вихрь",
+        "Worldcutter"
+      ],
+      "intro": "Cyclone для зачистки, Echoing Strikes и Worldcutter для одиночных целей. В плане FGKorbyn21 Рыцарь использует Vaal Standard.",
+      "route": "До 22-го уровня используй Bloodied Blade и Charged Slash. Затем автор предлагает перейти на Cyclone, позже добавить Echoing Strikes и Worldcutter. Скорость передвижения и радиус особенно важны после перехода.",
+      "evidence": [
+        {
+          "author": "fgkorbyn21",
+          "kind": "start",
+          "text": "FGKorbyn21 объявил Cyclone своим стартером, в описании видео указал авторов предрелизных кадров.",
+          "url": "https://www.youtube.com/watch?v=GxKUuvERpsQ&t=62s",
+          "stage": "acts",
+          "fromAct1": false,
+          "patch": "1.0",
+          "date": "2026-12-07"
+        },
+        {
+          "author": "fgkorbyn21",
+          "kind": "guide",
+          "text": "Планер с первого уровня. Даны активные умения, этап перехода на Cyclone и комбинация против боссов.",
+          "url": "https://mobalytics.gg/poe-2/profile/fgkorbyn21/builds/1-0-cyclone-worldcutter-duelist-league-starter-full-guide-breakdown-wip",
+          "stage": "acts",
+          "fromAct1": true,
+          "patch": "1.0",
+          "date": "2026-12-08"
+        },
+        {
+          "author": "fgkorbyn21",
+          "kind": "guide",
+          "text": "Видео об источниках скорости и площади действия. Это две главные задачи при переходе на Cyclone.",
+          "url": "https://www.youtube.com/watch?v=GxKUuvERpsQ&t=281s",
+          "stage": "acts",
+          "fromAct1": false,
+          "patch": "1.0",
+          "date": "2026-12-07"
+        },
+        {
+          "author": "p4wnyhof",
+          "kind": "opinion",
+          "text": "Разбирает взаимодействие Cyclone с Vaal Standard на кадрах других игроков.",
+          "url": "https://www.youtube.com/watch?v=BMrqrLYV-bI&t=301s",
+          "stage": "unknown",
+          "fromAct1": false,
+          "patch": "1.0",
+          "scope": "Механика знамени Рыцаря",
+          "date": "2026-12-06",
+          "related": true
+        },
+        {
+          "author": "mordarim",
+          "kind": "opinion",
+          "text": "Mordarim сообщает об ошибке, удваивавшей урон Cyclone на демо, и сомневается в ранней зачистке после исправления.",
+          "url": "https://mobalytics.gg/poe-2/profile/mordarim/builds/duelist-knight-leveling-build-league-starter",
+          "stage": "acts",
+          "fromAct1": false,
+          "patch": "1.0",
+          "scope": "Ранний Cyclone",
+          "date": "2026-12-07",
+          "related": true,
+          "stance": "caution"
+        },
+        {
+          "author": "lowepe",
+          "kind": "opinion",
+          "text": "Lowepe хочет попробовать Cyclone позже: в начале кампании ему может не хватать скорости передвижения.",
+          "url": "https://mobalytics.gg/poe-2/profile/lowepe/builds/1-0-duelist-starter-build",
+          "stage": "acts",
+          "fromAct1": false,
+          "patch": "1.0",
+          "scope": "Ранний Cyclone",
+          "date": "2026-12-06",
+          "related": true,
+          "stance": "caution"
+        }
+      ]
+    },
+    {
+      "id": "charged-slash-knight",
+      "title": "Charged Slash + Worldcutter",
+      "cls": "Duelist",
+      "spec": "Knight",
+      "tags": [
+        "Мечи",
+        "Двуручный меч",
+        "Charged Slash",
+        "Worldcutter"
+      ],
+      "intro": "Двуручный меч и две кнопки на зачистке. Mordarim выбирает Рыцаря, для боссов планирует отдельную комбинацию с Worldcutter.",
+      "route": "С первого уровня Bloodied Blade вводит в Ready Stance, затем Charged Slash выпускает цепные снаряды. Позже автор добавляет Echoing Strikes и Worldcutter. Cyclone по его плану остаётся опцией.",
+      "evidence": [
+        {
+          "author": "mordarim",
+          "kind": "start",
+          "text": "Mordarim выбрал Knight в текущем плане. Страницу он подготовил до запуска на основе демо.",
+          "url": "https://mobalytics.gg/poe-2/profile/mordarim/builds/duelist-knight-leveling-build-league-starter",
+          "stage": "acts",
+          "fromAct1": false,
+          "patch": "1.0",
+          "date": "2026-12-07"
+        },
+        {
+          "author": "mordarim",
+          "kind": "guide",
+          "text": "План прокачки с первого уровня: на 1–21 Bloodied Blade и Charged Slash, затем знамя; указаны переход к Echoing Strikes и ротация Worldcutter на боссах.",
+          "url": "https://mobalytics.gg/poe-2/profile/mordarim/builds/duelist-knight-leveling-build-league-starter",
+          "stage": "acts",
+          "fromAct1": true,
+          "patch": "1.0",
+          "date": "2026-12-07"
+        },
+        {
+          "author": "p4wnyhof",
+          "kind": "opinion",
+          "text": "Разбор Charged Slash и его применения со стойками мечника.",
+          "url": "https://www.youtube.com/watch?v=QX2rSwbGJ6o&t=245s",
+          "stage": "unknown",
+          "fromAct1": false,
+          "patch": "1.0",
+          "scope": "Об умениях меча в целом",
+          "date": "2026-11-27",
+          "related": true
+        }
+      ]
+    },
+    {
+      "id": "blade-plunge-squire-knight",
+      "title": "Blade Plunge + Earthrend у оруженосца",
+      "cls": "Duelist",
+      "spec": "Knight",
+      "tags": [
+        "Мечи",
+        "Оруженосец",
+        "Blade Plunge",
+        "Earthrend"
+      ],
+      "intro": "Оруженосец применяет Earthrend, а Рыцарь взрывает созданные разломы через Blade Plunge. У двух авторов есть собственный геймплей.",
+      "route": "Показан вариант с уже открытым Squire в кампании. Старт с пляжа и момент перехода именно на эту комбинацию в проверенных материалах не расписаны.",
+      "evidence": [
+        {
+          "author": "dr3adful",
+          "kind": "test",
+          "text": "Собственная запись боёв за Рыцаря с оруженосцем в акте V.",
+          "url": "https://www.youtube.com/watch?v=OhLq_prsmn0",
+          "stage": "acts",
+          "fromAct1": false,
+          "patch": "1.0",
+          "date": "2026-12-04"
+        },
+        {
+          "author": "kondyss",
+          "kind": "test",
+          "text": "Собственная демонстрация той же связки: Earthrend поручен оруженосцу, игрок нажимает Blade Plunge.",
+          "url": "https://www.youtube.com/watch?v=-Zcoqb4Li0o&t=84s",
+          "stage": "acts",
+          "fromAct1": false,
+          "patch": "1.0",
+          "date": "2026-11-25"
+        },
+        {
+          "author": "p4wnyhof",
+          "kind": "opinion",
+          "text": "Объясняет, что передать оруженосцу. В описании дана ссылка на записи Dr3adful и Kondyss.",
+          "url": "https://www.youtube.com/watch?v=BMrqrLYV-bI&t=125s",
+          "stage": "acts",
+          "fromAct1": false,
+          "patch": "1.0",
+          "scope": "Разбор чужих записей",
+          "date": "2026-12-06",
+          "related": true
+        }
+      ]
+    },
+    {
+      "id": "strength-squire-knight",
+      "title": "Squire через силу и Brutus’ Lead Sprinkler",
+      "cls": "Duelist",
+      "spec": "Knight",
+      "tags": [
+        "Оруженосец",
+        "Миньоны",
+        "Сила",
+        "Brutus’ Lead Sprinkler"
+      ],
+      "intro": "Jorgen предлагает масштабировать урон оруженосца через силу и Brutus’ Lead Sprinkler; экипировку самого рыцаря направить в защиту.",
+      "route": "Для основной идеи нужна уникальная булава. У автора есть пример снаряжения и дерева; прогрессия до получения оружия и личный тест этой сборки в 1.0 пока не показаны.",
+      "evidence": [
+        {
+          "author": "jorgenpoe",
+          "kind": "theory",
+          "text": "Объясняет предполагаемое взаимодействие вещей оруженосца и силы. Демонстрация урона именно этой версии в 1.0 отсутствует.",
+          "url": "https://www.youtube.com/watch?v=BzOXX-3sjz0&t=470s",
+          "stage": "unknown",
+          "fromAct1": false,
+          "patch": "1.0",
+          "date": "2026-12-05"
+        },
+        {
+          "author": "jorgenpoe",
+          "kind": "guide",
+          "text": "Пример дерева и снаряжения персонажа к теории с оруженосцем.",
+          "url": "https://www.youtube.com/watch?v=BzOXX-3sjz0&t=755s",
+          "stage": "unknown",
+          "fromAct1": false,
+          "patch": "1.0",
+          "date": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "cyclone-duelist",
+      "title": "Cyclone на Дуэлисте",
+      "cls": "Duelist",
+      "spec": "",
+      "tags": [
+        "Мечи",
+        "Cyclone",
+        "Вихрь",
+        "Worldcutter",
+        "Master at Arms"
+      ],
+      "intro": "ronarray выбрал Cyclone с Worldcutter и склоняется к Master at Arms. YukiDNK выбрал Cyclone, но не зафиксировал подкласс. Окончательное восхождение открыто.",
+      "route": "У ronarray есть видео о зачистке и боссах во время прокачки. Подробная версия с первого уровня для этого варианта пока не подтверждена. Раннюю скорость и цену перехода стоит перепроверять по мере запуска.",
+      "evidence": [
+        {
+          "author": "ronarray",
+          "kind": "start",
+          "text": "Личный стартер — Дуэлист с Cyclone и Worldcutter. Из восхождений рассматривает Master at Arms в первую очередь, Knight оставляет запасным.",
+          "url": "https://www.youtube.com/watch?v=8dGMXubPfAo&t=661s",
+          "stage": "unknown",
+          "fromAct1": false,
+          "patch": "1.0",
+          "date": "2026-12-04"
+        },
+        {
+          "author": "ronarray",
+          "kind": "guide",
+          "text": "Видео о боях с боссами во время прокачки. Отдельные главы посвящены зарядам ярости и стойкам.",
+          "url": "https://www.youtube.com/watch?v=8dGMXubPfAo&t=285s",
+          "stage": "acts",
+          "fromAct1": false,
+          "patch": "1.0",
+          "date": "2026-12-04"
+        },
+        {
+          "author": "yukidnk",
+          "kind": "start",
+          "text": "После демо объявил личный старт на Дуэлисте с Cyclone. Восхождение не назвал.",
+          "url": "https://www.youtube.com/watch?v=LakCYkCNuKc&t=268s",
+          "stage": "unknown",
+          "fromAct1": false,
+          "patch": "1.0",
+          "date": "2026-11-23"
+        },
+        {
+          "author": "kondyss",
+          "kind": "test",
+          "text": "Лично показал Cyclone на предрелизном Дуэлисте. Это тест навыка, а не полной версии ronarray.",
+          "url": "https://www.youtube.com/watch?v=-Zcoqb4Li0o&t=606s",
+          "stage": "acts",
+          "fromAct1": false,
+          "patch": "1.0",
+          "scope": "Навык Cyclone",
+          "date": "2026-11-25",
+          "related": true
+        },
+        {
+          "author": "skladic",
+          "kind": "opinion",
+          "text": "В обзоре своего демо выделил отдельную главу о Вихре.",
+          "url": "https://www.youtube.com/watch?v=_QiCuDo7JR4&t=1132s",
+          "stage": "acts",
+          "fromAct1": false,
+          "patch": "1.0",
+          "scope": "Навык Cyclone",
+          "date": "2026-11-24",
+          "related": true
+        },
+        {
+          "author": "mordarim",
+          "kind": "opinion",
+          "text": "Mordarim сообщает об ошибке, удваивавшей урон Cyclone на демо, и сомневается в ранней зачистке после исправления.",
+          "url": "https://mobalytics.gg/poe-2/profile/mordarim/builds/duelist-knight-leveling-build-league-starter",
+          "stage": "acts",
+          "fromAct1": false,
+          "patch": "1.0",
+          "scope": "Ранний Cyclone",
+          "date": "2026-12-07",
+          "related": true,
+          "stance": "caution"
+        },
+        {
+          "author": "lowepe",
+          "kind": "opinion",
+          "text": "Lowepe хочет попробовать Cyclone позже: в начале кампании ему может не хватать скорости передвижения.",
+          "url": "https://mobalytics.gg/poe-2/profile/lowepe/builds/1-0-duelist-starter-build",
+          "stage": "acts",
+          "fromAct1": false,
+          "patch": "1.0",
+          "scope": "Ранний Cyclone",
+          "date": "2026-12-06",
+          "related": true,
+          "stance": "caution"
+        }
+      ]
+    },
+    {
+      "id": "charged-slash-duelist",
+      "title": "Charged Slash + Echoing Worldcutter",
+      "cls": "Duelist",
+      "spec": "",
+      "tags": [
+        "Мечи",
+        "Charged Slash",
+        "Echoing Strikes",
+        "Worldcutter"
+      ],
+      "intro": "Lowepe собирается проходить кампанию через Charged Slash и Sand Scour. К концу кампании планирует использовать Worldcutter против боссов. Восхождение не закрепил.",
+      "route": "С уровня 1 автор начинает Charged Slash. Sand Scour помогает перейти в Ready Stance. Затем в ротацию для единичной цели входят Blood Rage, Echoing Strikes и Worldcutter.",
+      "evidence": [
+        {
+          "author": "lowepe",
+          "kind": "start",
+          "text": "Lowepe называет это своим маршрутом на релизе. Выводы о кампании опираются на личное знакомство с классом на мероприятиях.",
+          "url": "https://mobalytics.gg/poe-2/profile/lowepe/builds/1-0-duelist-starter-build",
+          "stage": "acts",
+          "fromAct1": false,
+          "patch": "1.0",
+          "date": "2026-12-06"
+        },
+        {
+          "author": "lowepe",
+          "kind": "guide",
+          "text": "Немецкий планер начинает с первого уровня, объясняет зачистку и ротацию на одиночной цели.",
+          "url": "https://mobalytics.gg/poe-2/profile/lowepe/builds/1-0-duelist-starter-build",
+          "stage": "acts",
+          "fromAct1": true,
+          "patch": "1.0",
+          "date": "2026-12-06"
+        },
+        {
+          "author": "p4wnyhof",
+          "kind": "opinion",
+          "text": "Разбирает последовательность атаки для Worldcutter на боссах. В описании перечислены первоисточники кадров.",
+          "url": "https://www.youtube.com/watch?v=BMrqrLYV-bI&t=478s",
+          "stage": "bosses",
+          "fromAct1": false,
+          "patch": "1.0",
+          "scope": "Комбинация Worldcutter",
+          "date": "2026-12-06",
+          "related": true
+        },
+        {
+          "author": "kondyss",
+          "kind": "opinion",
+          "text": "Отдельная глава с демонстрацией Worldcutter. Она позволяет посмотреть удар, но не подтверждает полный маршрут Lowepe.",
+          "url": "https://www.youtube.com/watch?v=-Zcoqb4Li0o&t=318s",
+          "stage": "acts",
+          "fromAct1": false,
+          "patch": "1.0",
+          "scope": "Навык Worldcutter",
+          "date": "2026-11-25",
+          "related": true
+        }
+      ]
+    },
+    {
+      "id": "earthrend-infernal-step-duelist",
+      "title": "Earthrend + Blade Plunge → Infernal Step",
+      "cls": "Duelist",
+      "spec": "",
+      "tags": [
+        "Мечи",
+        "Earthrend",
+        "Blade Plunge",
+        "Infernal Step",
+        "Oro’s Sacrifice"
+      ],
+      "intro": "Ulfhednar выбрал Дуэлиста. Раннюю пару умений он планирует использовать самостоятельно, а позже перейти на умение уникального меча. Восхождение для этого маршрута пока открыто.",
+      "route": "До получения связки автор предлагает Sword Slash либо Bloodied Blade + Charged Slash. После этого Earthrend готовит взрыв для Blade Plunge. Поздний Infernal Step доступен с Oro’s Sacrifice; цена уникального меча на старте неизвестна.",
+      "evidence": [
+        {
+          "author": "ulfhednar",
+          "kind": "start",
+          "text": "Автор прямо назвал этот план своим стартером 1.0. Earthrend и Blade Plunge — основной предложенный путь; в гайде также есть альтернативы.",
+          "url": "https://mobalytics.gg/poe-2/profile/ulfhednar/builds/1-0-ulf-s-duelist-league-starter",
+          "stage": "acts",
+          "fromAct1": false,
+          "patch": "1.0",
+          "date": "2026-12-07"
+        },
+        {
+          "author": "ulfhednar",
+          "kind": "guide",
+          "text": "План с первых умений, включая временные варианты и замену на Oro’s Sacrifice в эндгейме.",
+          "url": "https://mobalytics.gg/poe-2/profile/ulfhednar/builds/1-0-ulf-s-duelist-league-starter",
+          "stage": "acts",
+          "fromAct1": true,
+          "patch": "1.0",
+          "date": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "id": "bleed-duelist",
+      "title": "Кровотечение на мечах",
+      "cls": "Duelist",
+      "spec": "",
+      "tags": [
+        "Мечи",
+        "Кровотечение",
+        "Perforate",
+        "Haemorrhage"
+      ],
+      "intro": "Dr3adful предложил маршрут прокачки через кровотечение после теста с белым оружием. Kondyss показал вариант с Perforate. Точное восхождение в этих материалах не закреплено.",
+      "route": "У Dr3adful есть отдельное видео о порядке прокачки и ещё одно с тестом урона. Perforate у Kondyss — один из вариантов развития. Данных о стоимости и боссах T15 у этих демонстраций нет.",
+      "evidence": [
+        {
+          "author": "dr3adful",
+          "kind": "guide",
+          "text": "Предрелизный маршрут прокачки через кровотечение. В описании есть переход к собственной записи игры.",
+          "url": "https://www.youtube.com/watch?v=s1OXhIJbkdk",
+          "stage": "acts",
+          "fromAct1": false,
+          "patch": "1.0",
+          "date": "2026-12-05"
+        },
+        {
+          "author": "dr3adful",
+          "kind": "test",
+          "text": "Тестирует урон от кровотечения на предрелизном Дуэлисте с белым оружием. В описании приводит Haemorrhage.",
+          "url": "https://www.youtube.com/watch?v=zPKOss-Kv0Q",
+          "stage": "acts",
+          "fromAct1": false,
+          "patch": "1.0",
+          "date": "2026-12-04"
+        },
+        {
+          "author": "kondyss",
+          "kind": "test",
+          "text": "Показывает Perforate и кровотечение в собственной демосессии.",
+          "url": "https://www.youtube.com/watch?v=-Zcoqb4Li0o&t=839s",
+          "stage": "acts",
+          "fromAct1": false,
+          "patch": "1.0",
+          "date": "2026-11-25"
+        },
+        {
+          "author": "p4wnyhof",
+          "kind": "opinion",
+          "text": "Сравнивает вариант с Perforate с другими стилями Дуэлиста по записям плейтестов.",
+          "url": "https://www.youtube.com/watch?v=BMrqrLYV-bI&t=564s",
+          "stage": "acts",
+          "fromAct1": false,
+          "patch": "1.0",
+          "scope": "Разбор чужих записей",
+          "date": "2026-12-06",
+          "related": true
+        }
+      ]
+    },
+    {
+      "id": "concussive-trap-infiltrator",
+      "title": "Concussive Trap",
+      "cls": "Shadow",
+      "spec": "Infiltrator",
+      "tags": [
+        "Ловушки",
+        "Оглушение"
+      ],
+      "intro": "Ловушки для прокачки по актам. Fubgun выбрал их, чтобы меньше зависеть от качества двух кинжалов.",
+      "route": "В акте I ищи добавленный урон к атакам. В ролике с 4:51 — начальная связка, с 7:35 — умения 14-го уровня и ротация на боссе. В акте II автор разбирает первое восхождение. Отдельный эндгейм-гайд в планере пока помечен WIP.",
+      "evidence": [
+        {
+          "author": "fubgun",
+          "kind": "start",
+          "text": "Выбор Concussive Trap для собственного старта. С 1:07 автор сравнивает затраты на оружие для ловушек и двух кинжалов.",
+          "url": "https://www.youtube.com/watch?v=LdZppajzllA&t=8s",
+          "stage": "acts",
+          "fromAct1": false,
+          "patch": "1.0",
+          "date": "2026-12-07"
+        },
+        {
+          "author": "fubgun",
+          "kind": "guide",
+          "text": "Маршрут Shadow Trapper, включая снаряжение и приоритет урона в первом акте. Автор будет дополнять камни и базы.",
+          "url": "https://mobalytics.gg/poe-2/builds/shadow-league-starter-leveling-guide",
+          "stage": "acts",
+          "fromAct1": true,
+          "patch": "1.0",
+          "date": "2026-12-08"
+        },
+        {
+          "author": "fubgun",
+          "kind": "guide",
+          "text": "Акт I, стартовые умения и поддержки. С 7:35 — ротация против боссов, с 9:13 — Expert Planning.",
+          "url": "https://www.youtube.com/watch?v=LdZppajzllA&t=291s",
+          "stage": "acts",
+          "fromAct1": true,
+          "patch": "1.0",
+          "date": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "id": "freezing-trap-infiltrator",
+      "title": "Freezing Trap + Impale",
+      "cls": "Shadow",
+      "spec": "Infiltrator",
+      "tags": [
+        "Ловушки",
+        "Холод",
+        "Пронзание"
+      ],
+      "intro": "Холодные ловушки с Impale. Для кампании aer0 предлагает автоматические срабатывания, а на картах планирует управлять сборкой одной кнопкой.",
+      "route": "План прокачки в видео начинается с 1:07, ранние боссы — с 4:00, набор камней — с 5:33. Для автоматических срабатываний есть отдельная глава с 13:21. Уровень и снаряжение для каждого перехода стоит сверять с обновлениями автора.",
+      "evidence": [
+        {
+          "author": "aer0",
+          "kind": "start",
+          "text": "Назвал Freezing Trap Infiltrator своим стартером. В 6:52 объясняет выбор восхождения.",
+          "url": "https://www.youtube.com/watch?v=gye4ijj079o",
+          "stage": "unknown",
+          "fromAct1": false,
+          "patch": "1.0",
+          "date": "2026-12-05"
+        },
+        {
+          "author": "aer0",
+          "kind": "guide",
+          "text": "План кампании и ранних боссов. Предложенная ротация для эндгейма разобрана отдельно.",
+          "url": "https://www.youtube.com/watch?v=gye4ijj079o&t=67s",
+          "stage": "acts",
+          "fromAct1": false,
+          "patch": "1.0",
+          "date": "2026-12-05"
+        },
+        {
+          "author": "aer0",
+          "kind": "theory",
+          "text": "Однокнопочная версия для эндгейма. Демонстрации зачистки карт на релизном персонаже в этом материале нет.",
+          "url": "https://www.youtube.com/watch?v=gye4ijj079o&t=717s",
+          "stage": "maps",
+          "fromAct1": false,
+          "patch": "1.0",
+          "date": "2026-12-05"
+        },
+        {
+          "author": "aer0",
+          "kind": "opinion",
+          "text": "Автор играл за Shadow с ловушками в акте V в Лос-Анджелесе. Эта сессия дала идеи для стартера; подтверждения полной конфигурации Infiltrator в демо нет.",
+          "url": "https://www.youtube.com/watch?v=-4CYjvrFOz4",
+          "stage": "acts",
+          "fromAct1": false,
+          "patch": "1.0",
+          "scope": "О ловушках Shadow в демо",
+          "date": "2026-12-04",
+          "related": true
+        }
+      ]
+    },
+    {
+      "id": "shrapnel-trap-infiltrator",
+      "title": "Shrapnel Trap + Impale",
+      "cls": "Shadow",
+      "spec": "Infiltrator",
+      "tags": [
+        "Ловушки",
+        "Пронзание"
+      ],
+      "intro": "KingPinUwU выбрал ловушку и рассматривает Infiltrator первым из трёх восхождений. Для сравнения в том же видео есть Deadeye и Amazon.",
+      "route": "Начать стоит с разбора механики извлечения Impale в 6:46. Автор приводит плюсы и ограничения варианта с невидимостью. Полного маршрута по квестам первого акта в источниках этой версии нет.",
+      "evidence": [
+        {
+          "author": "kingpinuwu",
+          "kind": "theory",
+          "text": "Shrapnel Trap через Impale — план автора на старт. Выбор именно Infiltrator оставался открытым, поэтому эта версия помечена как теория.",
+          "url": "https://www.youtube.com/watch?v=5-3XikFEpPw&t=9s",
+          "stage": "unknown",
+          "fromAct1": false,
+          "patch": "1.0",
+          "date": "2026-12-07"
+        },
+        {
+          "author": "kingpinuwu",
+          "kind": "guide",
+          "text": "Разбор извлечения Impale. C 9:00 — сравнение восхождений для той же ловушки.",
+          "url": "https://www.youtube.com/watch?v=5-3XikFEpPw&t=406s",
+          "stage": "unknown",
+          "fromAct1": false,
+          "patch": "1.0",
+          "date": "2026-12-07"
+        },
+        {
+          "author": "kingpinuwu",
+          "kind": "opinion",
+          "text": "Плюсы и минусы идеи: ожидаемый урон зависит от того, как будут перекрываться попадания. Автор предупреждает, что расчёт предстоит проверить.",
+          "url": "https://www.youtube.com/watch?v=5-3XikFEpPw&t=853s",
+          "stage": "unknown",
+          "fromAct1": false,
+          "patch": "1.0",
+          "date": "2026-12-07",
+          "stance": "caution"
+        }
+      ]
+    },
+    {
+      "id": "eclipse-assassin",
+      "title": "Eclipse и Blade of Night",
+      "cls": "Shadow",
+      "spec": "Assassin",
+      "tags": [
+        "Кинжалы",
+        "Eclipse",
+        "Darkness",
+        "Тени"
+      ],
+      "intro": "Два кинжала, Darkness и призыв теней. Для пачек автор чередует Shroud и Blade of Night, затем добавляет Shadow Extraction и Shadow Assault.",
+      "route": "В начале взять Viper Strike и Ethereal Knives. В Red Vale получить Blade of Night. У босса войти в Shroud, набрать Impale двумя бросками кинжалов, затем применить Viper Strike и Blade of Night. В письменном гайде отдельно разобраны акты I, II–IV и V–VI.",
+      "evidence": [
+        {
+          "author": "lazyexile",
+          "kind": "start",
+          "text": "Финальный выбор Assassin с двумя кинжалами после выхода патчноутов.",
+          "url": "https://www.youtube.com/watch?v=QeCdH1-1i9c",
+          "stage": "unknown",
+          "fromAct1": false,
+          "patch": "1.0"
+        },
+        {
+          "author": "lazyexile",
+          "kind": "guide",
+          "text": "С первого уровня: порядок камней по локациям, ротации на пачках и одиночной цели, три варианта для кампании. Из минусов автор выделяет необходимость обновлять оба кинжала.",
+          "url": "https://mobalytics.gg/poe-2/builds/lazy-exile-shadow-eclipse-assassin-league-starter",
+          "stage": "acts",
+          "fromAct1": true,
+          "patch": "1.0"
+        },
+        {
+          "author": "lazyexile",
+          "kind": "theory",
+          "text": "Первоначальный разбор взаимодействия Eclipse и теней до финального гайда.",
+          "url": "https://www.youtube.com/watch?v=z4gVkM42IRA",
+          "stage": "unknown",
+          "fromAct1": false,
+          "patch": "1.0"
+        }
+      ]
+    },
+    {
+      "id": "viper-impale-assassin",
+      "title": "Viper Strike + Shrapnel Trap",
+      "cls": "Shadow",
+      "spec": "Assassin",
+      "tags": [
+        "Кинжалы",
+        "Ловушки",
+        "Яд",
+        "Пронзание"
+      ],
+      "intro": "Shrapnel Trap накладывает Impale, Viper Strike извлекает его и накладывает яд. На боссе нужно подготовить цель перед ударом.",
+      "route": "В акте I начать с Shroud и Shrapnel Trap. Далее возможны Freezing Trap у Ренли и Viper Strike в Clearfell либо Viper Strike у Ренли и Ethereal Knives в Clearfell. Scorpius оставляет обе ротации в своём планере.",
+      "evidence": [
+        {
+          "author": "scorpiusofficial",
+          "kind": "start",
+          "text": "В разборе патчноутов называет Shadow Assassin своим стартером. Конкретные умения и альтернативы перечисляет в письменном гайде.",
+          "url": "https://www.youtube.com/watch?v=N2YlFTcGpK0",
+          "stage": "unknown",
+          "fromAct1": false,
+          "patch": "1.0"
+        },
+        {
+          "author": "scorpiusofficial",
+          "kind": "guide",
+          "text": "Две стартовые ротации, выбор камней и поддержек. Автор ожидает мобильность и сильную зачистку, предупреждает о сложности управления и подготовке на боссах.",
+          "url": "https://mobalytics.gg/poe-2/profile/scorpius/builds/ultimate-shadow-league-starter-guide",
+          "stage": "acts",
+          "fromAct1": true,
+          "patch": "1.0",
+          "date": "2026-12-08"
+        },
+        {
+          "author": "spicysushi",
+          "kind": "opinion",
+          "text": "В опытах с Assassin накопление яда добавляло подготовку к извлечению Impale. Sushi сравнивает гибрид с чистым физическим вариантом. В его тесте набор умений отличался от плана Scorpius.",
+          "url": "https://www.youtube.com/watch?v=Lbzr9TMSWvg&t=354s",
+          "stage": "acts",
+          "fromAct1": false,
+          "patch": "1.0",
+          "scope": "О сочетании яда и Impale у Assassin",
+          "related": true,
+          "stance": "caution"
+        },
+        {
+          "author": "jungroan",
+          "kind": "opinion",
+          "text": "Обсуждает кинжальные умения после плейтеста. Его смущает задержка урона Viper Strike в начале кампании.",
+          "url": "https://www.youtube.com/watch?v=kejQ4LlZ23U&t=500s",
+          "stage": "acts",
+          "fromAct1": false,
+          "patch": "1.0",
+          "scope": "О Viper Strike в целом",
+          "date": "2026-12-04",
+          "related": true,
+          "stance": "caution"
+        }
+      ]
+    },
+    {
+      "id": "viper-contagion-shadow",
+      "title": "Viper Strike + Contagion",
+      "cls": "Shadow",
+      "spec": "",
+      "tags": [
+        "Кинжалы",
+        "Яд",
+        "Contagion"
+      ],
+      "intro": "Ядовитый удар кинжалом и распространение ядов через Contagion. DarthMicrotransaction выбрал связку до патчноутов и оставил восхождение открытым.",
+      "route": "Идея автора — нанести яд Viper Strike и распространить его с павшей цели через Contagion. Патч 1.0 ограничил перенос: каждый отдельный яд переходит к одному соседу. Готовой последовательности квестов для этой версии автор пока не показал.",
+      "evidence": [
+        {
+          "author": "darthmicrotransaction",
+          "kind": "start",
+          "text": "После показа Shadow от ZiggyD выбрал Viper Strike и Contagion. Сравнивал Assassin и Infiltrator, окончательного выбора не зафиксировал.",
+          "url": "https://www.youtube.com/watch?v=t_Z1-w1cj5E",
+          "stage": "acts",
+          "fromAct1": false,
+          "patch": "1.0",
+          "date": "2026-12-06"
+        },
+        {
+          "author": "jungroan",
+          "kind": "opinion",
+          "text": "Сомневается в комфорте раннего Viper Strike из-за задержки урона. Связку Darth с Contagion отдельно не тестировал.",
+          "url": "https://www.youtube.com/watch?v=kejQ4LlZ23U&t=500s",
+          "stage": "acts",
+          "fromAct1": false,
+          "patch": "1.0",
+          "scope": "О Viper Strike в целом",
+          "date": "2026-12-04",
+          "related": true,
+          "stance": "caution"
+        }
+      ]
+    },
+    {
+      "id": "ambush-darkness-daggers",
+      "title": "Кинжалы через Darkness и Ambush",
+      "cls": "",
+      "spec": "",
+      "tags": [
+        "Кинжалы",
+        "Darkness",
+        "Ambush",
+        "Тени"
+      ],
+      "intro": "Forefinger404 объявил старт на кинжалах и разобрал взаимодействие Darkness, теней и атак из засады. Свой класс и восхождение в этой заявке не закрепил.",
+      "route": "Начать с разбора камней первого акта в 1:18, поддержек в 3:13 и ротации в 4:10. Этот маршрут автор составил по кадрам ZiggyD. Полную позднюю конфигурацию ещё предстоит сверить с релизом.",
+      "evidence": [
+        {
+          "author": "forefinger404",
+          "kind": "start",
+          "text": "В предрелизном плане объясняет, почему хочет стартовать кинжалами и как взаимодействуют Darkness, тени и Ambush. С 6:42 — прокачка.",
+          "url": "https://www.youtube.com/watch?v=u9gVjQ7xj5Y&t=146s",
+          "stage": "acts",
+          "fromAct1": false,
+          "patch": "1.0",
+          "date": "2026-12-03"
+        },
+        {
+          "author": "forefinger404",
+          "kind": "guide",
+          "text": "Камни и поддержки первого акта по демонстрации ZiggyD. С 4:10 — порядок применения умений.",
+          "url": "https://www.youtube.com/watch?v=zZhK-kahzY8&t=78s",
+          "stage": "acts",
+          "fromAct1": true,
+          "patch": "1.0",
+          "date": "2026-12-05"
+        },
+        {
+          "author": "forefinger404",
+          "kind": "guide",
+          "text": "Упрощённая ротация для ранней версии плана.",
+          "url": "https://www.youtube.com/watch?v=u9gVjQ7xj5Y&t=1000s",
+          "stage": "acts",
+          "fromAct1": false,
+          "patch": "1.0",
+          "date": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "id": "repulsion-infiltrator",
+      "title": "Repulsion Autobomber",
+      "cls": "Shadow",
+      "spec": "Infiltrator",
+      "tags": [
+        "Автобомбер",
+        "Repulsion"
+      ],
+      "intro": "UncleJay предлагает адаптацию Repulsion для автоматической зачистки на Infiltrator. На видео с прежним Oracle показан дорогой уже собранный персонаж.",
+      "route": "Путь от первого акта до включения Repulsion на Infiltrator в опубликованном материале не расписан. Перед переходом нужно подтвердить работу связки и требования к предметам.",
+      "evidence": [
+        {
+          "author": "unclejay69",
+          "kind": "theory",
+          "text": "Предлагает Infiltrator как основу автоматического урона. Отдельно упоминает вариант на Acolyte of Chayula.",
+          "url": "https://www.youtube.com/watch?v=znLgz3neW6Y",
+          "stage": "unknown",
+          "fromAct1": false,
+          "patch": "1.0",
+          "date": "2026-12-08"
+        },
+        {
+          "author": "unclejay69",
+          "kind": "opinion",
+          "text": "Архивная демонстрация Oracle с вложениями примерно 200 Divine. Даёт представление об управлении готовым персонажем.",
+          "url": "https://www.youtube.com/watch?v=s3snh7234_E",
+          "stage": "maps",
+          "fromAct1": false,
+          "patch": "архив",
+          "scope": "Другая сборка на Oracle",
+          "related": true
+        }
+      ]
+    },
+    {
+      "id": "ice-shot-deadeye",
+      "title": "Ice Shot",
+      "cls": "Ranger",
+      "spec": "Deadeye",
+      "tags": [
+        "Луки",
+        "Холод",
+        "Ice Shot",
+        "Snipe"
+      ],
+      "intro": "Ледяные стрелы для зачистки, Snipe для одиночной цели. Fubgun опубликовал отдельные гайды по кампании и эндгейму.",
+      "route": "В актах у Fubgun — Lightning Arrow и Lightning Rod. С уровня 31 можно перейти на Ice Shot и Snipe. Он указывает, когда обновлять лук.",
+      "evidence": [
+        {
+          "author": "fubgun",
+          "kind": "guide",
+          "text": "Прокачка от уровня 1 до 60+, камни и порядок покупки оружия.",
+          "url": "https://mobalytics.gg/poe-2/builds/ice-shot-deadeye-leveling-guide",
+          "stage": "acts",
+          "fromAct1": true,
+          "patch": "1.0"
+        },
+        {
+          "author": "fubgun",
+          "kind": "guide",
+          "text": "Экипировка на разных бюджетах и урон Snipe по боссам.",
+          "url": "https://mobalytics.gg/poe-2/builds/ice-shot-deadeye",
+          "stage": "maps",
+          "fromAct1": false,
+          "patch": "1.0"
+        },
+        {
+          "author": "thedivineledger",
+          "kind": "opinion",
+          "text": "Ставит на четвёртое место из десяти рассмотренных стартеров.",
+          "url": "https://www.youtube.com/watch?v=XEQRVq0Iz4g&t=254s",
+          "stage": "unknown",
+          "fromAct1": false,
+          "patch": "1.0",
+          "scope": "Прогноз после патчноутов по десяти стартерам 0.5.5"
+        },
+        {
+          "author": "thedivineledger",
+          "kind": "guide",
+          "text": "Памятка по уровням на основе маршрута Fubgun.",
+          "url": "https://claude.ai/artifact/1SdeG16d44iG7p9ppR21by",
+          "stage": "acts",
+          "fromAct1": false,
+          "patch": "1.0",
+          "scope": "Пересказ маршрута Fubgun",
+          "related": true
+        }
+      ]
+    },
+    {
+      "id": "spark-stormweaver",
+      "title": "Spark",
+      "cls": "Sorceress",
+      "spec": "Stormweaver",
+      "tags": [
+        "Заклинания",
+        "Молния",
+        "Spark"
+      ],
+      "intro": "animeprincess стартует с Spark. The Divine Ledger ставит сборку девятой из десяти в своём прогнозе.",
+      "route": "Spark доступен в первой зоне. В первом акте автор использует его рядом с Orb of Storms. В планере ещё встречаются разделы для старой кампании и критовой версии Comet.",
+      "evidence": [
+        {
+          "author": "animeprincess",
+          "kind": "start",
+          "text": "Выбирает Spark Stormweaver после патчноутов.",
+          "url": "https://www.youtube.com/watch?v=08EkW9JsQ5w&t=1082s",
+          "stage": "unknown",
+          "fromAct1": false,
+          "patch": "1.0"
+        },
+        {
+          "author": "animeprincess",
+          "kind": "guide",
+          "text": "Маршрут с первой зоны, камни, дерево и советы по экипировке.",
+          "url": "https://mobalytics.gg/poe-2/builds/animeprincess-stormweaver-sorc-league-starter",
+          "stage": "acts",
+          "fromAct1": true,
+          "patch": "1.0"
+        },
+        {
+          "author": "animeprincess",
+          "kind": "opinion",
+          "text": "Обсуждает изменения самого Spark и их влияние на сборку.",
+          "url": "https://www.youtube.com/watch?v=08EkW9JsQ5w&t=592s",
+          "stage": "unknown",
+          "fromAct1": false,
+          "patch": "1.0"
+        },
+        {
+          "author": "animeprincess",
+          "kind": "theory",
+          "text": "Для версии с Comet рассматривает Cast on Elemental Ailment.",
+          "url": "https://www.youtube.com/watch?v=08EkW9JsQ5w&t=286s",
+          "stage": "unknown",
+          "fromAct1": false,
+          "patch": "1.0",
+          "scope": "Вариант развития"
+        },
+        {
+          "author": "thedivineledger",
+          "kind": "opinion",
+          "text": "Считает Spark одним из пострадавших стартеров, девятое место из десяти.",
+          "url": "https://www.youtube.com/watch?v=XEQRVq0Iz4g&t=88s",
+          "stage": "unknown",
+          "fromAct1": false,
+          "patch": "1.0",
+          "scope": "Прогноз после патчноутов по десяти стартерам 0.5.5",
+          "stance": "caution"
+        }
+      ]
+    },
+    {
+      "id": "plants-abyssal-lich",
+      "title": "Entangle + Thrashing Vines",
+      "cls": "Witch",
+      "spec": "Abyssal Lich",
+      "tags": [
+        "Растения",
+        "Заклинания",
+        "Entangle",
+        "Thrashing Vines"
+      ],
+      "intro": "DEADRABB1T ведёт Ведьму через обычного Lich. До Abyssal Lich персонаж доходит после Кулемака.",
+      "route": "У автора есть этапы с первого уровня. Растения развиваются вместе с персонажем, смена восхождения происходит позднее.",
+      "evidence": [
+        {
+          "author": "deadr4bb1t",
+          "kind": "guide",
+          "text": "Снаряжение, активные умения и дерево с первого акта до эндгейма.",
+          "url": "https://mobalytics.gg/poe-2/builds/plants-lich-deadrabb1t",
+          "stage": "acts",
+          "fromAct1": true,
+          "patch": "1.0"
+        },
+        {
+          "author": "deadr4bb1t",
+          "kind": "test",
+          "text": "В предрелизной кампании проверял растения. Финальную версию Abyssal Lich этим тестом не демонстрировал.",
+          "url": "https://www.youtube.com/watch?v=70OusrZO4wc",
+          "stage": "acts",
+          "fromAct1": false,
+          "patch": "1.0",
+          "scope": "Механика растений на Witch",
+          "related": true
+        },
+        {
+          "author": "deadr4bb1t",
+          "kind": "opinion",
+          "text": "Один из двух маршрутов, предложенных для старта за Witch.",
+          "url": "https://www.youtube.com/watch?v=gp1Mw5Gdass&t=611s",
+          "stage": "acts",
+          "fromAct1": false,
+          "patch": "1.0"
+        },
+        {
+          "author": "kalltorak",
+          "kind": "opinion",
+          "text": "Сомневается в изменениях Abyssal Lich после патчноутов. Ролик касается восхождения в целом.",
+          "url": "https://www.youtube.com/watch?v=8AsWSduI9zk",
+          "stage": "unknown",
+          "fromAct1": false,
+          "patch": "1.0",
+          "related": true,
+          "scope": "Общие изменения восхождения",
+          "stance": "caution"
+        }
+      ]
+    },
+    {
+      "id": "ed-contagion-lich",
+      "title": "Essence Drain + Contagion",
+      "cls": "Witch",
+      "spec": "Lich",
+      "tags": [
+        "Хаос",
+        "Заклинания",
+        "Essence Drain",
+        "Contagion"
+      ],
+      "intro": "DEADRABB1T предлагает хаос-урон со временем для зачистки, отдельно разбирает урон по боссам на небольшом бюджете.",
+      "route": "В планере приведены камни с первого акта, включая ранние варианты для одиночной цели. Есть запись тренировочного прохождения первого акта.",
+      "evidence": [
+        {
+          "author": "deadr4bb1t",
+          "kind": "guide",
+          "text": "Планер с уровня 1 до эндгейма, бюджетная экипировка и приоритет камней.",
+          "url": "https://mobalytics.gg/poe-2/builds/chaos-dot-lich-starter-deadrabbit",
+          "stage": "acts",
+          "fromAct1": true,
+          "patch": "1.0"
+        },
+        {
+          "author": "deadr4bb1t",
+          "kind": "guide",
+          "text": "Запись тренировочного маршрута первого акта перед релизом.",
+          "url": "https://www.youtube.com/watch?v=iEK-9JL8Pfc",
+          "stage": "acts",
+          "fromAct1": true,
+          "patch": "1.0"
+        },
+        {
+          "author": "deadr4bb1t",
+          "kind": "test",
+          "text": "Автор показывает работу ED и Contagion в предрелизной кампании.",
+          "url": "https://www.youtube.com/watch?v=wS8VLcM9rFM",
+          "stage": "acts",
+          "fromAct1": false,
+          "patch": "1.0",
+          "scope": "Демо навыков на Witch",
+          "related": true
+        },
+        {
+          "author": "deadr4bb1t",
+          "kind": "opinion",
+          "text": "Сравнивает этот вариант и растения при выборе Witch.",
+          "url": "https://www.youtube.com/watch?v=gp1Mw5Gdass&t=611s",
+          "stage": "acts",
+          "fromAct1": false,
+          "patch": "1.0"
+        }
+      ]
+    },
+    {
+      "id": "plants-oracle",
+      "title": "Entangle + Thrashing Vines",
+      "cls": "Druid",
+      "spec": "Oracle",
+      "tags": [
+        "Растения",
+        "Заклинания",
+        "Entangle",
+        "Thrashing Vines"
+      ],
+      "intro": "Гайд DEADRABB1T по растениям на Oracle. Урон поблизости от лоз усиливает Thunderstorm.",
+      "route": "В первом акте автор зачищает через Entangle и Contagion, для одиночной цели берёт Volcano до появления Bonestorm. В гайде отмечен расход маны.",
+      "evidence": [
+        {
+          "author": "deadr4bb1t",
+          "kind": "guide",
+          "text": "Дерево и умения с первого уровня, включая ротации на зачистке и боссах.",
+          "url": "https://mobalytics.gg/poe-2/builds/deadrabbit-spellcaster-druid",
+          "stage": "acts",
+          "fromAct1": true,
+          "patch": "1.0"
+        },
+        {
+          "author": "thedivineledger",
+          "kind": "opinion",
+          "text": "Ставит вариант через Entangle на пятое место среди десяти.",
+          "url": "https://www.youtube.com/watch?v=XEQRVq0Iz4g&t=220s",
+          "stage": "unknown",
+          "fromAct1": false,
+          "patch": "1.0",
+          "scope": "Прогноз после патчноутов по десяти стартерам 0.5.5"
+        }
+      ]
+    },
+    {
+      "id": "plants-infernalist",
+      "title": "Растения",
+      "cls": "Witch",
+      "spec": "Infernalist",
+      "tags": [
+        "Растения",
+        "Заклинания"
+      ],
+      "intro": "mas0ny1 выбирает Infernalist с растениями. Опубликовал расчёты затрат и усиления урона.",
+      "route": "Вариант ранней прогрессии начинается в ролике с 19:23. Расчёты до старта лиги доступны на доске и в таблице.",
+      "evidence": [
+        {
+          "author": "mas0ny11",
+          "kind": "start",
+          "text": "Подтверждает свой план и объясняет выбор умений.",
+          "url": "https://www.youtube.com/watch?v=FaZXiQHC7YQ&t=231s",
+          "stage": "unknown",
+          "fromAct1": false,
+          "patch": "1.0"
+        },
+        {
+          "author": "mas0ny11",
+          "kind": "guide",
+          "text": "Рассказывает о прокачке и первых улучшениях для этого персонажа.",
+          "url": "https://www.youtube.com/watch?v=FaZXiQHC7YQ&t=1163s",
+          "stage": "acts",
+          "fromAct1": false,
+          "patch": "1.0"
+        },
+        {
+          "author": "mas0ny11",
+          "kind": "theory",
+          "text": "Доска механик и расчётов для Plants Infernalist.",
+          "url": "https://www.tldraw.com/f/t2Wt0wsXuY4bWtjiHhyCu?d=v-509.-5600.7501.4150.page",
+          "stage": "unknown",
+          "fromAct1": false,
+          "patch": "1.0"
+        },
+        {
+          "author": "mas0ny11",
+          "kind": "theory",
+          "text": "Общая таблица автора с расчётами разных сборок.",
+          "url": "https://docs.google.com/spreadsheets/d/1NLvf1pbI5zaILctFZxr7GOebLRlQsLzS60ywxPKyqFo/edit?usp=sharing",
+          "stage": "unknown",
+          "fromAct1": false,
+          "patch": "1.0"
+        }
+      ]
+    },
+    {
+      "id": "minions-infernalist",
+      "title": "Приспешники",
+      "cls": "Witch",
+      "spec": "Infernalist",
+      "tags": [
+        "Миньоны",
+        "Demon Magus"
+      ],
+      "intro": "Nihilus_Ancients планирует старт с приспешниками и изучает Demon Magus. YukiDNK рекомендует Infernalist за простое управление.",
+      "route": "После патчноутов Nihilus пересматривает старую схему прокачки. Его прежний Wardbound + Reaver относится к 0.5.",
+      "evidence": [
+        {
+          "author": "nihilusancients",
+          "kind": "start",
+          "text": "После патчноутов разбирает, как меняются его миньоны и планы на старт.",
+          "url": "https://www.youtube.com/watch?v=IbtTK6v-yRQ",
+          "stage": "unknown",
+          "fromAct1": false,
+          "patch": "1.0"
+        },
+        {
+          "author": "yukidnk",
+          "kind": "opinion",
+          "text": "Советует Infernalist игрокам, которым удобнее управлять миньонами.",
+          "url": "https://www.youtube.com/watch?v=LakCYkCNuKc&t=246s",
+          "stage": "unknown",
+          "fromAct1": false,
+          "patch": "1.0"
+        },
+        {
+          "author": "yukidnk",
+          "kind": "test",
+          "text": "Описывает личную игру в демо за Infernalist в Токио.",
+          "url": "https://note.com/yukidnk/n/n0d328026bada",
+          "stage": "unknown",
+          "fromAct1": false,
+          "patch": "1.0",
+          "scope": "Демо восхождения, иная конфигурация",
+          "related": true
+        },
+        {
+          "author": "ghazzytv",
+          "kind": "opinion",
+          "text": "Разбирает опубликованные кадры Demon Magus и ссылается на оригинальное видео.",
+          "url": "https://www.youtube.com/watch?v=YJ4t_g1GcCw",
+          "stage": "unknown",
+          "fromAct1": false,
+          "patch": "1.0",
+          "scope": "Про приспешника",
+          "related": true
+        },
+        {
+          "author": "nihilusancients",
+          "kind": "guide",
+          "text": "Прежние миньоны Wardbound и Reaver, архивная экипировка.",
+          "url": "https://mobalytics.gg/poe-2/profile/cool-flower-gu3cqg/builds/1a5520a4-ce24-4f03-887e-d5e26669f27c",
+          "stage": "maps",
+          "fromAct1": false,
+          "patch": "0.5",
+          "scope": "Архив автора",
+          "related": true
+        }
+      ]
+    },
+    {
+      "id": "viper-contagion-chayula",
+      "title": "Viper Strike + Contagion",
+      "cls": "Monk",
+      "spec": "Acolyte of Chayula",
+      "tags": [
+        "Яд",
+        "Кинжалы",
+        "Viper Strike",
+        "Contagion"
+      ],
+      "intro": "KevlarPeterson планирует накладывать яд Viper Strike, усиливать его пламенем Чаюлы и распространять через Contagion.",
+      "route": "Обучение с посохом. В первом городе взять кинжал и вырезать Viper Strike, второй кинжал добавить по доступности. Планер от 8 декабря перечисляет следующие камни по тирам.",
+      "evidence": [
+        {
+          "author": "kevlarpeterson",
+          "kind": "guide",
+          "text": "Туториал, первый город, переход на кинжалы и очередь камней.",
+          "url": "https://mobalytics.gg/poe-2/builds/viper-strike-contagion-chayula-kevlar-peterson",
+          "stage": "acts",
+          "fromAct1": true,
+          "patch": "1.0",
+          "date": "2026-12-08"
+        },
+        {
+          "author": "kevlarpeterson",
+          "kind": "start",
+          "text": "Выбрал монаха с кинжалами. Демонстрационные кадры в ролике взяты у других авторов.",
+          "url": "https://www.youtube.com/watch?v=cy-_lNIS_nQ",
+          "stage": "unknown",
+          "fromAct1": false,
+          "patch": "1.0"
+        }
+      ]
+    },
+    {
+      "id": "awt-shaman",
+      "title": "Ancestral Warrior Totem",
+      "cls": "Druid",
+      "spec": "Shaman",
+      "tags": [
+        "Тотемы",
+        "Ancestral Warrior Totem",
+        "Shockwave Totem"
+      ],
+      "intro": "POEGuy возвращается к Ancestral Warrior Totem на Шамане. Раннюю версию дорабатывает отдельно от дорогой сборки для карт.",
+      "route": "8 декабря автор разбирал кампанию после патчноутов. Письменный гайд по Rage Totems показывает позднюю экипировку предыдущей лиги.",
+      "evidence": [
+        {
+          "author": "poeguy",
+          "kind": "start",
+          "text": "Объявление стартера и объяснение, почему выбрал тотемы.",
+          "url": "https://www.youtube.com/watch?v=8j7DVYFAq_g",
+          "stage": "unknown",
+          "fromAct1": false,
+          "patch": "1.0",
+          "date": "2026-11-30"
+        },
+        {
+          "author": "poeguy",
+          "kind": "opinion",
+          "text": "Эфир о подготовке и прокачке AWT после патчноутов.",
+          "url": "https://www.youtube.com/watch?v=-Ms_-07czLY",
+          "stage": "acts",
+          "fromAct1": false,
+          "patch": "1.0",
+          "date": "2026-12-08"
+        },
+        {
+          "author": "poeguy",
+          "kind": "guide",
+          "text": "Прежняя версия для развитого персонажа с дорогими предметами.",
+          "url": "https://www.poe-vault.com/poe2/druid/shaman/rage-totems-build-guide",
+          "stage": "maps",
+          "fromAct1": false,
+          "patch": "0.5"
+        }
+      ]
+    },
+    {
+      "id": "grenade-ballista-warbringer",
+      "title": "Grenade Ballista",
+      "cls": "Warrior",
+      "spec": "Warbringer",
+      "tags": [
+        "Тотемы",
+        "Гранаты",
+        "Баллисты"
+      ],
+      "intro": "POEGuy предлагает Воителя с баллистами как альтернативу своему Шаману.",
+      "route": "В анонсе 1.0 есть ссылка на письменную версию предыдущей лиги. Полный маршрут для шести актов в анонсе отсутствует.",
+      "evidence": [
+        {
+          "author": "poeguy",
+          "kind": "opinion",
+          "text": "В описании ролика предлагает второй стартер и обещает обновлять его.",
+          "url": "https://www.youtube.com/watch?v=8j7DVYFAq_g",
+          "stage": "unknown",
+          "fromAct1": false,
+          "patch": "1.0",
+          "date": "2026-11-30"
+        },
+        {
+          "author": "poeguy",
+          "kind": "guide",
+          "text": "Авторский гайд по экипировке и механике гранатных баллист.",
+          "url": "https://www.poe-vault.com/poe2/warrior/warbringer/totems-build-guide",
+          "stage": "unknown",
+          "fromAct1": false,
+          "patch": "0.5.5"
+        }
+      ]
+    },
+    {
+      "id": "fire-cyclone-smith",
+      "title": "Огненный Cyclone",
+      "cls": "Warrior",
+      "spec": "Smith of Kitava",
+      "tags": [
+        "Мечи",
+        "Огонь",
+        "Cyclone"
+      ],
+      "intro": "До патчноутов ColdVision называл огненный Cyclone главным кандидатом. Для развитого персонажа рассматривает Oro’s Sacrifice.",
+      "route": "Автор разбирает защиту и оружие, включая вариант с Oro’s Sacrifice. Отдельного маршрута с первого уровня в источнике нет.",
+      "evidence": [
+        {
+          "author": "coldvision",
+          "kind": "theory",
+          "text": "Почему хочет играть огненным Cyclone на Smith of Kitava.",
+          "url": "https://www.youtube.com/watch?v=asf2iTfidNc&t=492s",
+          "stage": "unknown",
+          "fromAct1": false,
+          "patch": "1.0"
+        },
+        {
+          "author": "coldvision",
+          "kind": "theory",
+          "text": "Глава об уникальном мече для развития сборки.",
+          "url": "https://www.youtube.com/watch?v=asf2iTfidNc&t=846s",
+          "stage": "maps",
+          "fromAct1": false,
+          "patch": "1.0"
+        }
+      ]
+    },
+    {
+      "id": "agnar-ignite-smith",
+      "title": "Agnar Blue Flame Ignite",
+      "cls": "Warrior",
+      "spec": "Smith of Kitava",
+      "tags": [
+        "Поджог",
+        "Огонь",
+        "Agnar"
+      ],
+      "intro": "Jorgen рассматривает защищённого Кузнеца Китавы с поджогом через Agnar. Опубликовано теоретическое дерево.",
+      "route": "Схема использует конкретные предметы. До их получения отдельная последовательность навыков в этих материалах не установлена.",
+      "evidence": [
+        {
+          "author": "jorgenpoe",
+          "kind": "theory",
+          "text": "Связки предметов и эффекты поджога с 6:44.",
+          "url": "https://www.youtube.com/watch?v=yojx8nv6o28&t=404s",
+          "stage": "unknown",
+          "fromAct1": false,
+          "patch": "1.0"
+        },
+        {
+          "author": "jorgenpoe",
+          "kind": "guide",
+          "text": "Предрелизное дерево и снаряжение для варианта с Agnar.",
+          "url": "https://mobalytics.gg/poe-2/profile/jorgen/builds/1-0-theory-build-agnar-blue-flame-smith-of-kitava",
+          "stage": "unknown",
+          "fromAct1": false,
+          "patch": "1.0"
+        }
+      ]
+    },
+    {
+      "id": "kelari-varashta",
+      "title": "Джинны Kelari",
+      "cls": "Sorceress",
+      "spec": "Disciple of Varashta",
+      "tags": [
+        "Миньоны",
+        "Джинны",
+        "Kelari"
+      ],
+      "intro": "На боссах версия CyclonDefinitiv использует Kelari’s Deception, на зачистке — Ruzhan’s Trap или Navira’s Fracturing.",
+      "route": "У автора есть полное тренировочное прохождение с первого уровня в 0.5.5. До восхождения играет временными умениями. К джиннам переходит в записи с 1:33:45.",
+      "evidence": [
+        {
+          "author": "cyclondefinitiv",
+          "kind": "opinion",
+          "text": "После патчноутов обсуждает жизнеспособность Varashta с sirgog.",
+          "url": "https://www.youtube.com/watch?v=VucjmdqbJw4&t=1254s",
+          "stage": "unknown",
+          "fromAct1": false,
+          "patch": "1.0"
+        },
+        {
+          "author": "thedivineledger",
+          "kind": "opinion",
+          "text": "Kelari на втором месте. Автор связывает это с усилением команд скелетов.",
+          "url": "https://www.youtube.com/watch?v=XEQRVq0Iz4g&t=309s",
+          "stage": "unknown",
+          "fromAct1": false,
+          "patch": "1.0",
+          "scope": "Прогноз после патчноутов по десяти стартерам 0.5.5",
+          "stance": "positive"
+        },
+        {
+          "author": "cyclondefinitiv",
+          "kind": "test",
+          "text": "Тренировка с уровня 1 до карт в прежней кампании. С 0:43 — умения до восхождения.",
+          "url": "https://www.youtube.com/watch?v=7oH8KUeO-n4&t=43s",
+          "stage": "acts",
+          "fromAct1": false,
+          "patch": "0.5.5",
+          "scope": "Тренировка в прежней версии",
+          "related": true
+        },
+        {
+          "author": "cyclondefinitiv",
+          "kind": "guide",
+          "text": "Три бюджета и варианты джиннов для зачистки и боссов.",
+          "url": "https://mobalytics.gg/poe-2/builds/definitiv-guide-to-varashta-sorceress-the-perfect-allrounder",
+          "stage": "maps",
+          "fromAct1": false,
+          "patch": "0.5.5"
+        }
+      ]
+    },
+    {
+      "id": "oil-flameblast-gemling",
+      "title": "Oil Grenade + Flameblast",
+      "cls": "Mercenary",
+      "spec": "Gemling Legionnaire",
+      "tags": [
+        "Гранаты",
+        "Заклинания",
+        "Огонь"
+      ],
+      "intro": "The Divine Ledger ставит сочетание масла и Flameblast на первое место среди рассмотренных стартов прошлой лиги.",
+      "route": "Это предрелизная оценка изменений Flameblast и Tornado. Маршрут через новые акты у автора в этом видео отсутствует.",
+      "evidence": [
+        {
+          "author": "thedivineledger",
+          "kind": "opinion",
+          "text": "Первое место. Ссылается на снятие перезарядки Flameblast и усиление физического урона Tornado; оценка по патчноутам.",
+          "url": "https://www.youtube.com/watch?v=XEQRVq0Iz4g&t=340s",
+          "stage": "unknown",
+          "fromAct1": false,
+          "patch": "1.0",
+          "scope": "Прогноз после патчноутов по десяти стартерам 0.5.5",
+          "stance": "positive"
+        }
+      ]
+    },
+    {
+      "id": "shrapnel-impale-amazon",
+      "title": "Shrapnel Trap + Impale",
+      "cls": "Huntress",
+      "spec": "Amazon",
+      "tags": [
+        "Ловушки",
+        "Пронзание",
+        "Shrapnel Trap"
+      ],
+      "intro": "KingPinUwU рассматривает Amazon как альтернативу Infiltrator для ловушек через пронзание.",
+      "route": "План основан на извлечении Impale. Основной ролик касается механики ловушки, развилку по восхождениям автор обсуждает отдельно.",
+      "evidence": [
+        {
+          "author": "kingpinuwu",
+          "kind": "theory",
+          "text": "Сравнивает Amazon с другими восхождениями для Shrapnel Trap.",
+          "url": "https://www.youtube.com/watch?v=5-3XikFEpPw&t=540s",
+          "stage": "unknown",
+          "fromAct1": false,
+          "patch": "1.0"
+        },
+        {
+          "author": "kingpinuwu",
+          "kind": "opinion",
+          "text": "Плюсы и минусы общей схемы ловушек.",
+          "url": "https://www.youtube.com/watch?v=5-3XikFEpPw&t=853s",
+          "stage": "unknown",
+          "fromAct1": false,
+          "patch": "1.0",
+          "scope": "Механика ловушек",
+          "related": true
+        }
+      ]
+    },
+    {
+      "id": "shrapnel-impale-deadeye",
+      "title": "Shrapnel Trap + Impale",
+      "cls": "Ranger",
+      "spec": "Deadeye",
+      "tags": [
+        "Ловушки",
+        "Пронзание",
+        "Shrapnel Trap"
+      ],
+      "intro": "KingPinUwU рассматривает Deadeye как альтернативу Infiltrator для ловушек через пронзание.",
+      "route": "План основан на извлечении Impale. Основной ролик касается механики ловушки, развилку по восхождениям автор обсуждает отдельно.",
+      "evidence": [
+        {
+          "author": "kingpinuwu",
+          "kind": "theory",
+          "text": "Сравнивает Deadeye с другими восхождениями для Shrapnel Trap.",
+          "url": "https://www.youtube.com/watch?v=5-3XikFEpPw&t=540s",
+          "stage": "unknown",
+          "fromAct1": false,
+          "patch": "1.0"
+        },
+        {
+          "author": "kingpinuwu",
+          "kind": "opinion",
+          "text": "Плюсы и минусы общей схемы ловушек.",
+          "url": "https://www.youtube.com/watch?v=5-3XikFEpPw&t=853s",
+          "stage": "unknown",
+          "fromAct1": false,
+          "patch": "1.0",
+          "scope": "Механика ловушек",
+          "related": true
+        }
+      ]
+    },
+    {
+      "id": "poison-daggers-oracle",
+      "title": "Ядовитые кинжалы",
+      "cls": "Druid",
+      "spec": "Oracle",
+      "tags": [
+        "Кинжалы",
+        "Яд"
+      ],
+      "intro": "mas0ny1 рассматривает применение ядовитых кинжалов на Oracle. Личный выбор автора — растения на Infernalist.",
+      "route": "Материалы посвящены зачистке и одиночной цели. Подтверждённого маршрута этого Oracle с первого акта нет.",
+      "evidence": [
+        {
+          "author": "mas0ny11",
+          "kind": "theory",
+          "text": "Вариант для зачистки.",
+          "url": "https://www.youtube.com/watch?v=SKiNP3DxpG0&t=383s",
+          "stage": "unknown",
+          "fromAct1": false,
+          "patch": "1.0"
+        },
+        {
+          "author": "mas0ny11",
+          "kind": "theory",
+          "text": "Как автор предлагает масштабировать одиночную цель.",
+          "url": "https://www.youtube.com/watch?v=SKiNP3DxpG0&t=600s",
+          "stage": "bosses",
+          "fromAct1": false,
+          "patch": "1.0"
+        },
+        {
+          "author": "mas0ny11",
+          "kind": "theory",
+          "text": "Авторская доска расчётов и связок.",
+          "url": "https://www.tldraw.com/f/FayUnArhqo-sVulghmKuz?d=v-2604.2050.4526.2504.page",
+          "stage": "unknown",
+          "fromAct1": false,
+          "patch": "1.0"
+        }
+      ]
+    },
+    {
+      "id": "vortex-herald-chayula",
+      "title": "Blade Vortex + Herald of Chayula",
+      "cls": "Monk",
+      "spec": "Acolyte of Chayula",
+      "tags": [
+        "Кинжалы",
+        "Пронзание",
+        "Blade Vortex"
+      ],
+      "intro": "Forefinger404 разбирает Blade Vortex, Herald of Chayula и применение Impale. У него это отдельная гипотеза для Монаха.",
+      "route": "Гайд по прокачке конкретно этого Monk пока не найден. Автор объясняет положение относительно босса и взаимодействия с Impale.",
+      "evidence": [
+        {
+          "author": "forefinger404",
+          "kind": "theory",
+          "text": "Разбор Impale и его места в комбинации.",
+          "url": "https://www.youtube.com/watch?v=kkLMpSXBp1o&t=310s",
+          "stage": "unknown",
+          "fromAct1": false,
+          "patch": "1.0"
+        },
+        {
+          "author": "forefinger404",
+          "kind": "theory",
+          "text": "Позиционирование в бою с боссом.",
+          "url": "https://www.youtube.com/watch?v=kkLMpSXBp1o&t=950s",
+          "stage": "bosses",
+          "fromAct1": false,
+          "patch": "1.0"
+        }
+      ]
+    },
+    {
+      "id": "repulsion-chayula",
+      "title": "Repulsion Autobomber",
+      "cls": "Monk",
+      "spec": "Acolyte of Chayula",
+      "tags": [
+        "Автобомбер",
+        "Repulsion"
+      ],
+      "intro": "UncleJay предлагает Acolyte как запасной вариант для автобомбера. Его основная версия 1.0 — на Infiltrator.",
+      "route": "Рассматривает компаньона и конверсию огня в хаос. Условия перехода на Repulsion в кампании не приведены.",
+      "evidence": [
+        {
+          "author": "unclejay69",
+          "kind": "theory",
+          "text": "Альтернатива описана автором под видео. Кадры старого Oracle не показывают работу версии Monk.",
+          "url": "https://www.youtube.com/watch?v=znLgz3neW6Y",
+          "stage": "unknown",
+          "fromAct1": false,
+          "patch": "1.0"
+        }
+      ]
+    },
+    {
+      "id": "ed-ice-shot-unassigned",
+      "title": "Essence Drain → Ice Shot",
+      "cls": "",
+      "spec": "",
+      "tags": [
+        "Луки",
+        "Хаос",
+        "Essence Drain",
+        "Contagion",
+        "Ice Shot"
+      ],
+      "intro": "JayTX в таблице на релиз записал переход с хаос-заклинаний на Ice Shot. Восхождение пока не указано.",
+      "route": "В ранних актах играет Essence Drain и Contagion. В таблице есть также вариант пройти ими всю кампанию.",
+      "evidence": [
+        {
+          "author": "jaytx",
+          "kind": "start",
+          "text": "Личная релизная вкладка с планом перехода и ссылками на прокачку.",
+          "url": "https://docs.google.com/spreadsheets/d/1Wg5baPcs8g2huDNImLGr-1Dh5rQR3DFNGXV0ioDEN24/edit#gid=1278234990",
+          "stage": "acts",
+          "fromAct1": false,
+          "patch": "1.0"
+        },
+        {
+          "author": "jaytx",
+          "kind": "guide",
+          "text": "Таблица. На релизной вкладке — ранние акты, фильтр и строка поиска для торговцев.",
+          "url": "https://docs.google.com/spreadsheets/d/1Wg5baPcs8g2huDNImLGr-1Dh5rQR3DFNGXV0ioDEN24/edit#gid=1278234990",
+          "stage": "acts",
+          "fromAct1": true,
+          "patch": "1.0"
+        }
+      ]
+    },
+    {
+      "id": "rapid-shot-mercenary",
+      "title": "Rapid Shot",
+      "cls": "Mercenary",
+      "spec": "",
+      "tags": [
+        "Арбалеты",
+        "Rapid Shot"
+      ],
+      "intro": "KallTorak выделяет Rapid Shot после изменения фоновой перезарядки. Конкретное восхождение пока не названо.",
+      "route": "Доступный материал объясняет выбор боеприпаса. Подтверждённая последовательность навыков с первого уровня отсутствует.",
+      "evidence": [
+        {
+          "author": "kalltorak",
+          "kind": "opinion",
+          "text": "Отмечает потенциал Rapid Shot с новой перезарядкой.",
+          "url": "https://www.youtube.com/watch?v=RfcCW5e7LGQ",
+          "stage": "unknown",
+          "fromAct1": false,
+          "patch": "1.0"
+        }
+      ]
+    },
+    {
+      "id": "galvanic-rounds",
+      "title": "Galvanic Rounds",
+      "cls": "",
+      "spec": "",
+      "tags": [
+        "Арбалеты",
+        "Молния",
+        "Galvanic Rounds"
+      ],
+      "intro": "P4wnyhof рассматривает Galvanic Rounds после патчноутов, пересматривая прежний план с гранатами. Класс публично не закреплён.",
+      "route": "В эфире автор обсуждает смену плана. Эндгейм и прохождение релизных актов по этому варианту пока не показаны.",
+      "evidence": [
+        {
+          "author": "p4wnyhof",
+          "kind": "opinion",
+          "text": "Сравнивает Galvanic Rounds и старт гранатами, разбирает изменения после патча.",
+          "url": "https://www.youtube.com/watch?v=Jdo9js8IasQ",
+          "stage": "unknown",
+          "fromAct1": false,
+          "patch": "1.0"
+        }
+      ]
+    },
+    {
+      "id": "rend-martial-artist",
+      "title": "Rend",
+      "cls": "Monk",
+      "spec": "Martial Artist",
+      "tags": [
+        "Rend",
+        "Ближний бой"
+      ],
+      "intro": "В прогнозе The Divine Ledger — 3-е место среди десяти популярных стартеров прошлой лиги.",
+      "route": "У автора доступен обзор изменений перед 1.0. План прокачки для шести актов в этой главе не приведён.",
+      "evidence": [
+        {
+          "author": "thedivineledger",
+          "kind": "opinion",
+          "text": "Объясняет 3-е место и сравнивает вариант с прошлой лигой.",
+          "url": "https://www.youtube.com/watch?v=XEQRVq0Iz4g&t=286s",
+          "stage": "unknown",
+          "fromAct1": false,
+          "patch": "1.0",
+          "scope": "Прогноз после патчноутов по десяти стартерам 0.5.5"
+        }
+      ]
+    },
+    {
+      "id": "twister-spirit-walker",
+      "title": "Twister",
+      "cls": "Huntress",
+      "spec": "Spirit Walker",
+      "tags": [
+        "Twister",
+        "Копья"
+      ],
+      "intro": "В прогнозе The Divine Ledger — 10-е место среди десяти популярных стартеров прошлой лиги. Автор ожидает ослабления урона по одиночной цели.",
+      "route": "У автора доступен обзор изменений перед 1.0. План прокачки для шести актов в этой главе не приведён.",
+      "evidence": [
+        {
+          "author": "thedivineledger",
+          "kind": "opinion",
+          "text": "Объясняет 10-е место и сравнивает вариант с прошлой лигой.",
+          "url": "https://www.youtube.com/watch?v=XEQRVq0Iz4g&t=57s",
+          "stage": "unknown",
+          "fromAct1": false,
+          "patch": "1.0",
+          "scope": "Прогноз после патчноутов по десяти стартерам 0.5.5",
+          "stance": "caution"
+        }
+      ]
+    },
+    {
+      "id": "tempest-bell-martial-artist",
+      "title": "Tempest Bell",
+      "cls": "Monk",
+      "spec": "Martial Artist",
+      "tags": [
+        "Tempest Bell",
+        "Ближний бой"
+      ],
+      "intro": "В прогнозе The Divine Ledger — 8-е место среди десяти популярных стартеров прошлой лиги.",
+      "route": "У автора доступен обзор изменений перед 1.0. План прокачки для шести актов в этой главе не приведён.",
+      "evidence": [
+        {
+          "author": "thedivineledger",
+          "kind": "opinion",
+          "text": "Объясняет 8-е место и сравнивает вариант с прошлой лигой.",
+          "url": "https://www.youtube.com/watch?v=XEQRVq0Iz4g&t=117s",
+          "stage": "unknown",
+          "fromAct1": false,
+          "patch": "1.0",
+          "scope": "Прогноз после патчноутов по десяти стартерам 0.5.5"
+        }
+      ]
+    },
+    {
+      "id": "wolf-spirit-walker",
+      "title": "Волчьи компаньоны",
+      "cls": "Huntress",
+      "spec": "Spirit Walker",
+      "tags": [
+        "Компаньоны",
+        "Миньоны"
+      ],
+      "intro": "В прогнозе The Divine Ledger — 7-е место среди десяти популярных стартеров прошлой лиги.",
+      "route": "У автора доступен обзор изменений перед 1.0. План прокачки для шести актов в этой главе не приведён.",
+      "evidence": [
+        {
+          "author": "thedivineledger",
+          "kind": "opinion",
+          "text": "Объясняет 7-е место и сравнивает вариант с прошлой лигой.",
+          "url": "https://www.youtube.com/watch?v=XEQRVq0Iz4g&t=149s",
+          "stage": "unknown",
+          "fromAct1": false,
+          "patch": "1.0",
+          "scope": "Прогноз после патчноутов по десяти стартерам 0.5.5"
+        }
+      ]
+    },
+    {
+      "id": "twister-gemling",
+      "title": "Twister",
+      "cls": "Mercenary",
+      "spec": "Gemling Legionnaire",
+      "tags": [
+        "Twister",
+        "Копья"
+      ],
+      "intro": "В прогнозе The Divine Ledger — 6-е место среди десяти популярных стартеров прошлой лиги. Автор ожидает ослабления урона по одиночной цели.",
+      "route": "У автора доступен обзор изменений перед 1.0. План прокачки для шести актов в этой главе не приведён.",
+      "evidence": [
+        {
+          "author": "thedivineledger",
+          "kind": "opinion",
+          "text": "Объясняет 6-е место и сравнивает вариант с прошлой лигой.",
+          "url": "https://www.youtube.com/watch?v=XEQRVq0Iz4g&t=187s",
+          "stage": "unknown",
+          "fromAct1": false,
+          "patch": "1.0",
+          "scope": "Прогноз после патчноутов по десяти стартерам 0.5.5",
+          "stance": "caution"
+        }
+      ]
+    }
+  ]
 }
