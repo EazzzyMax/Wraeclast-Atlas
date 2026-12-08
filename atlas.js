@@ -10,7 +10,7 @@
  const classes={Duelist:'Дуэлист',Shadow:'Тень',Warrior:'Воин',Ranger:'Следопыт',Witch:'Ведьма',Sorceress:'Чародейка',Monk:'Монах',Mercenary:'Наёмник',Druid:'Друид',Huntress:'Охотница'};
  const languages={ru:'Русский',en:'Английский',pl:'Польский',de:'Немецкий',ja:'Японский'};
  const langCodes={ru:'RU',en:'EN',pl:'PL',de:'DE',ja:'JA'};
- const roles={start:'Личный старт',lean:'Склоняется',recommend:'Советует',test:'Тестировал',doubt:'Сомневается'};
+ const roles={start:'Личный старт',lean:'Склоняется',recommend:'Советует',test:'Тестировал',endgame:'Поздний эндгейм',doubt:'Сомневается'};
  const fields={topic:'Тема канала',cls:'Класс',spec:'Восхождение',arch:'Архетип',role:'Позиция автора',trust:'Доверие от'};
  const preferred=['skladic','fubgun','zizaran','poebota','dr3adful','madarapoe','jungroan','mistercop','kondyss','lowepe'];
  const nicks={poebota:'поебота пое бота батон',fubgun:'фубган фубгун фабган фабгун',jungroan:'джангроан жангроан джангроуан',skladic:'складик',mistercop:'мистер коп мистеркоп коп',kingpinuwu:'кингпин',ronarray:'ронаррей',mordarim:'мордарим',zizaran:'зизаран зиз',madarapoe:'мадара',spicysushi:'спайси суши спайсисуши',ruetoo:'руету руэто руиту',cardiff:'кардифф кардиф',coldvision:'колдвижн колдвизион',dr3adful:'дредфул дредфулл dreadful',lowepe:'ловепе',kondyss:'кондис кондыс'};
@@ -58,7 +58,7 @@
   return norm(words.join(' '));
  }
  function isMatch(c){
-  if(state.topic&&c.original.topic!==state.topic)return false;
+  if(state.topic&&c.original.topic!==state.topic&&c.original.collection!==state.topic)return false;
   if(state.lang.length&&!state.lang.includes(c.lang)||state.fav&&!saved.has(c.id)||state.trust&&c.weight<Number(state.trust))return false;
   if(state.exile&&c.original.exilecon_2026_auckland.status!=='yes'||state.play&&c.original.prerelease_hands_on_poe2_1_0.status!=='yes')return false;
   if((state.cls||state.spec||state.arch||state.role)&&!c.picks.some(matchesPick))return false;
@@ -208,7 +208,7 @@
  async function init(){
   try{
    const r=await fetch('data.json');if(!r.ok)throw Error('data');const data=await r.json();
-   creators=data.creators;topics=[...new Set(creators.map(c=>c.original.topic).filter(Boolean))].sort((a,b)=>a.localeCompare(b,'ru'));specs=[...new Set(creators.flatMap(c=>c.picks.map(p=>p.spec)).filter(Boolean))].sort();archs=[...new Set(creators.flatMap(c=>c.picks.flatMap(p=>p.archetypes)))].sort((a,b)=>a.localeCompare(b,'ru'));
+   creators=data.creators;topics=[...new Set(creators.flatMap(c=>[c.original.topic,c.original.collection]).filter(Boolean))].sort((a,b)=>a.localeCompare(b,'ru'));specs=[...new Set(creators.flatMap(c=>c.picks.map(p=>p.spec)).filter(Boolean))].sort();archs=[...new Set(creators.flatMap(c=>c.picks.flatMap(p=>p.archetypes)))].sort((a,b)=>a.localeCompare(b,'ru'));
    creators.forEach((c,i)=>{c.order=i;c.searchable=searchText(c)});
    const ps=creators.filter(c=>c.original.prerelease_hands_on_poe2_1_0.status==='yes').length,ec=creators.filter(c=>c.original.exilecon_2026_auckland.status==='yes').length;
    $('hero-stats').innerHTML='<span><strong>'+creators.length+'</strong> '+plural(creators.length,'автор','автора','авторов')+'</span><span><strong>'+ps+'</strong> на плейтестах</span><span><strong>'+ec+'</strong> на ExileCon</span>';

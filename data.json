@@ -1173,7 +1173,7 @@
       "handle": "@jungroan",
       "lang": "en",
       "weight": 1.0,
-      "summary": "Склоняется к ловушкам, класс оставил открытым. В демо играл за Тень без восхождения. На раннем Viper Strike его смущает задержка яда.",
+      "summary": "Для кампании склоняется к ловушкам. В Лос-Анджелесе играл Тенью без восхождения, сравнивал Cluster Trap и Null Trap. За мечами видит преимущество против одиночной цели; сомневается в раннем Viper Strike из-за задержки яда. Выбор класса для собственного старта после патчноутов не установлен.",
       "picks": [
         {
           "classId": "",
@@ -1182,7 +1182,8 @@
           "role": "lean",
           "archetypes": [
             "Ловушки"
-          ]
+          ],
+          "source": "https://www.youtube.com/watch?v=kejQ4LlZ23U"
         },
         {
           "classId": "Shadow",
@@ -1191,7 +1192,8 @@
           "role": "test",
           "archetypes": [
             "Ловушки"
-          ]
+          ],
+          "source": "https://www.youtube.com/watch?v=kejQ4LlZ23U&t=167s"
         },
         {
           "classId": "",
@@ -1200,7 +1202,8 @@
           "role": "doubt",
           "archetypes": [
             "Яд"
-          ]
+          ],
+          "source": "https://www.youtube.com/watch?v=kejQ4LlZ23U&t=500s"
         }
       ],
       "original": {
@@ -1209,16 +1212,13 @@
         "weight": 1.0,
         "exilecon_2026_auckland": {
           "status": "yes",
-          "note": "Встреча с автором в первый день на записи Quin69, 14:54",
-          "url": "https://www.youtube.com/watch?v=PWRE87SLy88&t=894s"
+          "url": "https://www.youtube.com/watch?v=PWRE87SLy88&t=894s",
+          "note": "Quin69 лично встречает jungroan и Mathil на ExileCon 2026; встреча в записи в 14:54."
         },
         "prerelease_hands_on_poe2_1_0": {
           "status": "yes",
-          "note": "Лос-Анджелес, Shadow и ловушки",
           "url": "https://www.youtube.com/watch?v=kejQ4LlZ23U&t=167s",
-          "other_evidence": [
-            "https://karuipolska.pl/newsy/podsumowanie-wywiadow-z-jonathanem-rogersem-los-angeles"
-          ]
+          "note": "Собственная запись Shadow и ловушек с дорелизного мероприятия в Лос-Анджелесе."
         },
         "sources": [
           {
@@ -1229,7 +1229,8 @@
             "link_check": {
               "status": 200,
               "result": "responded"
-            }
+            },
+            "provenance": "https://www.youtube.com/watch?v=bdmdrArjksU&t=282s"
           },
           {
             "label": "Twitch",
@@ -1270,7 +1271,8 @@
             "link_check": {
               "status": 200,
               "result": "responded"
-            }
+            },
+            "provenance": "https://www.twitch.tv/jungroan"
           },
           {
             "label": "Сборки на Mobalytics",
@@ -1290,7 +1292,8 @@
             "link_check": {
               "status": 200,
               "result": "responded"
-            }
+            },
+            "provenance": "https://streamelements.com/jungroan/commands"
           },
           {
             "label": "Профиль GGG",
@@ -1301,13 +1304,111 @@
               "status": 403,
               "result": "restricted"
             }
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=kejQ4LlZ23U&t=137s",
+            "label": "4 декабря • Null Trap и темп зачистки",
+            "note": "Со 2:17 — зачистка, с 2:47 — собственная конфигурация плейтеста, с 5:28 — другие ловушки.",
+            "kind": "resource",
+            "provenance": "https://www.youtube.com/watch?v=kejQ4LlZ23U",
+            "link_check": {
+              "status": 200,
+              "result": "responded"
+            }
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=kejQ4LlZ23U&t=500s",
+            "label": "Кинжалы, включая Viper Strike",
+            "note": "С 8:20 — отдельная часть о кинжальных умениях.",
+            "kind": "resource",
+            "provenance": "https://www.youtube.com/watch?v=kejQ4LlZ23U",
+            "link_check": {
+              "status": 200,
+              "result": "responded"
+            }
+          },
+          {
+            "url": "https://exile-watch.com/en/articles/2026-12-05-shadow-campagne-traps-swords-daggers",
+            "label": "5 декабря • сопоставление впечатлений тестеров",
+            "note": "Разбор ExileWatch сравнивает первые впечатления jungroan и MisoxShiru. Вывод про мечи относится к одиночной цели.",
+            "kind": "resource",
+            "provenance": "https://www.youtube.com/watch?v=kejQ4LlZ23U",
+            "link_check": {
+              "status": null,
+              "result": "not_verified"
+            }
+          },
+          {
+            "url": "https://www.reddit.com/r/pathofexile2builds/comments/1uiwldt/seeking_input_on_various_martial_artist_builds/",
+            "label": "Reddit · личный опыт с Hollow Form",
+            "note": "Игрок следовал гайду jungroan по Beyblade до уровня 90, потом продолжил оптимизацию по poe.ninja. Описал ротацию и удобство зачистки в 0.5.",
+            "kind": "resource",
+            "link_check": {
+              "status": 403,
+              "result": "restricted"
+            }
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=bdmdrArjksU&t=282s",
+            "label": "ronarray · Late Endgame Blasters · 4:42",
+            "note": "Редкие взаимодействия механик.",
+            "kind": "resource",
+            "link_check": {
+              "status": 200,
+              "result": "responded"
+            }
+          },
+          {
+            "url": "https://mobalytics.gg/poe-2/profile/jungroan",
+            "label": "Mobalytics · профиль автора",
+            "note": "Каталог билдов автора на Mobalytics.",
+            "kind": "resource",
+            "provenance": "https://mobalytics.gg/poe-2/creators",
+            "link_check": {
+              "status": 403,
+              "result": "restricted"
+            }
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=kejQ4LlZ23U",
+            "label": "Основание · Ловушки в кампании",
+            "note": "",
+            "kind": "resource",
+            "link_check": {
+              "status": 200,
+              "result": "responded"
+            }
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=kejQ4LlZ23U&t=167s",
+            "label": "Основание · Ловушки без восхождения",
+            "note": "Собственная запись Shadow и ловушек с дорелизного мероприятия в Лос-Анджелесе.",
+            "kind": "resource",
+            "link_check": {
+              "status": 200,
+              "result": "responded"
+            }
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=PWRE87SLy88&t=894s",
+            "label": "Участие · ExileCon",
+            "note": "Quin69 лично встречает jungroan и Mathil на ExileCon 2026; встреча в записи в 14:54.",
+            "kind": "resource",
+            "link_check": {
+              "status": 200,
+              "result": "responded"
+            }
           }
         ],
         "profile_and_evidence_pages": [
           "https://www.youtube.com/@jungroan/about",
           "https://www.youtube.com/watch?v=kejQ4LlZ23U",
           "https://api.streamelements.com/kappa/v2/bot/commands/60a0174883c2be5a55932194",
-          "https://pobarchives.com/build/QhCVCcJ8"
+          "https://pobarchives.com/build/QhCVCcJ8",
+          "https://www.youtube.com/watch?v=bdmdrArjksU&t=282s",
+          "https://www.twitch.tv/jungroan",
+          "https://streamelements.com/jungroan/commands",
+          "https://mobalytics.gg/poe-2/creators"
         ],
         "prior_research_links": [
           {
@@ -1319,8 +1420,9 @@
             "url": "https://www.reddit.com/r/pathofexile2builds/comments/1pmz5pv/where_to_find_trustworthy_build_creators/"
           }
         ],
-        "prior_notes": "Склоняется к ловушкам. Класс оставил открытым. В демо играл за Shadow без восхождения. Мечи понравились по одиночной цели. В раннем Viper Strike смущали урон и задержка яда. Сравнивал до финального патча.\n\nСтарый Hollow Form повторяли игроки. В профильном сабреддите его ценят за механики, но предупреждают, что управление и экипировка сложны для новичка. Fubgun включил его Martial Artist в топ эндгейма 0.5. [Материал автора](https://www.youtube.com/watch?v=kejQ4LlZ23U&t=167s) · [Обсуждение на Reddit](https://www.reddit.com/r/pathofexile2builds/comments/1pmz5pv/where_to_find_trustworthy_build_creators/).",
-        "limits": ""
+        "prior_notes": "Для кампании склоняется к ловушкам. В Лос-Анджелесе играл Тенью без восхождения, сравнивал Cluster Trap и Null Trap. За мечами видит преимущество против одиночной цели; сомневается в раннем Viper Strike из-за задержки яда. Выбор класса для собственного старта после патчноутов не установлен.\n\nСпециализация по подборке ronarray: Редкие взаимодействия механик.\n\nСклоняется к ловушкам. Класс оставил открытым. В демо играл за Shadow без восхождения. Мечи понравились по одиночной цели. В раннем Viper Strike смущали урон и задержка яда. Сравнивал до финального патча.\n\nСтарый Hollow Form повторяли игроки. В профильном сабреддите его ценят за механики, но предупреждают, что управление и экипировка сложны для новичка. Fubgun включил его Martial Artist в топ эндгейма 0.5. [Материал автора](https://www.youtube.com/watch?v=kejQ4LlZ23U&t=167s) · [Обсуждение на Reddit](https://www.reddit.com/r/pathofexile2builds/comments/1pmz5pv/where_to_find_trustworthy_build_creators/).",
+        "limits": "Запись от 4 декабря сравнивает варианты в демоверсии. У jungroan не найден отдельный постпатчевый план класса, подтверждённый маршрут первых актов или тест T15 на 1.0.",
+        "topic": "Late Endgame Blasters"
       }
     },
     {
@@ -1705,7 +1807,8 @@
         ],
         "prior_notes": "Объявленного старта PoE 2 1.0 не нашёл. Свежие Mamba и ряд других роликов относятся к PoE 1. Релизные рекомендации и антимета не установлены.\n\nЕсть архив PoE 2. Старый Explosive Shot Grenade рекомендовал Fubgun, а Ruetoo упоминают в обсуждении надёжных авторов. Пока не выйдет собственный материал по 1.0, в голосовании его нет. [Планер автора](https://mobalytics.gg/poe-2/ruetoo) · [Отзыв или разбор коллег](https://www.youtube.com/watch?v=zlwqY15Oqrs).\n\nВ подборке ronarray: подробные пошаговые гайды. Публикует сборки на Mobalytics и разбирает их на стриме. Видео My 3.30 Starters посвящено PoE 1.",
         "limits": "",
-        "topic": "Builds & Guides"
+        "topic": "Builds & Guides",
+        "collection": "Builds & Guides · кадр 1"
       }
     },
     {
@@ -2047,17 +2150,18 @@
       "handle": "@FGKorbyn21",
       "lang": "en",
       "weight": 0.75,
-      "summary": "Выбирает Дуэлиста. В планере Рыцаря Cyclone чистит пачки, а Echoing Strikes и Worldcutter закрывают боссов.",
+      "summary": "Личный старт — Дуэлист. В планере от 8 декабря сначала Bloodied Blade + Charged Slash, затем Cyclone с 22-го уровня; на боссах добавляет Worldcutter и Echoing Strikes. Скорость движения и радиус раннего Cyclone остаются вопросами.",
       "picks": [
         {
           "classId": "Duelist",
           "spec": "Knight",
-          "build": "Cyclone + Worldcutter",
-          "role": "start",
+          "build": "Cyclone + Echoing Strikes + Worldcutter",
           "archetypes": [
             "Мечи",
             "Cyclone"
-          ]
+          ],
+          "role": "start",
+          "source": "https://mobalytics.gg/poe-2/profile/fgkorbyn21/builds/1-0-cyclone-worldcutter-duelist-league-starter-full-guide-breakdown-wip"
         }
       ],
       "original": {
@@ -2083,7 +2187,8 @@
             "link_check": {
               "status": 200,
               "result": "responded"
-            }
+            },
+            "provenance": "https://www.youtube.com/watch?v=bdmdrArjksU&t=250s"
           },
           {
             "label": "Mobalytics — сборки",
@@ -2103,7 +2208,8 @@
             "link_check": {
               "status": 403,
               "result": "restricted"
-            }
+            },
+            "provenance": "https://www.youtube.com/watch?v=GxKUuvERpsQ"
           },
           {
             "label": "Twitch",
@@ -2113,7 +2219,8 @@
             "link_check": {
               "status": 200,
               "result": "responded"
-            }
+            },
+            "provenance": "https://www.youtube.com/@FGKorbyn21/about"
           },
           {
             "label": "Discord",
@@ -2124,7 +2231,8 @@
               "status": 200,
               "invite_name": "Korbyn's Kommunity",
               "result": "invite_valid"
-            }
+            },
+            "provenance": "https://www.youtube.com/@FGKorbyn21/about"
           },
           {
             "label": "Reddit",
@@ -2154,6 +2262,70 @@
             "link_check": {
               "status": 403,
               "result": "restricted"
+            },
+            "provenance": "https://www.youtube.com/watch?v=GxKUuvERpsQ"
+          },
+          {
+            "url": "https://mobalytics.gg/poe-2/profile/fgkorbyn21",
+            "label": "Mobalytics",
+            "note": "",
+            "kind": "resource",
+            "provenance": "https://www.youtube.com/@FGKorbyn21/about",
+            "link_check": {
+              "status": 403,
+              "result": "restricted"
+            }
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=GxKUuvERpsQ",
+            "label": "7 декабря • заявка на старт",
+            "note": "Ролик вышел до патчноутов; в описании автор указал источники кадров.",
+            "kind": "resource",
+            "provenance": "https://mobalytics.gg/poe-2/profile/fgkorbyn21/builds/1-0-cyclone-worldcutter-duelist-league-starter-full-guide-breakdown-wip",
+            "link_check": {
+              "status": 200,
+              "result": "responded"
+            }
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=l79nmTe0rPg",
+            "label": "Личный маршрут первого акта",
+            "note": "Прокачка, торговцы и замены оружия.",
+            "kind": "resource",
+            "link_check": {
+              "status": 200,
+              "result": "responded"
+            }
+          },
+          {
+            "url": "https://pobarchives.com/builds/poe2?author=FGKorbyn21",
+            "label": "PoB Archives · архив FGKorbyn21",
+            "note": "Внешний каталог билдов по автору с импортами и датами. Использовать для истории версий.",
+            "kind": "resource",
+            "link_check": {
+              "status": 403,
+              "result": "restricted"
+            }
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=bdmdrArjksU&t=250s",
+            "label": "ronarray · Builds & Guides · 4:10",
+            "note": "Ближний бой и Flicker Strike.",
+            "kind": "resource",
+            "link_check": {
+              "status": 200,
+              "result": "responded"
+            }
+          },
+          {
+            "url": "https://mobalytics.gg/poe-2/profile/864b393f-7b37-4b7c-9012-d5b647468603",
+            "label": "Mobalytics · профиль автора",
+            "note": "Каталог билдов автора на Mobalytics.",
+            "kind": "resource",
+            "provenance": "https://mobalytics.gg/poe-2/creators",
+            "link_check": {
+              "status": 403,
+              "result": "restricted"
             }
           }
         ],
@@ -2161,7 +2333,10 @@
           "https://www.youtube.com/@FGKorbyn21/about",
           "https://www.youtube.com/watch?v=GxKUuvERpsQ",
           "https://www.reddit.com/user/FGKorbyn21/",
-          "https://mobalytics.gg/poe-2/profile/fgkorbyn21/builds"
+          "https://mobalytics.gg/poe-2/profile/fgkorbyn21/builds",
+          "https://www.youtube.com/watch?v=bdmdrArjksU&t=250s",
+          "https://mobalytics.gg/poe-2/profile/fgkorbyn21/builds/1-0-cyclone-worldcutter-duelist-league-starter-full-guide-breakdown-wip",
+          "https://mobalytics.gg/poe-2/creators"
         ],
         "prior_research_links": [
           {
@@ -2173,8 +2348,10 @@
             "url": "https://www.reddit.com/r/pathofexile2builds/comments/1txzq4h/satisfying_build_with_max_3_buttons/"
           }
         ],
-        "prior_notes": "Личный Duelist. В планере Knight с Vaal Standard, Cyclone для зачистки, Echoing Strikes + Worldcutter на боссах. У раннего Cyclone надо решить радиус и скорость передвижения. Сборка дорабатывается.\n\nИгроки воспроизводили его прокачку монаха, Fubgun отмечал его старый Martial Artist. Планер мечника подробный, а часть демонстраций получена от Kondyss. Это не два разных теста. [Материал автора](https://www.youtube.com/watch?v=GxKUuvERpsQ) · [Обсуждение на Reddit](https://www.reddit.com/r/pathofexile2builds/comments/1txzq4h/satisfying_build_with_max_3_buttons/).",
-        "limits": "В ролике кадры предоставлены cArn, Angormus, Kondyss и GGG, личное посещение им не подтверждено."
+        "prior_notes": "Личный старт — Дуэлист. В планере от 8 декабря сначала Bloodied Blade + Charged Slash, затем Cyclone с 22-го уровня; на боссах добавляет Worldcutter и Echoing Strikes. Скорость движения и радиус раннего Cyclone остаются вопросами.\n\nСпециализация по подборке ronarray: Ближний бой и Flicker Strike.\n\nЛичный Duelist. В планере Knight с Vaal Standard, Cyclone для зачистки, Echoing Strikes + Worldcutter на боссах. У раннего Cyclone надо решить радиус и скорость передвижения. Сборка дорабатывается.\n\nИгроки воспроизводили его прокачку монаха, Fubgun отмечал его старый Martial Artist. Планер мечника подробный, а часть демонстраций получена от Kondyss. Это не два разных теста. [Материал автора](https://www.youtube.com/watch?v=GxKUuvERpsQ) · [Обсуждение на Reddit](https://www.reddit.com/r/pathofexile2builds/comments/1txzq4h/satisfying_build_with_max_3_buttons/).",
+        "limits": "Цифры урона и радиус в релизном клиенте ещё не проверены. В планере используется Vaal Standard Рыцаря. Кадры тестовых мероприятий автор кредитует другим участникам.",
+        "topic": "Builds & Guides",
+        "collection": "Builds & Guides · кадр 2"
       }
     },
     {
@@ -2540,7 +2717,7 @@
       "handle": "@KingPinUwu",
       "lang": "en",
       "weight": 0.75,
-      "summary": "Выбрал Shrapnel Trap через Impale. Первым рассматривает Infiltrator, альтернативы — Deadeye и Amazon. Это предрелизный теорикрафт.",
+      "summary": "Личный план от 7 декабря — Shrapnel Trap через Impale. Среди восхождений сначала рассматривает Infiltrator, также оценивает Deadeye и Amazon. В общем рейтинге 8 декабря именно эта тройка вверху. У Duelist видит потенциал, особенно оговаривает неопределённость Master at Arms.",
       "picks": [
         {
           "classId": "",
@@ -2550,7 +2727,8 @@
           "archetypes": [
             "Ловушки",
             "Пронзание"
-          ]
+          ],
+          "source": "https://www.youtube.com/watch?v=5-3XikFEpPw"
         },
         {
           "classId": "Shadow",
@@ -2560,7 +2738,8 @@
           "archetypes": [
             "Ловушки",
             "Пронзание"
-          ]
+          ],
+          "source": "https://www.youtube.com/watch?v=5-3XikFEpPw&t=540s"
         },
         {
           "classId": "Ranger",
@@ -2570,7 +2749,8 @@
           "archetypes": [
             "Ловушки",
             "Пронзание"
-          ]
+          ],
+          "source": "https://www.youtube.com/watch?v=5-3XikFEpPw&t=540s"
         },
         {
           "classId": "Huntress",
@@ -2580,14 +2760,16 @@
           "archetypes": [
             "Ловушки",
             "Пронзание"
-          ]
+          ],
+          "source": "https://www.youtube.com/watch?v=5-3XikFEpPw&t=540s"
         },
         {
           "classId": "Shadow",
           "spec": "Infiltrator",
           "build": "Один из трёх фаворитов общего тир-листа",
           "role": "recommend",
-          "archetypes": []
+          "archetypes": [],
+          "source": "https://www.youtube.com/watch?v=K5E8k49G34Q&t=1890s"
         }
       ],
       "original": {
@@ -2613,7 +2795,8 @@
             "link_check": {
               "status": 200,
               "result": "responded"
-            }
+            },
+            "provenance": "https://www.youtube.com/watch?v=bdmdrArjksU&t=282s"
           },
           {
             "label": "Twitch",
@@ -2644,7 +2827,8 @@
             "link_check": {
               "status": 403,
               "result": "restricted"
-            }
+            },
+            "provenance": "https://www.youtube.com/@KingPinUwu"
           },
           {
             "label": "Shrapnel Trap 1.0",
@@ -2705,13 +2889,102 @@
               "status": 200,
               "result": "responded"
             }
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=5-3XikFEpPw&t=9s",
+            "label": "7 декабря • теорикрафт собственного старта",
+            "note": "С 0:09 автор предупреждает, что гипотеза не проверена. 6:46 — извлечение Impale, 9:00 — выбор восхождения.",
+            "kind": "resource",
+            "provenance": "https://www.youtube.com/watch?v=5-3XikFEpPw",
+            "link_check": {
+              "status": 200,
+              "result": "responded"
+            }
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=5-3XikFEpPw&t=802s",
+            "label": "Перекрытие попаданий и ограничения",
+            "note": "13:22 — Stealth Shotgun; 14:13 — плюсы и минусы гипотезы.",
+            "kind": "resource",
+            "provenance": "https://www.youtube.com/watch?v=5-3XikFEpPw",
+            "link_check": {
+              "status": 200,
+              "result": "responded"
+            }
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=K5E8k49G34Q&t=1890s",
+            "label": "8 декабря • итоговый рейтинг восхождений",
+            "note": "Рейтинг удобства старта. Не подтверждает, что лично выбрана каждая из трёх специализаций.",
+            "kind": "resource",
+            "provenance": "https://www.youtube.com/watch?v=K5E8k49G34Q",
+            "link_check": {
+              "status": 200,
+              "result": "responded"
+            }
+          },
+          {
+            "url": "https://www.youtube.com/@%EC%A1%B0%EC%84%A0%ED%8E%AD%EA%B7%84/videos",
+            "label": "Корейские публикации • 조선펭귄",
+            "note": "На корейском канале также опубликованы материалы PoE 1; его Berserker Flicker относится к PoE 1 3.30.",
+            "kind": "channel",
+            "provenance": "https://www.youtube.com/@KingPinUwu/about",
+            "link_check": {
+              "status": 200,
+              "result": "responded"
+            }
+          },
+          {
+            "url": "https://www.reddit.com/r/pathofexile2builds/comments/1ul6zbz/anyone_help_improve_my_build/",
+            "label": "Reddit · минимальное снаряжение CoD Ember",
+            "note": "В ответ на проблему с уроном игрок предлагает бюджетный вариант KingPin и финальные поправки из видео как минимум для перехода на эту старую сборку. Это рекомендация одного участника.",
+            "kind": "resource",
+            "link_check": {
+              "status": 403,
+              "result": "restricted"
+            }
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=bdmdrArjksU&t=282s",
+            "label": "ronarray · Late Endgame Blasters · 4:42",
+            "note": "Скорость зачистки в эндгейме.",
+            "kind": "resource",
+            "link_check": {
+              "status": 200,
+              "result": "responded"
+            }
+          },
+          {
+            "url": "https://mobalytics.gg/poe-2/profile/kingpinuwu",
+            "label": "Mobalytics · профиль автора",
+            "note": "Каталог билдов автора на Mobalytics.",
+            "kind": "resource",
+            "provenance": "https://mobalytics.gg/poe-2/creators",
+            "link_check": {
+              "status": 403,
+              "result": "restricted"
+            }
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=5-3XikFEpPw&t=540s",
+            "label": "Основание · Shrapnel Trap + Impale",
+            "note": "",
+            "kind": "resource",
+            "link_check": {
+              "status": 200,
+              "result": "responded"
+            }
           }
         ],
         "profile_and_evidence_pages": [
           "https://www.youtube.com/@KingPinUwu/about",
           "https://www.youtube.com/watch?v=5-3XikFEpPw",
           "https://mobalytics.gg/poe-2/profile/kingpinuwu/builds/real-0-button-autobomber-420-aoe-infinite-damage-scree-wide-clear-build",
-          "https://www.youtube.com/watch?v=dUzLB_GiThg"
+          "https://www.youtube.com/watch?v=dUzLB_GiThg",
+          "https://www.youtube.com/watch?v=bdmdrArjksU&t=282s",
+          "https://www.youtube.com/@KingPinUwu",
+          "https://www.youtube.com/watch?v=K5E8k49G34Q",
+          "https://mobalytics.gg/poe-2/creators"
         ],
         "prior_research_links": [
           {
@@ -2723,8 +2996,9 @@
             "url": "https://www.reddit.com/r/pathofexile2builds/comments/1uasq7q/looking_for_help_getting_more_single_target_on/"
           }
         ],
-        "prior_notes": "Личный план — Shrapnel Trap через Impale. Первым рассматривает Infiltrator, альтернативы — Deadeye и Amazon. Видео от 7 декабря помечено как теорикрафт. В отдельном тир-листе от 8 декабря его верхняя тройка — Amazon, Deadeye и Infiltrator. Оба восхождения Duelist считает перспективными. Подтверждённых данных о Master at Arms мало.\n\nFubgun выделил его Lightning Warp в топе эндгейма 0.5. Игроки, повторявшие Ember Fusillade, отдельно обсуждали проблемы с одиночной целью и стоимость. Общий прогноз на первый день весит меньше проверенных эндгейм-механик. [Материал автора](https://www.youtube.com/watch?v=5-3XikFEpPw&t=540s) · [Обсуждение на Reddit](https://www.reddit.com/r/pathofexile2builds/comments/1uasq7q/looking_for_help_getting_more_single_target_on/).",
-        "limits": "Публичный авторский планер именно Shrapnel Trap 1.0 и личный тест 1.0 в Окленде не подтверждены."
+        "prior_notes": "Личный план от 7 декабря — Shrapnel Trap через Impale. Среди восхождений сначала рассматривает Infiltrator, также оценивает Deadeye и Amazon. В общем рейтинге 8 декабря именно эта тройка вверху. У Duelist видит потенциал, особенно оговаривает неопределённость Master at Arms.\n\nСпециализация по подборке ronarray: Скорость зачистки в эндгейме.\n\nЛичный план — Shrapnel Trap через Impale. Первым рассматривает Infiltrator, альтернативы — Deadeye и Amazon. Видео от 7 декабря помечено как теорикрафт. В отдельном тир-листе от 8 декабря его верхняя тройка — Amazon, Deadeye и Infiltrator. Оба восхождения Duelist считает перспективными. Подтверждённых данных о Master at Arms мало.\n\nFubgun выделил его Lightning Warp в топе эндгейма 0.5. Игроки, повторявшие Ember Fusillade, отдельно обсуждали проблемы с одиночной целью и стоимость. Общий прогноз на первый день весит меньше проверенных эндгейм-механик. [Материал автора](https://www.youtube.com/watch?v=5-3XikFEpPw&t=540s) · [Обсуждение на Reddit](https://www.reddit.com/r/pathofexile2builds/comments/1uasq7q/looking_for_help_getting_more_single_target_on/).",
+        "limits": "Расклад на 7 декабря основан на теорикрафте. Тир-лист 8 декабря оценивает восхождения и сам по себе не доказывает работу цепочки Impale, окончательный личный класс или прохождение кампании. Личное посещение ExileCon и плейтеста подтвердить не удалось.",
+        "topic": "Late Endgame Blasters"
       }
     },
     {
@@ -3232,17 +3506,28 @@
       "handle": "@KevlarPeterson",
       "lang": "en",
       "weight": 0.5,
-      "summary": "Планирует Монаха с Viper Strike и Contagion. При оценке зачистки учитывай ограничение переноса яда из патчноутов.",
+      "summary": "Личный старт — Acolyte of Chayula с двумя кинжалами, Viper Strike и Contagion. Планер обновлён 8 декабря. Урон яда через Impale и скорость зачистки после ограничения переноса яда ещё требуют проверки.",
       "picks": [
         {
           "classId": "Monk",
           "spec": "Acolyte of Chayula",
           "build": "Viper Strike + Contagion",
-          "role": "start",
           "archetypes": [
             "Яд",
             "Кинжалы"
-          ]
+          ],
+          "role": "start",
+          "source": "https://mobalytics.gg/poe-2/builds/viper-strike-contagion-chayula-kevlar-peterson"
+        },
+        {
+          "classId": "Monk",
+          "spec": "",
+          "build": "Flicker Strike: зависимость от критов",
+          "archetypes": [
+            "Flicker Strike"
+          ],
+          "role": "doubt",
+          "source": "https://www.youtube.com/watch?v=FlaRwLxR_VQ"
         }
       ],
       "original": {
@@ -3268,7 +3553,8 @@
             "link_check": {
               "status": 200,
               "result": "responded"
-            }
+            },
+            "provenance": "https://www.youtube.com/watch?v=bdmdrArjksU&t=250s"
           },
           {
             "label": "Twitch",
@@ -3278,7 +3564,8 @@
             "link_check": {
               "status": 200,
               "result": "responded"
-            }
+            },
+            "provenance": "https://www.youtube.com/@KevlarPeterson/about"
           },
           {
             "label": "X",
@@ -3288,7 +3575,8 @@
             "link_check": {
               "status": 403,
               "result": "restricted"
-            }
+            },
+            "provenance": "https://www.youtube.com/watch?v=cy-_lNIS_nQ"
           },
           {
             "label": "Discord",
@@ -3299,7 +3587,8 @@
               "status": 200,
               "invite_name": "The Sanctum of Kevlar",
               "result": "invite_valid"
-            }
+            },
+            "provenance": "https://www.youtube.com/@KevlarPeterson/about"
           },
           {
             "label": "Instagram",
@@ -3309,7 +3598,8 @@
             "link_check": {
               "status": 200,
               "result": "responded"
-            }
+            },
+            "provenance": "https://www.youtube.com/watch?v=cy-_lNIS_nQ"
           },
           {
             "label": "TikTok",
@@ -3319,7 +3609,8 @@
             "link_check": {
               "status": 200,
               "result": "responded"
-            }
+            },
+            "provenance": "https://www.youtube.com/watch?v=cy-_lNIS_nQ"
           },
           {
             "label": "Linktree",
@@ -3329,7 +3620,8 @@
             "link_check": {
               "status": 200,
               "result": "responded"
-            }
+            },
+            "provenance": "https://www.youtube.com/@KevlarPeterson/about"
           },
           {
             "label": "Mobalytics · Chayula 1.0",
@@ -3339,7 +3631,8 @@
             "link_check": {
               "status": 403,
               "result": "restricted"
-            }
+            },
+            "provenance": "https://www.youtube.com/watch?v=cy-_lNIS_nQ"
           },
           {
             "label": "Mobalytics · все билды",
@@ -3360,6 +3653,113 @@
               "status": 200,
               "result": "responded"
             }
+          },
+          {
+            "url": "https://mobalytics.gg/poe-2/profile/kevlar-peterson/builds/1-0-chayula-shadow",
+            "label": "Mobalytics · 1 0 chayula shadow",
+            "note": "",
+            "kind": "resource",
+            "provenance": "https://www.youtube.com/watch?v=cy-_lNIS_nQ",
+            "link_check": {
+              "status": 403,
+              "result": "restricted"
+            }
+          },
+          {
+            "url": "https://mobalytics.gg/poe-2/builds/league-start-monk",
+            "label": "Mobalytics · league start monk",
+            "note": "",
+            "kind": "resource",
+            "provenance": "https://www.youtube.com/watch?v=VYWgcHtcT0s",
+            "link_check": {
+              "status": 403,
+              "result": "restricted"
+            }
+          },
+          {
+            "url": "https://poe.ninja/poe2/pob/13122",
+            "label": "poe.ninja · персонаж / планер (архив)",
+            "note": "",
+            "kind": "resource",
+            "provenance": "https://www.youtube.com/watch?v=VYWgcHtcT0s",
+            "link_check": {
+              "status": 200,
+              "result": "responded"
+            }
+          },
+          {
+            "url": "https://poe.ninja/poe2/pob/13125",
+            "label": "poe.ninja · персонаж / планер (архив)",
+            "note": "",
+            "kind": "resource",
+            "provenance": "https://www.youtube.com/watch?v=VYWgcHtcT0s",
+            "link_check": {
+              "status": 200,
+              "result": "responded"
+            }
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=cy-_lNIS_nQ",
+            "label": "Личный старт на двух кинжалах",
+            "note": "В описании указаны источники геймплея — GGG, LumdouN, VIITERO, ZiggyD.",
+            "kind": "resource",
+            "provenance": "https://mobalytics.gg/poe-2/builds/viper-strike-contagion-chayula-kevlar-peterson",
+            "link_check": {
+              "status": 200,
+              "result": "responded"
+            }
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=FlaRwLxR_VQ",
+            "label": "8 ноября МСК • крит и Flicker Strike",
+            "note": "До патчноутов сомневался в прежней стабильности критов; вопрос переносится на экипировку. Не заявлял, что всё умение мертво.",
+            "kind": "resource",
+            "link_check": {
+              "status": 200,
+              "result": "responded"
+            }
+          },
+          {
+            "url": "https://pathofexile2.com/community/post/683",
+            "label": "GGG • правила переноса яда",
+            "note": "У каждого отдельного экземпляра яда от Contagion один получатель. Влияние на темп зачистки обсуждают в комментариях к планеру.",
+            "kind": "resource",
+            "provenance": "https://mobalytics.gg/poe-2/builds/viper-strike-contagion-chayula-kevlar-peterson",
+            "link_check": {
+              "status": 200,
+              "result": "responded"
+            }
+          },
+          {
+            "url": "https://mobalytics.gg/poe-2/profile/kevlar-peterson",
+            "label": "Mobalytics · профиль Kevlar Peterson",
+            "note": "Официальная точка перехода к публикациям автора.",
+            "kind": "resource",
+            "provenance": "https://mobalytics.gg/poe-2/creators",
+            "link_check": {
+              "status": 403,
+              "result": "restricted"
+            }
+          },
+          {
+            "url": "https://www.reddit.com/r/PathOfExile2/comments/1t8dhl9/acolyte_players_be_on_the_lookout/",
+            "label": "Reddit · кого смотреть по Chayula",
+            "note": "Игрок назвал Kevlar среди нескольких авторов, играющих на Монахе на протяжении нескольких лиг. Это рекомендация по специализации.",
+            "kind": "resource",
+            "link_check": {
+              "status": 403,
+              "result": "restricted"
+            }
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=bdmdrArjksU&t=250s",
+            "label": "ronarray · Builds & Guides · 4:10",
+            "note": "Сборки с Flicker Strike.",
+            "kind": "resource",
+            "link_check": {
+              "status": 200,
+              "result": "responded"
+            }
           }
         ],
         "profile_and_evidence_pages": [
@@ -3367,7 +3767,10 @@
           "https://www.youtube.com/watch?v=cy-_lNIS_nQ",
           "https://mobalytics.gg/poe-2/builds/viper-strike-contagion-chayula-kevlar-peterson",
           "https://linktr.ee/Kevlarpeterson",
-          "https://api.streamelements.com/kappa/v2/bot/commands/5fbd68df15dc415ecf9a0ce7"
+          "https://api.streamelements.com/kappa/v2/bot/commands/5fbd68df15dc415ecf9a0ce7",
+          "https://www.youtube.com/watch?v=bdmdrArjksU&t=250s",
+          "https://www.youtube.com/watch?v=VYWgcHtcT0s",
+          "https://mobalytics.gg/poe-2/creators"
         ],
         "prior_research_links": [
           {
@@ -3379,8 +3782,10 @@
             "url": "https://www.youtube.com/watch?v=bdmdrArjksU&t=209s"
           }
         ],
-        "prior_notes": "Личный Monk → Acolyte of Chayula с двумя кинжалами, Viper Strike и Contagion. Для зачистки важна поправка GGG от 8 декабря: каждый экземпляр яда от Contagion переходит на одного врага. Это ограничение из патчноутов, не отзыв автора.\n\nСобственный маршрут и профильная специализация. Ronarray относит его к авторам билдов. Независимого прохождения этого старта к 8 декабря нет. [Материал автора](https://www.youtube.com/watch?v=cy-_lNIS_nQ) · [Отзыв или разбор коллег](https://www.youtube.com/watch?v=bdmdrArjksU&t=209s).",
-        "limits": "Ролик про старт явно помечен как теорикрафт, кадры ExileCon и пресс-демо подписаны именами их создателей. Личное участие не подтверждено."
+        "prior_notes": "Личный старт — Acolyte of Chayula с двумя кинжалами, Viper Strike и Contagion. Планер обновлён 8 декабря. Урон яда через Impale и скорость зачистки после ограничения переноса яда ещё требуют проверки.\n\nСпециализация по подборке ronarray: Сборки с Flicker Strike.\n\nЛичный Monk → Acolyte of Chayula с двумя кинжалами, Viper Strike и Contagion. Для зачистки важна поправка GGG от 8 декабря: каждый экземпляр яда от Contagion переходит на одного врага. Это ограничение из патчноутов, не отзыв автора.\n\nСобственный маршрут и профильная специализация. Ronarray относит его к авторам билдов. Независимого прохождения этого старта к 8 декабря нет. [Материал автора](https://www.youtube.com/watch?v=cy-_lNIS_nQ) · [Отзыв или разбор коллег](https://www.youtube.com/watch?v=bdmdrArjksU&t=209s).",
+        "limits": "После публикации патчноутов подтверждена дата правки плана, но прямой ответ автора на вопрос об ухудшении зачистки не найден. Ролик о Flicker предшествует патчноутам.",
+        "topic": "Builds & Guides",
+        "collection": "Builds & Guides · кадр 2"
       }
     },
     {
@@ -4548,7 +4953,8 @@
         "prior_research_links": [],
         "prior_notes": "В Мюнхене несколько часов играл за Shadow. Сравнивает ловушки через огонь и яд с Impale. В начале выпуска №17 The PoE Report оба ведущих обсуждают собственную поездку в Окленд.\n\nВ подборке ronarray: новые механики и комбинации умений.",
         "limits": "Вес относится к материалам перед 1.0. Личный старт отмечен при наличии заявления автора.",
-        "topic": "Builds & Guides"
+        "topic": "Builds & Guides",
+        "collection": "Builds & Guides · кадр 1"
       }
     },
     {
@@ -4728,7 +5134,8 @@
         "prior_research_links": [],
         "prior_notes": "Специализация — приспешники. В 1.0 разбирает Demon Magus и новые Spectres. В Окленде участвовал в круглых столах на сцене; в роликах-реакциях про Shadow и Duelist встречаются чужие записи геймплея.\n\nВ подборке ronarray: билды на приспешниках.\n\nНа круглом столе 8 ноября из двух новых классов Ghazzy предпочёл Тень за стелс и тени. Декабрьский личный стартер не подтверждён.",
         "limits": "Вес относится к материалам перед 1.0. Личный старт отмечен при наличии заявления автора.",
-        "topic": "Builds & Guides"
+        "topic": "Builds & Guides",
+        "collection": "Builds & Guides · кадр 1"
       }
     },
     {
@@ -4907,7 +5314,8 @@
         "prior_research_links": [],
         "prior_notes": "Делает подробные дневники прохождения и сборок. Среди свежих руководств преобладает PoE 1 (3.30); личный класс для релиза PoE 2 пока не подтверждён.\n\nВ подборке ronarray: заклинатели и хаос-билды.",
         "limits": "Для прогноза меты 1.0 коэффициент пока не выставлен.",
-        "topic": "Builds & Guides"
+        "topic": "Builds & Guides",
+        "collection": "Builds & Guides · кадр 1"
       }
     },
     {
@@ -5050,7 +5458,8 @@
         "prior_research_links": [],
         "prior_notes": "Гайды для карт и разбор прогрессии Атласа. Ресурсы по PoE 2 включают планеры и персонажа из Runes of Aldur. Свежий Flame Link Luminary относится к PoE 1.\n\nВ подборке ronarray: авторские сборки и прогрессия на картах.",
         "limits": "Для прогноза меты 1.0 коэффициент пока не выставлен.",
-        "topic": "Builds & Guides"
+        "topic": "Builds & Guides",
+        "collection": "Builds & Guides · кадр 1"
       }
     },
     {
@@ -5171,7 +5580,8 @@
         "prior_research_links": [],
         "prior_notes": "Специализируется на ловушках, минах и боссах. Свежие гайды по Ward Shatter и Discharge относятся к PoE 1. Выбор трапера в PoE 2 из них не следует.\n\nВ подборке ronarray: механика ловушек и гранат.",
         "limits": "Для прогноза меты 1.0 коэффициент пока не выставлен.",
-        "topic": "Builds & Guides"
+        "topic": "Builds & Guides",
+        "collection": "Builds & Guides · кадр 1"
       }
     },
     {
@@ -5339,7 +5749,8 @@
         "prior_research_links": [],
         "prior_notes": "Делает гайды для HCSSF. Minion Cull Warper на Witchhunter показан в 0.5; свежий Bleed Slams Slayer относится к PoE 1.\n\nВ подборке ronarray: подробные разборы взаимодействий механик.",
         "limits": "Для прогноза меты 1.0 коэффициент пока не выставлен.",
-        "topic": "Builds & Guides"
+        "topic": "Builds & Guides",
+        "collection": "Builds & Guides · кадр 1"
       }
     },
     {
@@ -5515,7 +5926,8 @@
         "prior_research_links": [],
         "prior_notes": "На 1.0 публикует старт через Shadow Assassin с двумя кинжалами: Blade of Night, Shadow Extraction, Shadow Assault. После патчноутов вышли финальный разбор и письменный гайд.\n\nВ подборке ronarray: быстрая прокачка и стартеры.",
         "limits": "Вес относится к материалам перед 1.0. Личный старт отмечен при наличии заявления автора.",
-        "topic": "Builds & Guides"
+        "topic": "Builds & Guides",
+        "collection": "Builds & Guides · кадр 1"
       }
     },
     {
@@ -5668,7 +6080,2658 @@
         "prior_research_links": [],
         "prior_notes": "Для старта выбрал Witch / Infernalist через растения. Выложил таблицу с расчётами и две доски с теорикрафтом; Poison Daggers Oracle разбирает отдельно.\n\nВ подборке ronarray: нестандартные применения метовых механик.",
         "limits": "Вес относится к материалам перед 1.0. Личный старт отмечен при наличии заявления автора.",
-        "topic": "Builds & Guides"
+        "topic": "Builds & Guides",
+        "collection": "Builds & Guides · кадр 1"
+      }
+    },
+    {
+      "id": "animeprincess",
+      "name": "anime princess",
+      "handle": "@anime.princess",
+      "lang": "en",
+      "weight": 0.75,
+      "summary": "После патчноутов выбрал Sorceress / Spark Stormweaver. 4 декабря колебался между Stormweaver и Lich: хотел хорошо зачищать карты и переживать ошибки на боссах за счёт ES и восстановления. Критический триггер Comet теперь считает слабым; оценивает замену через Cast on Elemental Ailment.",
+      "picks": [
+        {
+          "classId": "Sorceress",
+          "spec": "Stormweaver",
+          "build": "Spark",
+          "archetypes": [
+            "Заклинания",
+            "Молния"
+          ],
+          "role": "start",
+          "source": "https://www.youtube.com/watch?v=08EkW9JsQ5w&t=1082s"
+        },
+        {
+          "classId": "",
+          "spec": "",
+          "build": "Cast on Critical + Comet",
+          "archetypes": [
+            "Заклинания",
+            "Триггеры"
+          ],
+          "role": "doubt",
+          "source": "https://www.youtube.com/watch?v=08EkW9JsQ5w&t=71s"
+        },
+        {
+          "classId": "",
+          "spec": "",
+          "build": "Cast on Elemental Ailment + Comet (теория)",
+          "archetypes": [
+            "Заклинания",
+            "Триггеры"
+          ],
+          "role": "lean",
+          "source": "https://www.youtube.com/watch?v=08EkW9JsQ5w&t=286s"
+        }
+      ],
+      "original": {
+        "name": "anime princess",
+        "language_group": "Англоязычные",
+        "weight": 0.75,
+        "exilecon_2026_auckland": {
+          "status": "unknown",
+          "url": "",
+          "note": "нет подтверждения"
+        },
+        "prerelease_hands_on_poe2_1_0": {
+          "status": "unknown",
+          "url": "",
+          "note": "нет подтверждения"
+        },
+        "sources": [
+          {
+            "url": "https://www.youtube.com/@anime.princess",
+            "label": "YouTube · канал",
+            "note": "Основной канал автора.",
+            "kind": "channel",
+            "provenance": "https://www.youtube.com/watch?v=bdmdrArjksU&t=250s",
+            "link_check": {
+              "status": 200,
+              "result": "responded"
+            }
+          },
+          {
+            "url": "https://www.twitch.tv/animeprincess",
+            "label": "Twitch",
+            "note": "Указано в профиле или описании ролика автора.",
+            "kind": "channel",
+            "provenance": "https://www.youtube.com/@anime.princess/about",
+            "link_check": {
+              "status": 200,
+              "result": "responded"
+            }
+          },
+          {
+            "url": "https://twitter.com/_animeprincess_",
+            "label": "Twitter",
+            "note": "Указано в профиле или описании ролика автора.",
+            "kind": "channel",
+            "provenance": "https://www.youtube.com/@anime.princess/about",
+            "link_check": {
+              "status": 403,
+              "result": "restricted"
+            }
+          },
+          {
+            "url": "https://discord.gg/RxCxUZSf3B",
+            "label": "Discord Server",
+            "note": "Указано в профиле или описании ролика автора.",
+            "kind": "channel",
+            "provenance": "https://www.youtube.com/@anime.princess/about",
+            "link_check": {
+              "status": 200,
+              "result": "invite_valid"
+            }
+          },
+          {
+            "url": "https://mobalytics.gg/poe-2/builds/animeprincess-stormweaver-sorc-league-starter",
+            "label": "Mobalytics · animeprincess stormweaver sorc league starter",
+            "note": "Обновление 8 декабря. Начинает кампанию через Spark и Orb of Storms. Сам предупреждает, что переписывает гайд: разделы про Interludes и переход в CoC Comet описывают 0.5.",
+            "kind": "resource",
+            "provenance": "https://www.youtube.com/watch?v=08EkW9JsQ5w",
+            "link_check": {
+              "status": 403,
+              "result": "restricted"
+            }
+          },
+          {
+            "url": "https://www.pathofexile.com/account/view-profile/xsnowingx-1952",
+            "label": "Профиль Path of Exile",
+            "note": "Указано в профиле или описании ролика автора.",
+            "kind": "resource",
+            "provenance": "https://www.youtube.com/watch?v=08EkW9JsQ5w",
+            "link_check": {
+              "status": 403,
+              "result": "restricted"
+            }
+          },
+          {
+            "url": "https://www.instagram.com/everything_was_beautiful_/",
+            "label": "Instagram",
+            "note": "Указано в профиле или описании ролика автора.",
+            "kind": "channel",
+            "provenance": "https://www.youtube.com/watch?v=08EkW9JsQ5w",
+            "link_check": {
+              "status": 200,
+              "result": "responded"
+            }
+          },
+          {
+            "url": "https://www.patreon.com/anime_princess",
+            "label": "Patreon",
+            "note": "Указано в профиле или описании ролика автора.",
+            "kind": "channel",
+            "provenance": "https://www.youtube.com/watch?v=08EkW9JsQ5w",
+            "link_check": {
+              "status": 200,
+              "result": "responded"
+            }
+          },
+          {
+            "url": "https://www.youtube.com/@anime.princessVODS",
+            "label": "YouTube · подкаст / записи",
+            "note": "Указано в профиле или описании ролика автора.",
+            "kind": "channel",
+            "provenance": "https://www.youtube.com/watch?v=08EkW9JsQ5w",
+            "link_check": {
+              "status": 200,
+              "result": "responded"
+            }
+          },
+          {
+            "url": "https://mobalytics.gg/poe-2/profile/animeprincess/guides/path-of-exile-2-poe-2-1-0-class-guide-all-classes-and-ascendancies-explained",
+            "label": "Mobalytics · path of exile 2 poe 2 1 0 class guide all classes and ascendancies explained",
+            "note": "До патчноутов рассматривал Stormweaver и Lich. Варианты для новичка зависят от привычного типа боя. Другие классы в обзоре не означают голос за их метовость.",
+            "kind": "resource",
+            "provenance": "https://www.youtube.com/watch?v=4As9QONbQ3o",
+            "link_check": {
+              "status": 403,
+              "result": "restricted"
+            }
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=08EkW9JsQ5w",
+            "label": "Cast on Crit Is DEAD… Stormweaver Is Back! | PoE 2 1.0",
+            "note": "1:11 ослабления старого CoC, 4:46 идея через состояние, 9:52 что случилось со Spark, 18:02 личный старт.",
+            "kind": "resource",
+            "link_check": {
+              "status": 200,
+              "result": "responded"
+            }
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=4As9QONbQ3o",
+            "label": "Don't Pick Your PoE 2 1.0 Class Until You Watch This",
+            "note": "Указано в профиле или описании ролика автора.",
+            "kind": "resource",
+            "link_check": {
+              "status": 200,
+              "result": "responded"
+            }
+          },
+          {
+            "url": "https://mobalytics.gg/poe-2/profile/animeprincess",
+            "label": "Mobalytics · профиль",
+            "note": "Профиль с гайдами и сборками; Mobalytics указывает автора в разделе Partners.",
+            "kind": "resource",
+            "provenance": "https://mobalytics.gg/poe-2/creators",
+            "link_check": {
+              "status": 403,
+              "result": "restricted"
+            }
+          },
+          {
+            "url": "https://www.reddit.com/r/pathofexile2builds/comments/1v89798/upgrade_stormweaver_coc_or_switch_to_gemling/",
+            "label": "Reddit · стоимость развития Spark",
+            "note": "У игрока переход к дорогим улучшениям Spark/CoC оказался сложнее ожидаемого. Отзыв о конкретном персонаже и бюджете прошлого патча.",
+            "kind": "resource",
+            "link_check": {
+              "status": 403,
+              "result": "restricted"
+            }
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=bdmdrArjksU&t=250s",
+            "label": "ronarray · Builds & Guides · 4:10",
+            "note": "Заклинатели и варианты Spark.",
+            "kind": "resource",
+            "link_check": {
+              "status": 200,
+              "result": "responded"
+            }
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=08EkW9JsQ5w&t=1082s",
+            "label": "Основание · Spark",
+            "note": "",
+            "kind": "resource",
+            "link_check": {
+              "status": 200,
+              "result": "responded"
+            }
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=08EkW9JsQ5w&t=71s",
+            "label": "Основание · Cast on Critical + Comet",
+            "note": "",
+            "kind": "resource",
+            "link_check": {
+              "status": 200,
+              "result": "responded"
+            }
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=08EkW9JsQ5w&t=286s",
+            "label": "Основание · Cast on Elemental Ailment + Comet (теория)",
+            "note": "",
+            "kind": "resource",
+            "link_check": {
+              "status": 200,
+              "result": "responded"
+            }
+          }
+        ],
+        "profile_and_evidence_pages": [
+          "https://www.youtube.com/watch?v=bdmdrArjksU&t=250s",
+          "https://www.youtube.com/@anime.princess/about",
+          "https://www.youtube.com/watch?v=08EkW9JsQ5w",
+          "https://www.youtube.com/watch?v=4As9QONbQ3o",
+          "https://mobalytics.gg/poe-2/creators"
+        ],
+        "prior_research_links": [],
+        "prior_notes": "После патчноутов выбрал Sorceress / Spark Stormweaver. 4 декабря колебался между Stormweaver и Lich: хотел хорошо зачищать карты и переживать ошибки на боссах за счёт ES и восстановления. Критический триггер Comet теперь считает слабым; оценивает замену через Cast on Elemental Ailment.\n\nСпециализация по подборке ronarray: Заклинатели и варианты Spark.",
+        "limits": "Гайд использует кадры GGG и других авторов. Личный предрелизный тест и поездка в Окленд не подтверждены. Вариант Cast on Elemental Ailment — теория.",
+        "topic": "Builds & Guides",
+        "collection": "Builds & Guides · кадр 2"
+      }
+    },
+    {
+      "id": "travic",
+      "name": "Travic",
+      "handle": "@Travic_",
+      "lang": "en",
+      "weight": 0.75,
+      "summary": "3 декабря объявил Shadow своим стартовым классом. Склонялся к Infiltrator через ловушки и выход из Stealth, оставляя выбор восхождения до полного показа Assassin. Хочет проходить сюжет без гонки и публиковать обновления на Twitch и YouTube.",
+      "picks": [
+        {
+          "classId": "Shadow",
+          "spec": "",
+          "build": "Shadow; выбор восхождения оставлен открытым",
+          "archetypes": [],
+          "role": "start",
+          "source": "https://www.youtube.com/watch?v=mYKJBuu089A"
+        },
+        {
+          "classId": "Shadow",
+          "spec": "Infiltrator",
+          "build": "Ловушки и Stealth",
+          "archetypes": [
+            "Ловушки"
+          ],
+          "role": "lean",
+          "source": "https://www.youtube.com/watch?v=mYKJBuu089A&t=617s"
+        }
+      ],
+      "original": {
+        "name": "Travic",
+        "language_group": "Англоязычные",
+        "weight": 0.75,
+        "exilecon_2026_auckland": {
+          "status": "unknown",
+          "url": "",
+          "note": "нет подтверждения"
+        },
+        "prerelease_hands_on_poe2_1_0": {
+          "status": "unknown",
+          "url": "",
+          "note": "нет подтверждения"
+        },
+        "sources": [
+          {
+            "url": "https://www.youtube.com/@Travic_",
+            "label": "YouTube · канал",
+            "note": "Основной канал автора.",
+            "kind": "channel",
+            "provenance": "https://www.youtube.com/watch?v=bdmdrArjksU&t=250s",
+            "link_check": {
+              "status": 200,
+              "result": "responded"
+            }
+          },
+          {
+            "url": "https://www.twitch.tv/travic",
+            "label": "Twitch",
+            "note": "Указано в профиле или описании ролика автора.",
+            "kind": "channel",
+            "provenance": "https://www.youtube.com/@Travic_/about",
+            "link_check": {
+              "status": 200,
+              "result": "responded"
+            }
+          },
+          {
+            "url": "https://twitter.com/travic626",
+            "label": "Twitter",
+            "note": "Указано в профиле или описании ролика автора.",
+            "kind": "channel",
+            "provenance": "https://www.youtube.com/@Travic_/about",
+            "link_check": {
+              "status": 403,
+              "result": "restricted"
+            }
+          },
+          {
+            "url": "https://www.tiktok.com/@travic626",
+            "label": "TikTok",
+            "note": "Указано в профиле или описании ролика автора.",
+            "kind": "channel",
+            "provenance": "https://www.youtube.com/@Travic_/about",
+            "link_check": {
+              "status": 200,
+              "result": "responded"
+            }
+          },
+          {
+            "url": "https://discord.gg/travic",
+            "label": "Discord",
+            "note": "Указано в профиле или описании ролика автора.",
+            "kind": "channel",
+            "provenance": "https://www.youtube.com/watch?v=gRjQT-PT9o0",
+            "link_check": {
+              "status": 200,
+              "result": "invite_valid"
+            }
+          },
+          {
+            "url": "https://mobalytics.gg/poe-2/builds/cluster-grenade-mortal-cannon-gemling",
+            "label": "Mobalytics · cluster grenade mortal cannon gemling",
+            "note": "Указано в профиле или описании ролика автора.",
+            "kind": "resource",
+            "provenance": "https://www.youtube.com/watch?v=ypMMErG5n1w",
+            "link_check": {
+              "status": null,
+              "result": "not_verified"
+            }
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=mYKJBuu089A",
+            "label": "Why I'm Clicking SHADOW | Infiltrator Ascendancy Reveal Reaction | PoE2 Conquerors of Wraeclast",
+            "note": "0:45 — почему Shadow; 4:48 — яд и ловушки; 5:45 — механические тотемы; 7:08 — нравится игра от невидимости; 10:17 — сравнение с Assassin. Названный план предшествует патчноутам.",
+            "kind": "resource",
+            "link_check": {
+              "status": 200,
+              "result": "responded"
+            }
+          },
+          {
+            "url": "https://mobalytics.gg/poe-2/profile/dee73cb0-b036-4541-a167-fc00d11f9016",
+            "label": "Mobalytics · профиль Travic",
+            "note": "Авторский профиль по прямой ссылке из списка Partners.",
+            "kind": "resource",
+            "provenance": "https://mobalytics.gg/poe-2/creators",
+            "link_check": {
+              "status": 403,
+              "result": "restricted"
+            }
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=_0vNebUTGug",
+            "label": "787Prada · ссылка на прокачку Travic",
+            "note": "В планах на 0.5.5 другой автор ссылается на гайд Travic по Twister. Архивная рекомендация конкретной прокачки.",
+            "kind": "resource",
+            "link_check": {
+              "status": 200,
+              "result": "responded"
+            }
+          },
+          {
+            "url": "https://mobalytics.gg/poe-2/profile/travic/builds/towerless-ritual-farming-cheap-free-deferment-multiple-rerolls",
+            "label": "Mobalytics · архив гайда по Ritual",
+            "note": "Авторская письменная стратегия и расчёт скидок для 0.3.1. В описании видео Travic отмечает помощь Lang.",
+            "kind": "resource",
+            "provenance": "https://www.youtube.com/watch?v=TmeGrayqaGQ",
+            "link_check": {
+              "status": 403,
+              "result": "restricted"
+            }
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=bdmdrArjksU&t=250s",
+            "label": "ronarray · Builds & Guides · 4:10",
+            "note": "Бюджетные версии популярных билдов.",
+            "kind": "resource",
+            "link_check": {
+              "status": 200,
+              "result": "responded"
+            }
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=mYKJBuu089A&t=617s",
+            "label": "Основание · Ловушки и Stealth",
+            "note": "",
+            "kind": "resource",
+            "link_check": {
+              "status": 200,
+              "result": "responded"
+            }
+          }
+        ],
+        "profile_and_evidence_pages": [
+          "https://www.youtube.com/watch?v=bdmdrArjksU&t=250s",
+          "https://www.youtube.com/@Travic_/about",
+          "https://www.youtube.com/watch?v=gRjQT-PT9o0",
+          "https://www.youtube.com/watch?v=ypMMErG5n1w",
+          "https://mobalytics.gg/poe-2/creators",
+          "https://www.youtube.com/watch?v=TmeGrayqaGQ"
+        ],
+        "prior_research_links": [],
+        "prior_notes": "3 декабря объявил Shadow своим стартовым классом. Склонялся к Infiltrator через ловушки и выход из Stealth, оставляя выбор восхождения до полного показа Assassin. Хочет проходить сюжет без гонки и публиковать обновления на Twitch и YouTube.\n\nСпециализация по подборке ronarray: Бюджетные версии популярных билдов.",
+        "limits": "Реакция на показ GGG. В проверенных публикациях не найдено подтверждения пересмотра выбора после патчноутов, готового планера 1.0, участия в ExileCon или собственного теста PoE 2 1.0.",
+        "topic": "Builds & Guides",
+        "collection": "Builds & Guides · кадр 2"
+      }
+    },
+    {
+      "id": "ventrua",
+      "name": "Ventrua",
+      "handle": "@Ventrua",
+      "lang": "en",
+      "weight": 0.75,
+      "summary": "27 ноября опубликовал запись своего плейтеста в Мюнхене. В пятом акте играл за Shadow через ловушки, кинжалы и Stealth использовал для передвижения. Отдельно показывает Gas Trap, Null Trap и сочетание через Impale.",
+      "picks": [
+        {
+          "classId": "Shadow",
+          "spec": "",
+          "build": "Ловушки: Gas Trap, Null Trap, Impale; движение через Shroud",
+          "archetypes": [
+            "Ловушки",
+            "Кинжалы"
+          ],
+          "role": "test",
+          "source": "https://www.youtube.com/watch?v=etuJemFR-oo"
+        }
+      ],
+      "original": {
+        "name": "Ventrua",
+        "language_group": "Англоязычные",
+        "weight": 0.75,
+        "exilecon_2026_auckland": {
+          "status": "unknown",
+          "url": "",
+          "note": "нет подтверждения"
+        },
+        "prerelease_hands_on_poe2_1_0": {
+          "status": "yes",
+          "url": "https://www.youtube.com/watch?v=etuJemFR-oo",
+          "note": "Мюнхенский показ 1.0. Собственная запись Shadow в акте 5, автор разбирает протестированные ловушки и кинжалы."
+        },
+        "sources": [
+          {
+            "url": "https://www.youtube.com/@Ventrua",
+            "label": "YouTube · канал",
+            "note": "Основной канал автора.",
+            "kind": "channel",
+            "provenance": "https://www.youtube.com/watch?v=bdmdrArjksU&t=250s",
+            "link_check": {
+              "status": 200,
+              "result": "responded"
+            }
+          },
+          {
+            "url": "https://www.twitch.tv/ventrua",
+            "label": "Twitch",
+            "note": "Указано в профиле или описании ролика автора.",
+            "kind": "channel",
+            "provenance": "https://www.youtube.com/@Ventrua/about",
+            "link_check": {
+              "status": 200,
+              "result": "responded"
+            }
+          },
+          {
+            "url": "https://twitter.com/TheVentrua",
+            "label": "X / Twitter",
+            "note": "Указано в профиле или описании ролика автора.",
+            "kind": "channel",
+            "provenance": "https://www.youtube.com/watch?v=etuJemFR-oo",
+            "link_check": {
+              "status": 403,
+              "result": "restricted"
+            }
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=etuJemFR-oo",
+            "label": "Shadow - MY ACT 5 Playtest Experience",
+            "note": "0:36 — передвижение, 2:39 — Gas Trap, 2:53 — Null Trap, 3:45 — Impale, 5:53 — выводы. Сессия прошла до финальных патчноутов.",
+            "kind": "resource",
+            "link_check": {
+              "status": 200,
+              "result": "responded"
+            }
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=gEtYLH_XKjQ",
+            "label": "Fubgun · разбор игрового материала Ventrua",
+            "note": "Fubgun указал Ventrua среди трёх источников для разбора игровой записи Shadow в 1.0. Полезно сверять оценку обзорщика по собственному видео Ventrua.",
+            "kind": "resource",
+            "link_check": {
+              "status": 200,
+              "result": "responded"
+            }
+          },
+          {
+            "url": "https://www.reddit.com/r/pathofexile2builds/comments/1hdvqpa/minion_build/",
+            "label": "Reddit · ранний гайд по миньонам",
+            "note": "В обсуждении раннего доступа читателю рекомендуют видеогайды Ventrua по миньонам. Это узкая рекомендация, тестов 1.0 в ней нет.",
+            "kind": "resource",
+            "link_check": {
+              "status": 403,
+              "result": "restricted"
+            }
+          },
+          {
+            "url": "https://www.pathofexile.com/account/view-profile/Ventrua/characters",
+            "label": "PoE · официальный профиль персонажей",
+            "note": "Ссылка из описания ролика автора. Видимость персонажей зависит от настроек профиля.",
+            "kind": "resource",
+            "provenance": "https://www.youtube.com/watch?v=k_Rs2oFE-lY",
+            "link_check": {
+              "status": 403,
+              "result": "restricted"
+            }
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=bdmdrArjksU&t=250s",
+            "label": "ronarray · Builds & Guides · 4:10",
+            "note": "Разные архетипы, от луков до приспешников.",
+            "kind": "resource",
+            "link_check": {
+              "status": 200,
+              "result": "responded"
+            }
+          }
+        ],
+        "profile_and_evidence_pages": [
+          "https://www.youtube.com/watch?v=bdmdrArjksU&t=250s",
+          "https://www.youtube.com/@Ventrua/about",
+          "https://www.youtube.com/watch?v=etuJemFR-oo",
+          "https://www.youtube.com/watch?v=k_Rs2oFE-lY"
+        ],
+        "prior_research_links": [],
+        "prior_notes": "27 ноября опубликовал запись своего плейтеста в Мюнхене. В пятом акте играл за Shadow через ловушки, кинжалы и Stealth использовал для передвижения. Отдельно показывает Gas Trap, Null Trap и сочетание через Impale.\n\nСпециализация по подборке ronarray: Разные архетипы, от луков до приспешников.",
+        "limits": "Личный старт 1.0 и присутствие на ExileCon 2026 в Окленде не подтверждены. Его Elementalist Autobomber предназначен для версии 3.30 первой игры.",
+        "topic": "Builds & Guides",
+        "collection": "Builds & Guides · кадр 2"
+      }
+    },
+    {
+      "id": "scorpiusofficial",
+      "name": "Scorpius",
+      "handle": "@ScorpiusOfficial",
+      "lang": "en",
+      "weight": 0.75,
+      "summary": "После выхода патчноутов Scorpius указывает Shadow Assassin как свой старт. В акте I планирует Shroud, Shrapnel Trap и Viper Strike; ещё один слот отдаёт Freezing Trap или Ethereal Knives. Ловушки накапливают Impale, Viper Strike использует его вместе с ядом. Автор рассчитывает на мобильность и хороший клир, но предупреждает о требовательной ротации и подготовке на боссах.",
+      "picks": [
+        {
+          "classId": "Shadow",
+          "spec": "Assassin",
+          "build": "Shrapnel Trap + Viper Strike; Freezing Trap или Ethereal Knives",
+          "archetypes": [
+            "Ловушки",
+            "Кинжалы",
+            "Яд"
+          ],
+          "role": "start",
+          "source": "https://www.youtube.com/watch?v=N2YlFTcGpK0"
+        }
+      ],
+      "original": {
+        "name": "Scorpius",
+        "language_group": "Англоязычные",
+        "weight": 0.75,
+        "exilecon_2026_auckland": {
+          "status": "unknown",
+          "url": "",
+          "note": "нет подтверждения"
+        },
+        "prerelease_hands_on_poe2_1_0": {
+          "status": "unknown",
+          "url": "",
+          "note": "нет подтверждения"
+        },
+        "sources": [
+          {
+            "url": "https://www.youtube.com/@ScorpiusOfficial",
+            "label": "YouTube · канал",
+            "note": "Основной канал автора.",
+            "kind": "channel",
+            "provenance": "https://www.youtube.com/watch?v=bdmdrArjksU&t=250s",
+            "link_check": {
+              "status": 200,
+              "result": "responded"
+            }
+          },
+          {
+            "url": "https://www.twitch.tv/scorpiusofficial",
+            "label": "Twitch",
+            "note": "",
+            "kind": "channel",
+            "provenance": "https://www.youtube.com/@ScorpiusOfficial/about",
+            "link_check": {
+              "status": 200,
+              "result": "responded"
+            }
+          },
+          {
+            "url": "https://x.com/ScorpiusEnt",
+            "label": "Twitter",
+            "note": "",
+            "kind": "channel",
+            "provenance": "https://www.youtube.com/@ScorpiusOfficial/about",
+            "link_check": {
+              "status": 403,
+              "result": "restricted"
+            }
+          },
+          {
+            "url": "https://discord.gg/WFMVtP4qcx",
+            "label": "Discord",
+            "note": "",
+            "kind": "channel",
+            "provenance": "https://www.youtube.com/@ScorpiusOfficial/about",
+            "link_check": {
+              "status": 200,
+              "result": "invite_valid"
+            }
+          },
+          {
+            "url": "https://www.tiktok.com/@scorpiusent",
+            "label": "TikTok",
+            "note": "",
+            "kind": "channel",
+            "provenance": "https://www.youtube.com/@ScorpiusOfficial/about",
+            "link_check": {
+              "status": 200,
+              "result": "responded"
+            }
+          },
+          {
+            "url": "https://mobalytics.gg/poe-2/profile/scorpius/builds/ultimate-shadow-league-starter-guide",
+            "label": "Mobalytics · ultimate shadow league starter guide",
+            "note": "Обновлено 8 декабря. Описаны альтернативные ротации, сильные стороны и ограничения. Сохраняется допатчевая оговорка.",
+            "kind": "resource",
+            "provenance": "https://www.youtube.com/watch?v=N2YlFTcGpK0",
+            "link_check": {
+              "status": 403,
+              "result": "restricted"
+            }
+          },
+          {
+            "url": "https://scented-loan-6a9.notion.site/Scorps-PoE2-1-0-Patch-Notes-Summary-4301f448dad081648aa6c5a842ebafef?source=copy_link",
+            "label": "Notion · сводка патчноутов 1.0",
+            "note": "Конспект автора по бафам и нерфам, привязан к его ролику после публикации GGG.",
+            "kind": "resource",
+            "provenance": "https://www.youtube.com/watch?v=N2YlFTcGpK0",
+            "link_check": {
+              "status": 200,
+              "result": "responded"
+            }
+          },
+          {
+            "url": "https://mobalytics.gg/poe-2/profile/scorpius/builds",
+            "label": "Mobalytics · профиль и сборки",
+            "note": "",
+            "kind": "resource",
+            "provenance": "https://www.youtube.com/watch?v=N2YlFTcGpK0",
+            "link_check": {
+              "status": 403,
+              "result": "restricted"
+            }
+          },
+          {
+            "url": "https://kick.com/scorpiusofficial",
+            "label": "Kick",
+            "note": "",
+            "kind": "resource",
+            "provenance": "https://www.youtube.com/watch?v=N2YlFTcGpK0",
+            "link_check": {
+              "status": 200,
+              "result": "responded"
+            }
+          },
+          {
+            "url": "https://www.youtube.com/playlist?list=PLY7l_yvA8lRY1iVnNfpNnlm8zW0gfY5jB",
+            "label": "YouTube · подкаст / записи",
+            "note": "",
+            "kind": "channel",
+            "provenance": "https://www.youtube.com/watch?v=N2YlFTcGpK0",
+            "link_check": {
+              "status": 200,
+              "result": "responded"
+            }
+          },
+          {
+            "url": "https://docs.google.com/spreadsheets/d/19tjoEnmA5Ln2tvOdc9do6wfVeWCRdjHpy_cuJk-8Lm4/edit?usp=sharing",
+            "label": "Google Sheets · сборки 0.5.5",
+            "note": "",
+            "kind": "resource",
+            "provenance": "https://www.youtube.com/watch?v=KM8Rj4789Mo",
+            "link_check": {
+              "status": 200,
+              "result": "responded"
+            }
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=N2YlFTcGpK0",
+            "label": "PoE2 1.0 Patch Notes: Every Buff & Nerf That Matters!",
+            "note": "",
+            "kind": "resource",
+            "link_check": {
+              "status": 200,
+              "result": "responded"
+            }
+          },
+          {
+            "url": "https://www.reddit.com/r/PathOfExile2/comments/1uzpxue/new_to_the_game/",
+            "label": "Reddit · отзывы о гайдах Scorpius (0.5)",
+            "note": "Чужое обсуждение от 18 июля; игрок описал прокачку до 98-го по гайду Whirling Assault. Не подтверждает новый Assassin.",
+            "kind": "resource",
+            "link_check": {
+              "status": 403,
+              "result": "restricted"
+            }
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=bdmdrArjksU&t=250s",
+            "label": "ronarray · Builds & Guides · 4:10",
+            "note": "Стихийный урон и ближний бой.",
+            "kind": "resource",
+            "link_check": {
+              "status": 200,
+              "result": "responded"
+            }
+          },
+          {
+            "url": "https://mobalytics.gg/poe-2/profile/scorpius",
+            "label": "Mobalytics · профиль автора",
+            "note": "Каталог билдов автора на Mobalytics.",
+            "kind": "resource",
+            "provenance": "https://mobalytics.gg/poe-2/creators",
+            "link_check": {
+              "status": 403,
+              "result": "restricted"
+            }
+          }
+        ],
+        "profile_and_evidence_pages": [
+          "https://www.youtube.com/watch?v=bdmdrArjksU&t=250s",
+          "https://www.youtube.com/@ScorpiusOfficial/about",
+          "https://www.youtube.com/watch?v=N2YlFTcGpK0",
+          "https://www.youtube.com/watch?v=KM8Rj4789Mo",
+          "https://mobalytics.gg/poe-2/creators"
+        ],
+        "prior_research_links": [],
+        "prior_notes": "После выхода патчноутов Scorpius указывает Shadow Assassin как свой старт. В акте I планирует Shroud, Shrapnel Trap и Viper Strike; ещё один слот отдаёт Freezing Trap или Ethereal Knives. Ловушки накапливают Impale, Viper Strike использует его вместе с ядом. Автор рассчитывает на мобильность и хороший клир, но предупреждает о требовательной ротации и подготовке на боссах.\n\nСпециализация по подборке ronarray: Стихийный урон и ближний бой.",
+        "limits": "Видео 8 декабря разбирает опубликованные патчноуты. В письменном гайде даже после обновления 8 декабря осталась пометка об экспериментальном плане до патчноутов и полного дерева. Боевого теста этой ротации в 1.0 и подтверждения личного участия в ExileCon или плейтесте не найдено.",
+        "topic": "Builds & Guides",
+        "collection": "Builds & Guides · кадр 2"
+      }
+    },
+    {
+      "id": "skadooshpoe",
+      "name": "Skadoosh",
+      "handle": "@SkadooshPoE",
+      "lang": "en",
+      "weight": null,
+      "summary": "На 8 декабря личный стартер и оценка меты 1.0 не обнаружены. Skadoosh подробно документирует нестандартные сборки раннего доступа. Для Decompose Pathfinder показывает персонажа и механику жертвоприношения Blood Elemental, разделяет варианты прокачки и эндгейма. В старом обсуждении предупреждает, что вариант Corrupting Cry Gemling требует персонажа, уже прошедшего кампанию.",
+      "picks": [],
+      "original": {
+        "name": "Skadoosh",
+        "language_group": "Англоязычные",
+        "weight": null,
+        "exilecon_2026_auckland": {
+          "status": "unknown",
+          "url": "",
+          "note": "нет подтверждения"
+        },
+        "prerelease_hands_on_poe2_1_0": {
+          "status": "unknown",
+          "url": "",
+          "note": "нет подтверждения"
+        },
+        "sources": [
+          {
+            "url": "https://www.youtube.com/@SkadooshPoE",
+            "label": "YouTube · канал",
+            "note": "Основной канал автора.",
+            "kind": "channel",
+            "provenance": "https://www.youtube.com/watch?v=bdmdrArjksU&t=250s",
+            "link_check": {
+              "status": 200,
+              "result": "responded"
+            }
+          },
+          {
+            "url": "https://mobalytics.gg/poe-2/builds/skadoosh-decompose-pathfinder",
+            "label": "Mobalytics · skadoosh decompose pathfinder",
+            "note": "",
+            "kind": "resource",
+            "provenance": "https://www.youtube.com/watch?v=nw3Sw4__6Vg",
+            "link_check": {
+              "status": 403,
+              "result": "restricted"
+            }
+          },
+          {
+            "url": "https://mobalytics.gg/poe-2/builds/pathfinder-leveling-skadoosh",
+            "label": "Mobalytics · pathfinder leveling skadoosh",
+            "note": "",
+            "kind": "resource",
+            "provenance": "https://www.youtube.com/watch?v=nw3Sw4__6Vg",
+            "link_check": {
+              "status": 403,
+              "result": "restricted"
+            }
+          },
+          {
+            "url": "https://www.twitch.tv/skadoosh_c",
+            "label": "Twitch",
+            "note": "",
+            "kind": "channel",
+            "provenance": "https://www.youtube.com/watch?v=nw3Sw4__6Vg",
+            "link_check": {
+              "status": 200,
+              "result": "responded"
+            }
+          },
+          {
+            "url": "https://poe.ninja/poe2/profile/ITheCon-2183/runesofaldur/character/SkadooshFartedAgain",
+            "label": "poe.ninja · персонаж / планер (архив)",
+            "note": "",
+            "kind": "resource",
+            "provenance": "https://www.youtube.com/watch?v=nw3Sw4__6Vg",
+            "link_check": {
+              "status": 200,
+              "result": "responded"
+            }
+          },
+          {
+            "url": "https://mobalytics.gg/poe-2/builds/balrog-fire-bear-smith",
+            "label": "Mobalytics · balrog fire bear smith",
+            "note": "",
+            "kind": "resource",
+            "provenance": "https://www.youtube.com/watch?v=CoskGFogxhA",
+            "link_check": {
+              "status": 403,
+              "result": "restricted"
+            }
+          },
+          {
+            "url": "https://www.reddit.com/user/RTheCon/",
+            "label": "Reddit · автор u/RTheCon",
+            "note": "В профиле указано имя Skadoosh, в посте автор привязывает свой ролик, гайд и персонажа.",
+            "kind": "channel",
+            "provenance": "https://www.reddit.com/r/pathofexile2builds/comments/1uvjgs1/fartfinder_decompose_corpsewade_pathfinder_now/",
+            "link_check": {
+              "status": 403,
+              "result": "restricted"
+            }
+          },
+          {
+            "url": "https://www.reddit.com/r/pathofexile2builds/comments/1uvjgs1/fartfinder_decompose_corpsewade_pathfinder_now/",
+            "label": "Reddit · авторский разбор и ответы о Pathfinder 0.5",
+            "note": "Тред июля, материалы раннего доступа.",
+            "kind": "resource",
+            "link_check": {
+              "status": 403,
+              "result": "restricted"
+            }
+          },
+          {
+            "url": "https://mobalytics.gg/poe-2/profile/skadoosh/builds",
+            "label": "Mobalytics · все сборки",
+            "note": "Доступны авторские варианты. Проверять дату и лигу каждой записи.",
+            "kind": "resource",
+            "provenance": "https://www.reddit.com/r/pathofexile2builds/comments/1uvjgs1/fartfinder_decompose_corpsewade_pathfinder_now/",
+            "link_check": {
+              "status": 403,
+              "result": "restricted"
+            }
+          },
+          {
+            "url": "https://mobalytics.gg/poe-2/builds/corrupting-cry-gemling-skadoosh",
+            "label": "Mobalytics · Corrupting Cry Gemling (ранний доступ)",
+            "note": "Сам автор дал ссылку, обсуждая варианты с малым количеством нажатий и требования к старту.",
+            "kind": "resource",
+            "provenance": "https://www.reddit.com/user/RTheCon/comments/",
+            "link_check": {
+              "status": 403,
+              "result": "restricted"
+            }
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=nw3Sw4__6Vg",
+            "label": "YouTube · демонстрация Decompose в 0.5",
+            "note": "Таймкод 1:37 — как работает сборка, 22:03 — предметы.",
+            "kind": "resource",
+            "provenance": "https://www.reddit.com/r/pathofexile2builds/comments/1uvjgs1/fartfinder_decompose_corpsewade_pathfinder_now/",
+            "link_check": {
+              "status": 200,
+              "result": "responded"
+            }
+          },
+          {
+            "url": "https://www.reddit.com/r/pathofexile2builds/comments/1ijchcg",
+            "label": "Reddit · опыт с Decompose Pathfinder",
+            "note": "Игрок описал прохождение T15 на гибриде версии Skadoosh и варианта с усиленным энергетическим щитом.",
+            "kind": "resource",
+            "link_check": {
+              "status": 403,
+              "result": "restricted"
+            }
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=bdmdrArjksU&t=250s",
+            "label": "ronarray · Builds & Guides · 4:10",
+            "note": "Pathfinder и яды.",
+            "kind": "resource",
+            "link_check": {
+              "status": 200,
+              "result": "responded"
+            }
+          },
+          {
+            "url": "https://mobalytics.gg/poe-2/profile/skadoosh",
+            "label": "Mobalytics · профиль автора",
+            "note": "Каталог билдов автора на Mobalytics.",
+            "kind": "resource",
+            "provenance": "https://mobalytics.gg/poe-2/creators",
+            "link_check": {
+              "status": 403,
+              "result": "restricted"
+            }
+          }
+        ],
+        "profile_and_evidence_pages": [
+          "https://www.youtube.com/watch?v=bdmdrArjksU&t=250s",
+          "https://www.youtube.com/watch?v=nw3Sw4__6Vg",
+          "https://www.youtube.com/watch?v=CoskGFogxhA",
+          "https://www.reddit.com/r/pathofexile2builds/comments/1uvjgs1/fartfinder_decompose_corpsewade_pathfinder_now/",
+          "https://www.reddit.com/user/RTheCon/comments/",
+          "https://mobalytics.gg/poe-2/creators"
+        ],
+        "prior_research_links": [],
+        "prior_notes": "На 8 декабря личный стартер и оценка меты 1.0 не обнаружены. Skadoosh подробно документирует нестандартные сборки раннего доступа. Для Decompose Pathfinder показывает персонажа и механику жертвоприношения Blood Elemental, разделяет варианты прокачки и эндгейма. В старом обсуждении предупреждает, что вариант Corrupting Cry Gemling требует персонажа, уже прошедшего кампанию.\n\nСпециализация по подборке ronarray: Pathfinder и яды.",
+        "limits": "Свежий выбор на 1.0 проверен по YouTube, Mobalytics, Twitch и Reddit. Оценку старых сборок и реакции на чужое видео с Gamescom не засчитываем как рекомендации или личный плейтест 1.0. Текущая проверка не подтверждает ExileCon, ранний тест, собственные Telegram, Discord или Google Docs.",
+        "topic": "Builds & Guides",
+        "collection": "Builds & Guides · кадр 2"
+      }
+    },
+    {
+      "id": "kalltorak",
+      "name": "KallTorak",
+      "handle": "@KallTorak",
+      "lang": "en",
+      "weight": 0.5,
+      "summary": "Выделяет Rapid Shot у Наёмника за фоновую перезарядку. В разборе заметок 8 декабря критикует изменения Supporting Fire, Abyssal Lich и Sorcery Ward, отдельно отмечает усиление Pathfinder и Concoctions. Личный стартер на 1.0 не подтверждён.",
+      "picks": [
+        {
+          "classId": "Mercenary",
+          "spec": "",
+          "build": "Rapid Shot",
+          "archetypes": [
+            "Арбалеты"
+          ],
+          "role": "recommend",
+          "source": "https://www.youtube.com/watch?v=RfcCW5e7LGQ"
+        },
+        {
+          "classId": "Mercenary",
+          "spec": "Tactician",
+          "build": "Supporting Fire",
+          "archetypes": [
+            "Supporting Fire"
+          ],
+          "role": "doubt",
+          "source": "https://www.youtube.com/watch?v=8AsWSduI9zk&t=33s"
+        },
+        {
+          "classId": "",
+          "spec": "",
+          "build": "Thorns как личный старт",
+          "archetypes": [
+            "Шипы"
+          ],
+          "role": "doubt",
+          "source": "https://www.youtube.com/watch?v=OxMlVh3f7hY&t=420s"
+        }
+      ],
+      "original": {
+        "name": "KallTorak",
+        "language_group": "Англоязычные",
+        "weight": 0.5,
+        "exilecon_2026_auckland": {
+          "status": "yes",
+          "url": "https://www.youtube.com/watch?v=s0ygJXf7MlU",
+          "note": "Вышел на сцену ExileCon 2026 в Окленде вместе с Talkative Tri, MisoxShiru и DEADR4BB1T.",
+          "other_evidence": [
+            "https://www.youtube.com/watch?v=8CEAhCzmXJM&t=20610s"
+          ]
+        },
+        "prerelease_hands_on_poe2_1_0": {
+          "status": "yes",
+          "url": "https://www.youtube.com/watch?v=cuxUSHBoPeg",
+          "note": "На подкасте непосредственно с ExileCon участники, включая KallTorak, рассказывают о собственных впечатлениях от демо Shadow и Duelist на выставке.",
+          "other_evidence": [
+            "https://www.youtube.com/watch?v=RfcCW5e7LGQ"
+          ]
+        },
+        "sources": [
+          {
+            "url": "https://www.youtube.com/@KallTorak",
+            "label": "YouTube · канал",
+            "note": "Основной канал автора.",
+            "kind": "channel",
+            "provenance": "https://www.youtube.com/watch?v=bdmdrArjksU&t=250s",
+            "link_check": {
+              "status": 200,
+              "result": "responded"
+            }
+          },
+          {
+            "url": "https://store.steampowered.com/app/3353700/Card_Quest/",
+            "label": "Card Quest",
+            "note": "",
+            "kind": "resource",
+            "provenance": "https://www.youtube.com/@KallTorak/about",
+            "link_check": {
+              "status": 200,
+              "result": "responded"
+            }
+          },
+          {
+            "url": "https://www.twitch.tv/kall_torak",
+            "label": "Twitch",
+            "note": "",
+            "kind": "channel",
+            "provenance": "https://www.youtube.com/@KallTorak/about",
+            "link_check": {
+              "status": 200,
+              "result": "responded"
+            }
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=8AsWSduI9zk",
+            "label": "PoE 2 1.0 Patch Notes: My Favorite Builds Just Got DELETED",
+            "note": "0:33 Supporting Fire, 2:21 Abyssal Lich, 4:41 Sorcery Ward, 9:08 Brass Dome, 11:21 Pathfinder и Concoctions.",
+            "kind": "resource",
+            "link_check": {
+              "status": 200,
+              "result": "responded"
+            }
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=OxMlVh3f7hY",
+            "label": "I Won't Consider Thorns For My 1.0 League Start Unless GGG Changes These Things | Path of Exile 2",
+            "note": "",
+            "kind": "resource",
+            "link_check": {
+              "status": 200,
+              "result": "responded"
+            }
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=s0ygJXf7MlU",
+            "label": "ExileCon 2026 · участие",
+            "note": "Вышел на сцену ExileCon 2026 в Окленде вместе с Talkative Tri, MisoxShiru и DEADR4BB1T.",
+            "kind": "resource",
+            "link_check": {
+              "status": 200,
+              "result": "responded"
+            }
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=RfcCW5e7LGQ",
+            "label": "5 декабря • Rapid Shot",
+            "note": "Разбирает фоновую перезарядку и три восхождения Наёмника.",
+            "kind": "resource",
+            "provenance": "https://mobalytics.gg/poe-2/profile/kalltorak/builds",
+            "link_check": {
+              "status": 200,
+              "result": "responded"
+            }
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=OxMlVh3f7hY&t=420s",
+            "label": "8 октября • условия старта на шипах",
+            "note": "Отдельно обсуждает Attack Thorns, затем сам старт и Scavenged Plating. Условная позиция до релизных патчноутов.",
+            "kind": "resource",
+            "provenance": "https://www.youtube.com/watch?v=OxMlVh3f7hY",
+            "link_check": {
+              "status": 200,
+              "result": "responded"
+            }
+          },
+          {
+            "url": "https://mobalytics.gg/poe-2/profile/kalltorak/builds",
+            "label": "Планеры KallTorak",
+            "note": "Обновлённые 6 декабря гайды Thorns Warbringer и Supporting Fire Tactician всё ещё помечены 0.5.",
+            "kind": "resource",
+            "provenance": "https://www.youtube.com/watch?v=RfcCW5e7LGQ",
+            "link_check": {
+              "status": 403,
+              "result": "restricted"
+            }
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=8CEAhCzmXJM&t=20610s",
+            "label": "GGG • круглый стол в Окленде",
+            "note": "День 2, 5:43:30, ведущие Path 2 Exile.",
+            "kind": "resource",
+            "provenance": "https://www.youtube.com/watch?v=s0ygJXf7MlU",
+            "link_check": {
+              "status": 200,
+              "result": "responded"
+            }
+          },
+          {
+            "url": "https://podcasts.apple.com/gb/podcast/pathfinder-concoctions-are-still-not-getting-fixed/id1832640248?i=1000805800945",
+            "label": "Подкаст после мероприятия в Лос-Анджелесе",
+            "note": "Ведущие подтверждают участие Мисо и Калла в поездке.",
+            "kind": "resource",
+            "link_check": {
+              "status": 200,
+              "result": "responded"
+            }
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=qTQbLz_7uoM&t=107s",
+            "label": "Запись плейтеста • атрибуция Rapid Shot",
+            "note": "Разбор записей из Лос-Анджелеса указывает на KallTorak как источник демонстрации Rapid Shot.",
+            "kind": "resource",
+            "provenance": "https://www.youtube.com/watch?v=RfcCW5e7LGQ",
+            "link_check": {
+              "status": 200,
+              "result": "responded"
+            }
+          },
+          {
+            "url": "https://www.reddit.com/r/PathOfExile2/comments/1yez0u8/swords_or_daggers_i_might_go_crossbow_after_all/",
+            "label": "Reddit • обсуждение демонстрации Rapid Shot",
+            "note": "Тема сообщества 7 декабря, игроки обсуждают его тест и перезарядку.",
+            "kind": "resource",
+            "provenance": "https://www.youtube.com/watch?v=RfcCW5e7LGQ",
+            "link_check": {
+              "status": 403,
+              "result": "restricted"
+            }
+          },
+          {
+            "url": "https://www.reddit.com/user/Kalltorak-CG/",
+            "label": "Reddit • Kalltorak-CG",
+            "note": "Аккаунт автора в обсуждении интервью; участники адресуют ему вопросы про Pathfinder. Комментарии публики в треде отделены от его мнения.",
+            "kind": "channel",
+            "provenance": "https://www.reddit.com/r/PathOfExile2/comments/1ya5j3j/interview_groups_for_the_la_world_tour_event/",
+            "link_check": {
+              "status": 403,
+              "result": "restricted"
+            }
+          },
+          {
+            "url": "https://podcasts.apple.com/us/podcast/the-path-2-exile-podcast/id1832640248",
+            "label": "Apple Podcasts · The Path 2 Exile Podcast",
+            "note": "Совместный еженедельный подкаст с DEADRABB1T и MisoxShiru. В выпусках 69–73 есть материалы из Окленда, Мюнхена и Лос-Анджелеса.",
+            "kind": "resource",
+            "link_check": {
+              "status": 200,
+              "result": "responded"
+            }
+          },
+          {
+            "url": "https://anchor.fm/s/1076bece0/podcast/rss",
+            "label": "RSS · The Path 2 Exile Podcast",
+            "note": "Фид подкаста для автоматического поиска новых выпусков.",
+            "kind": "resource",
+            "provenance": "https://specstream.ai/data/podcasts/category/leisure-english/page/14",
+            "link_check": {
+              "status": 200,
+              "result": "responded"
+            }
+          },
+          {
+            "url": "https://mobalytics.gg/poe-2/profile/kalltorak",
+            "label": "Mobalytics · профиль KallTorak",
+            "note": "В каталоге площадки имеет статус Mobalytics Champion.",
+            "kind": "resource",
+            "provenance": "https://mobalytics.gg/poe-2/creators",
+            "link_check": {
+              "status": 403,
+              "result": "restricted"
+            }
+          },
+          {
+            "url": "https://www.reddit.com/r/pathofexile2builds/comments/1kqvz3f",
+            "label": "Reddit · опыт с Thorns Warbringer",
+            "note": "Игроку было сложно поддерживать выживаемость через leech по исходному гайду. Он показал свою переделку с усиленным энергетическим щитом.",
+            "kind": "resource",
+            "link_check": {
+              "status": 403,
+              "result": "restricted"
+            }
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=bdmdrArjksU&t=250s",
+            "label": "ronarray · Builds & Guides · 4:10",
+            "note": "Шипы и AFK-сборки.",
+            "kind": "resource",
+            "link_check": {
+              "status": 200,
+              "result": "responded"
+            }
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=8AsWSduI9zk&t=33s",
+            "label": "Основание · Supporting Fire",
+            "note": "",
+            "kind": "resource",
+            "link_check": {
+              "status": 200,
+              "result": "responded"
+            }
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=cuxUSHBoPeg",
+            "label": "Участие · плейтест 1.0",
+            "note": "На подкасте непосредственно с ExileCon участники, включая KallTorak, рассказывают о собственных впечатлениях от демо Shadow и Duelist на выставке.",
+            "kind": "resource",
+            "link_check": {
+              "status": 200,
+              "result": "responded"
+            }
+          }
+        ],
+        "profile_and_evidence_pages": [
+          "https://www.youtube.com/watch?v=bdmdrArjksU&t=250s",
+          "https://www.youtube.com/@KallTorak/about",
+          "https://mobalytics.gg/poe-2/profile/kalltorak/builds",
+          "https://www.youtube.com/watch?v=OxMlVh3f7hY",
+          "https://www.youtube.com/watch?v=RfcCW5e7LGQ",
+          "https://www.youtube.com/watch?v=s0ygJXf7MlU",
+          "https://www.reddit.com/r/PathOfExile2/comments/1ya5j3j/interview_groups_for_the_la_world_tour_event/",
+          "https://specstream.ai/data/podcasts/category/leisure-english/page/14",
+          "https://mobalytics.gg/poe-2/creators"
+        ],
+        "prior_research_links": [],
+        "prior_notes": "Выделяет Rapid Shot у Наёмника за фоновую перезарядку. В разборе заметок 8 декабря критикует изменения Supporting Fire, Abyssal Lich и Sorcery Ward, отдельно отмечает усиление Pathfinder и Concoctions. Личный стартер на 1.0 не подтверждён.\n\nСпециализация по подборке ronarray: Шипы и AFK-сборки.",
+        "limits": "Выпуск о Rapid Shot записан до финальных заметок. Оценку баффа Concoctions или нерфа Witchhunter не приравниваем к рекомендации класса. В октябре ставил условия для старта на Thorns; в декабре нашлась критика The Brass Dome, но не новое объявление старта на шипах.",
+        "topic": "Builds & Guides",
+        "collection": "Builds & Guides · кадр 2"
+      }
+    },
+    {
+      "id": "jaytx",
+      "name": "JayTX",
+      "handle": "@JayTX",
+      "lang": "en",
+      "weight": 0.75,
+      "summary": "В своей таблице на релиз 1.0 JayTX указал Essence Drain + Contagion в ранних актах с переходом на Ice Shot. Отдельно дал вариант ED + Contagion на всю кампанию по Tuadh. В эфирах перед релизом исследует Bleed. Класс и восхождение в релизной вкладке не указаны, ссылка на живого персонажа пока TBD.",
+      "picks": [
+        {
+          "classId": "",
+          "spec": "",
+          "build": "Essence Drain + Contagion → Ice Shot",
+          "archetypes": [
+            "Луки"
+          ],
+          "role": "start",
+          "source": "https://docs.google.com/spreadsheets/d/1Wg5baPcs8g2huDNImLGr-1Dh5rQR3DFNGXV0ioDEN24/edit#gid=1278234990"
+        }
+      ],
+      "original": {
+        "name": "JayTX",
+        "language_group": "Англоязычные",
+        "weight": 0.75,
+        "exilecon_2026_auckland": {
+          "status": "unknown",
+          "url": "https://www.youtube.com/post/Ugkx31zbSoxgslEUfY3aSSYb3wAa-ss_GYVZ",
+          "note": "JayTX публично сообщил о вылете на ExileCon 2026. Подтверждения непосредственно с площадки пока нет."
+        },
+        "prerelease_hands_on_poe2_1_0": {
+          "status": "unknown",
+          "url": "",
+          "note": "нет подтверждения"
+        },
+        "sources": [
+          {
+            "url": "https://www.youtube.com/@JayTX",
+            "label": "YouTube · канал",
+            "note": "Основной канал автора.",
+            "kind": "channel",
+            "provenance": "https://www.youtube.com/watch?v=bdmdrArjksU&t=250s",
+            "link_check": {
+              "status": 200,
+              "result": "responded"
+            }
+          },
+          {
+            "url": "https://www.twitch.tv/JayTX",
+            "label": "Twitch",
+            "note": "",
+            "kind": "channel",
+            "provenance": "https://www.youtube.com/@JayTX/about",
+            "link_check": {
+              "status": 200,
+              "result": "responded"
+            }
+          },
+          {
+            "url": "https://discord.gg/UsVv5kXfPJ",
+            "label": "Discord",
+            "note": "",
+            "kind": "channel",
+            "provenance": "https://www.youtube.com/@JayTX/about",
+            "link_check": {
+              "status": 200,
+              "result": "invite_valid"
+            }
+          },
+          {
+            "url": "https://www.pathofexile.com/account/view-profile/JayTX-4704",
+            "label": "PoE Profile",
+            "note": "",
+            "kind": "resource",
+            "provenance": "https://www.youtube.com/@JayTX/about",
+            "link_check": {
+              "status": 403,
+              "result": "restricted"
+            }
+          },
+          {
+            "url": "https://docs.google.com/spreadsheets/d/1Wg5baPcs8g2huDNImLGr-1Dh5rQR3DFNGXV0ioDEN24/edit?usp=sharing",
+            "label": "Google Sheets · общая таблица билдов PoE 1 и 2",
+            "note": "Прямая вкладка с маршрутом ранних актов, вариантом на всю кампанию, ссылкой на фильтры и регулярным выражением для поиска предметов у торговцев.",
+            "kind": "resource",
+            "provenance": "https://www.youtube.com/watch?v=4Ztls78_hPo",
+            "link_check": {
+              "status": 200,
+              "result": "responded"
+            }
+          },
+          {
+            "url": "https://www.pathofexile.com/account/view-profile/JayTX-4704/item-filters",
+            "label": "Фильтры предметов",
+            "note": "",
+            "kind": "resource",
+            "provenance": "https://www.youtube.com/watch?v=4Ztls78_hPo",
+            "link_check": {
+              "status": 403,
+              "result": "restricted"
+            }
+          },
+          {
+            "url": "https://poe.ninja/poe2/builds/runesofaldur/character/JayTX-4704/JayTX_Blackfyre",
+            "label": "poe.ninja · персонаж / планер (архив)",
+            "note": "",
+            "kind": "resource",
+            "provenance": "https://www.youtube.com/watch?v=ZUIAhYJ84ZY",
+            "link_check": {
+              "status": 200,
+              "result": "responded"
+            }
+          },
+          {
+            "url": "https://maxroll.gg/poe2/planner/4i8mkm0w",
+            "label": "Maxroll · планер PoE 2, архив",
+            "note": "",
+            "kind": "resource",
+            "provenance": "https://www.youtube.com/watch?v=ZUIAhYJ84ZY",
+            "link_check": {
+              "status": 200,
+              "result": "responded"
+            }
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=aJdwz9TUg8U",
+            "label": "[PoE 1 & 2] PoE Updates & Exilecon 2026",
+            "note": "",
+            "kind": "resource",
+            "link_check": {
+              "status": 200,
+              "result": "responded"
+            }
+          },
+          {
+            "url": "https://www.reddit.com/user/Kilthua/",
+            "label": "Reddit · автор u/Kilthua",
+            "note": "Автор поста представился JayTX, обсуждал свою сборку Bleed Bow.",
+            "kind": "channel",
+            "provenance": "https://www.reddit.com/r/pathofexile2builds/comments/1h7x507/my_bleed_bow_witch_hunter_build_concept/",
+            "link_check": {
+              "status": 403,
+              "result": "restricted"
+            }
+          },
+          {
+            "url": "https://twitter.com/jaytx_poe",
+            "label": "X / Twitter",
+            "note": "Аккаунт указан в соцссылках Twitch канала.",
+            "kind": "channel",
+            "provenance": "https://www.twitch.tv/jaytx/about",
+            "link_check": {
+              "status": 403,
+              "result": "restricted"
+            }
+          },
+          {
+            "url": "https://www.twitch.tv/videos/2952876436",
+            "label": "Twitch · подготовка к релизу и тесты Bleed",
+            "note": "8 декабря. В заголовке упомянут слив; не считать эфир подтверждением GGG или личным доступом к релизному клиенту.",
+            "kind": "channel",
+            "provenance": "https://twitchvods.app/jaytx/2952876436",
+            "link_check": {
+              "status": 200,
+              "result": "responded"
+            }
+          },
+          {
+            "url": "https://www.reddit.com/r/pathofexile2builds/comments/1h7x507/my_bleed_bow_witch_hunter_build_concept/",
+            "label": "Reddit · обсуждение Bleed Bow от JayTX",
+            "note": "Запись относится к запуску раннего доступа в 2024 году.",
+            "kind": "resource",
+            "link_check": {
+              "status": 403,
+              "result": "restricted"
+            }
+          },
+          {
+            "url": "https://www.poebuilds.cc/poe2/author/jaytx",
+            "label": "poebuilds.cc · индекс сборок JayTX",
+            "note": "Внешний индекс видеогайдов по патчам. Отдельного независимого теста заявленного стартера 1.0 здесь нет.",
+            "kind": "resource",
+            "link_check": {
+              "status": 200,
+              "result": "responded"
+            }
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=bdmdrArjksU&t=250s",
+            "label": "ronarray · Builds & Guides · 4:10",
+            "note": "Кровотечение и периодический урон, часто на луках.",
+            "kind": "resource",
+            "link_check": {
+              "status": 200,
+              "result": "responded"
+            }
+          }
+        ],
+        "profile_and_evidence_pages": [
+          "https://www.youtube.com/watch?v=bdmdrArjksU&t=250s",
+          "https://www.youtube.com/@JayTX/about",
+          "https://www.youtube.com/watch?v=4Ztls78_hPo",
+          "https://www.youtube.com/watch?v=ZUIAhYJ84ZY",
+          "https://www.reddit.com/r/pathofexile2builds/comments/1h7x507/my_bleed_bow_witch_hunter_build_concept/",
+          "https://www.twitch.tv/jaytx/about",
+          "https://twitchvods.app/jaytx/2952876436"
+        ],
+        "prior_research_links": [],
+        "prior_notes": "В своей таблице на релиз 1.0 JayTX указал Essence Drain + Contagion в ранних актах с переходом на Ice Shot. Отдельно дал вариант ED + Contagion на всю кампанию по Tuadh. В эфирах перед релизом исследует Bleed. Класс и восхождение в релизной вкладке не указаны, ссылка на живого персонажа пока TBD.\n\nСпециализация по подборке ronarray: Кровотечение и периодический урон, часто на луках.",
+        "limits": "В таблице нет даты изменения строк, поэтому связь этого плана с финальными патчноутами не установлена. Bleed Bow Blood Mage и Explosive Spear Gemling задокументированы для патчей 0.5–0.5.5. JayTX публично сообщил о вылете на ExileCon, но надёжного подтверждения на месте или личного теста релизного клиента не найдено.",
+        "topic": "Builds & Guides",
+        "collection": "Builds & Guides · кадр 2"
+      }
+    },
+    {
+      "id": "captainlance9",
+      "name": "CaptainLance9",
+      "handle": "@CaptainLance9",
+      "lang": "en",
+      "weight": 0.75,
+      "summary": "Для Shadow сравнивает кинжалы и ловушки. Положительно оценивает сочетание Infiltrator с ловушками. Конкретный навык и окончательный личный старт в проверенных записях не объявлены.",
+      "picks": [
+        {
+          "role": "recommend",
+          "classId": "Shadow",
+          "spec": "Infiltrator",
+          "build": "Ловушки Infiltrator",
+          "archetypes": [
+            "Ловушки"
+          ],
+          "source": "https://www.youtube.com/watch?v=h4wE2vOUN5E"
+        },
+        {
+          "role": "lean",
+          "classId": "Shadow",
+          "spec": "",
+          "build": "Кинжалы",
+          "archetypes": [
+            "Кинжалы"
+          ],
+          "source": "https://www.youtube.com/watch?v=aJFnUA4XY7M"
+        },
+        {
+          "role": "lean",
+          "classId": "Shadow",
+          "spec": "",
+          "build": "Ловушки",
+          "archetypes": [
+            "Ловушки"
+          ],
+          "source": "https://www.youtube.com/watch?v=aJFnUA4XY7M"
+        }
+      ],
+      "original": {
+        "name": "CaptainLance9",
+        "language_group": "Англоязычные",
+        "weight": 0.75,
+        "exilecon_2026_auckland": {
+          "status": "yes",
+          "url": "https://www.youtube.com/watch?v=8FKW2rKJyxA&t=27024s",
+          "note": "Участник официальной сценической панели GGG, Saturday Wrap-up, глава 07:30:24. В отчёте Karui Polska упомянут осмотр дерева демоверсии; подтверждения личной игры в бои не найдено.",
+          "other_evidence": [
+            "https://streamervitals.com/captainlance9/stream/225700619"
+          ]
+        },
+        "prerelease_hands_on_poe2_1_0": {
+          "status": "unknown",
+          "url": "",
+          "note": "нет подтверждения"
+        },
+        "sources": [
+          {
+            "url": "https://www.youtube.com/@CaptainLance9",
+            "label": "YouTube · канал",
+            "note": "Основной канал автора.",
+            "kind": "channel",
+            "provenance": "https://www.youtube.com/watch?v=bdmdrArjksU&t=282s",
+            "link_check": {
+              "status": 200,
+              "result": "responded"
+            }
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=h4wE2vOUN5E",
+            "label": "YouTube · Infiltrator и ловушки",
+            "note": "3 декабря. Разбор синергии ловушек с восхождением.",
+            "kind": "resource",
+            "link_check": {
+              "status": 200,
+              "result": "responded"
+            }
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=aJFnUA4XY7M",
+            "label": "YouTube · кинжалы или ловушки",
+            "note": "Эфир 7–8 декабря. Сравнение двух направлений для Shadow.",
+            "kind": "resource",
+            "link_check": {
+              "status": 200,
+              "result": "responded"
+            }
+          },
+          {
+            "url": "https://www.twitch.tv/captainlance9",
+            "label": "Twitch",
+            "note": "Прямые эфиры с теорикрафтом.",
+            "kind": "channel",
+            "provenance": "https://www.youtube.com/watch?v=h4wE2vOUN5E",
+            "link_check": {
+              "status": 200,
+              "result": "responded"
+            }
+          },
+          {
+            "url": "https://discord.com/invite/GAYk7zw",
+            "label": "Discord",
+            "note": "Сервер автора для обсуждения нестандартных сборок.",
+            "kind": "channel",
+            "provenance": "https://www.youtube.com/watch?v=h4wE2vOUN5E",
+            "link_check": {
+              "status": 200,
+              "result": "responded"
+            }
+          },
+          {
+            "url": "https://mobalytics.gg/poe-2/profile/captainlance",
+            "label": "Mobalytics · PoE 2",
+            "note": "Авторский каталог билдов для второй игры.",
+            "kind": "resource",
+            "provenance": "https://www.youtube.com/watch?v=h4wE2vOUN5E",
+            "link_check": {
+              "status": 403,
+              "result": "restricted"
+            }
+          },
+          {
+            "url": "https://streamervitals.com/captainlance9/stream/225700619",
+            "label": "ExileCon 2026 · архив эфира 11 ноября",
+            "note": "В названии своего стрима сообщает, что вернулся с ExileCon. Архив сохранил дату и исходное название.",
+            "kind": "resource",
+            "link_check": {
+              "status": 200,
+              "result": "responded"
+            }
+          },
+          {
+            "url": "https://docs.google.com/spreadsheets/d/1dPdv5_RuLrbJldU1WG2Ogt20kae4Da3GFBbe5LXP26E/edit?usp=sharing",
+            "label": "Google Sheets · таблица из стрима 0.5",
+            "note": "CaptainLance даёт её как Build Spreadsheet в описании разбора стартеров 0.5. Актуальность листов для 1.0 надо проверять отдельно.",
+            "kind": "resource",
+            "provenance": "https://www.youtube.com/watch?v=WrioxTfVdiE",
+            "link_check": {
+              "status": 200,
+              "result": "responded"
+            }
+          },
+          {
+            "url": "https://www.reddit.com/r/pathofexile2builds/comments/1veauzn/i_want_to_respec_into_spirit_walker_zoomancer/",
+            "label": "Reddit · опыт со Spirit Walker",
+            "note": "Игрок использовал гибрид Zoo CaptainLance и варианта Maxroll, прошёл 200% Delirium и усиленную Expedition. Самой сложной частью назвал поимку обезьяны с нужным критическим модом.",
+            "kind": "resource",
+            "link_check": {
+              "status": 403,
+              "result": "restricted"
+            }
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=bdmdrArjksU&t=282s",
+            "label": "ronarray · Late Endgame Blasters · 4:42",
+            "note": "Дорогие эндгейм-сборки.",
+            "kind": "resource",
+            "link_check": {
+              "status": 200,
+              "result": "responded"
+            }
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=8FKW2rKJyxA&t=27024s",
+            "label": "Участие · ExileCon",
+            "note": "Участник официальной сценической панели GGG, Saturday Wrap-up, глава 07:30:24. В отчёте Karui Polska упомянут осмотр дерева демоверсии; подтверждения личной игры в бои не найдено.",
+            "kind": "resource",
+            "link_check": {
+              "status": 200,
+              "result": "responded"
+            }
+          }
+        ],
+        "profile_and_evidence_pages": [
+          "https://www.youtube.com/watch?v=bdmdrArjksU&t=282s",
+          "https://www.youtube.com/watch?v=h4wE2vOUN5E",
+          "https://www.youtube.com/watch?v=WrioxTfVdiE"
+        ],
+        "prior_research_links": [],
+        "prior_notes": "Для Shadow сравнивает кинжалы и ловушки. Положительно оценивает сочетание Infiltrator с ловушками. Конкретный навык и окончательный личный старт в проверенных записях не объявлены.\n\nСпециализация по подборке ronarray: Дорогие эндгейм-сборки.",
+        "limits": "Личный плейтест PoE 2 1.0 не подтвердился. В описании роликов найдены Twitch, Discord и Mobalytics. Собственные Telegram, Reddit, X и Google Docs или Sheets для 1.0 не подтверждены.",
+        "topic": "Late Endgame Blasters"
+      }
+    },
+    {
+      "id": "deadr4bb1t",
+      "name": "DEADRABB1T",
+      "handle": "@DEADR4BB1T",
+      "lang": "en",
+      "weight": 0.75,
+      "summary": "Выбирает Witch. Для её прокачки предлагает Essence Drain + Contagion на Lich и растения на Lich с переходом в Abyssal Lich после Кулемака. В Мюнхене тестировал оба направления. Опубликовал и отдельный вариант растений для Oracle.",
+      "picks": [
+        {
+          "role": "start",
+          "classId": "Witch",
+          "spec": "",
+          "build": "Личный выбор класса, две сборки на выбор",
+          "archetypes": [],
+          "source": "https://www.youtube.com/watch?v=gp1Mw5Gdass&t=611s"
+        },
+        {
+          "role": "recommend",
+          "classId": "Witch",
+          "spec": "Lich",
+          "build": "Essence Drain + Contagion",
+          "archetypes": [
+            "Заклинания"
+          ],
+          "source": "https://mobalytics.gg/poe-2/builds/chaos-dot-lich-starter-deadrabbit"
+        },
+        {
+          "role": "recommend",
+          "classId": "Witch",
+          "spec": "Abyssal Lich",
+          "build": "Entangle + Thrashing Vines, сначала обычный Lich",
+          "archetypes": [
+            "Растения",
+            "Заклинания"
+          ],
+          "source": "https://mobalytics.gg/poe-2/builds/plants-lich-deadrabb1t"
+        },
+        {
+          "role": "recommend",
+          "classId": "Druid",
+          "spec": "Oracle",
+          "build": "Plants Oracle",
+          "archetypes": [
+            "Растения",
+            "Заклинания"
+          ],
+          "source": "https://mobalytics.gg/poe-2/builds/deadrabbit-spellcaster-druid"
+        },
+        {
+          "role": "test",
+          "classId": "Witch",
+          "spec": "",
+          "build": "Essence Drain + Contagion",
+          "archetypes": [
+            "Заклинания"
+          ],
+          "source": "https://www.youtube.com/watch?v=wS8VLcM9rFM"
+        },
+        {
+          "role": "test",
+          "classId": "Witch",
+          "spec": "",
+          "build": "Растения",
+          "archetypes": [
+            "Растения"
+          ],
+          "source": "https://www.youtube.com/watch?v=70OusrZO4wc"
+        }
+      ],
+      "original": {
+        "name": "DEADRABB1T",
+        "language_group": "Англоязычные",
+        "weight": 0.75,
+        "exilecon_2026_auckland": {
+          "status": "yes",
+          "url": "https://www.youtube.com/watch?v=s0ygJXf7MlU",
+          "note": "Один из четырёх участников записанной в Окленде сценической панели о 1.0."
+        },
+        "prerelease_hands_on_poe2_1_0": {
+          "status": "yes",
+          "url": "https://www.youtube.com/watch?v=gBknXlulSUM&t=3487s",
+          "note": "После теста в Мюнхене разбирает собственные находки; раздел Deadrabbit Findings в 58:07. На канале есть демонстрации ED/Contagion и растений в новом акте.",
+          "other_evidence": [
+            "https://www.youtube.com/watch?v=gp1Mw5Gdass&t=611s"
+          ]
+        },
+        "sources": [
+          {
+            "url": "https://www.youtube.com/@DEADR4BB1T",
+            "label": "YouTube · канал",
+            "note": "Основной канал автора.",
+            "kind": "channel",
+            "provenance": "https://www.youtube.com/watch?v=bdmdrArjksU&t=282s",
+            "link_check": {
+              "status": 200,
+              "result": "responded"
+            }
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=CfW0KjMRG4w",
+            "label": "YouTube · выбор Witch",
+            "note": "4 декабря объяснил, чем интересны четыре восхождения Witch.",
+            "kind": "resource",
+            "link_check": {
+              "status": 200,
+              "result": "responded"
+            }
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=gp1Mw5Gdass&t=611s",
+            "label": "YouTube · свой старт и тест в Мюнхене",
+            "note": "Совместный эфир Lowepe, 3 декабря, с 10:11 — про ED/C, растения и плейтест.",
+            "kind": "resource",
+            "link_check": {
+              "status": 200,
+              "result": "responded"
+            }
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=s0ygJXf7MlU",
+            "label": "YouTube · официальная панель ExileCon",
+            "note": "Ведущий называет DEADRABB1T участником дискуссии на сцене в Окленде.",
+            "kind": "resource",
+            "link_check": {
+              "status": 200,
+              "result": "responded"
+            }
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=wS8VLcM9rFM",
+            "label": "YouTube · плейтест ED + Contagion",
+            "note": "2 декабря, кадры новых актов и разбор изменения билда.",
+            "kind": "resource",
+            "link_check": {
+              "status": 200,
+              "result": "responded"
+            }
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=70OusrZO4wc",
+            "label": "YouTube · растения в плейтесте",
+            "note": "3 декабря, кадры игры в новых актах и изменения билдов с растениями.",
+            "kind": "resource",
+            "link_check": {
+              "status": 200,
+              "result": "responded"
+            }
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=iEK-9JL8Pfc",
+            "label": "YouTube · ED/C, маршрут первого акта",
+            "note": "Тренировочное прохождение для подготовки к 1.0.",
+            "kind": "resource",
+            "link_check": {
+              "status": 200,
+              "result": "responded"
+            }
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=uaB4WMd9KHg",
+            "label": "YouTube · разбор финальных патчноутов",
+            "note": "Авторский обзор усилений и ослаблений 1.0.",
+            "kind": "resource",
+            "link_check": {
+              "status": 200,
+              "result": "responded"
+            }
+          },
+          {
+            "url": "https://mobalytics.gg/poe-2/builds/plants-lich-deadrabb1t",
+            "label": "Mobalytics · Plants Abyssal Lich, 1.0",
+            "note": "Обновлён 8 декабря. Обычный Lich до Кулемака, затем Abyssal Lich.",
+            "kind": "resource",
+            "link_check": {
+              "status": 403,
+              "result": "restricted"
+            }
+          },
+          {
+            "url": "https://mobalytics.gg/poe-2/builds/chaos-dot-lich-starter-deadrabbit",
+            "label": "Mobalytics · ED Contagion Lich, 1.0",
+            "note": "Обновлён 7 декабря. Автор выделяет защиту и урон с небольшим бюджетом.",
+            "kind": "resource",
+            "link_check": {
+              "status": 403,
+              "result": "restricted"
+            }
+          },
+          {
+            "url": "https://mobalytics.gg/poe-2/builds/deadrabbit-spellcaster-druid",
+            "label": "Mobalytics · Plants Oracle, 1.0",
+            "note": "Версия Druid от 6 декабря, до патчноутов. Автор предупреждал о будущем обновлении и отмечал расход маны.",
+            "kind": "resource",
+            "link_check": {
+              "status": 403,
+              "result": "restricted"
+            }
+          },
+          {
+            "url": "https://mobalytics.gg/poe-2/profile/deadrabb1t/builds",
+            "label": "Mobalytics · каталог билдов",
+            "note": "Версии для 1.0 и архив прошлых лиг.",
+            "kind": "resource",
+            "provenance": "https://www.youtube.com/watch?v=uaB4WMd9KHg",
+            "link_check": {
+              "status": 403,
+              "result": "restricted"
+            }
+          },
+          {
+            "url": "https://www.twitch.tv/deadrabb1t",
+            "label": "Twitch",
+            "note": "Эфиры и обновления персонажей.",
+            "kind": "channel",
+            "provenance": "https://www.youtube.com/watch?v=uaB4WMd9KHg",
+            "link_check": {
+              "status": 200,
+              "result": "responded"
+            }
+          },
+          {
+            "url": "https://discord.gg/CB79UDUYQU",
+            "label": "Discord",
+            "note": "Приглашение в сообщество автора.",
+            "kind": "channel",
+            "provenance": "https://www.youtube.com/watch?v=uaB4WMd9KHg",
+            "link_check": {
+              "status": 200,
+              "result": "invite_valid"
+            }
+          },
+          {
+            "url": "https://x.com/DEADR4BB1T",
+            "label": "X",
+            "note": "Аккаунт указан в разделе «О канале».",
+            "kind": "channel",
+            "provenance": "https://www.youtube.com/@DEADR4BB1T/about",
+            "link_check": {
+              "status": 403,
+              "result": "restricted"
+            }
+          },
+          {
+            "url": "https://www.instagram.com/deadr4bb1t",
+            "label": "Instagram",
+            "note": "Профиль автора.",
+            "kind": "channel",
+            "provenance": "https://www.youtube.com/watch?v=uaB4WMd9KHg",
+            "link_check": {
+              "status": 200,
+              "result": "responded"
+            }
+          },
+          {
+            "url": "https://www.youtube.com/@LIVERABB1T",
+            "label": "YouTube · второй канал",
+            "note": "Второй канал автора с эфирами.",
+            "kind": "channel",
+            "provenance": "https://www.youtube.com/watch?v=uaB4WMd9KHg",
+            "link_check": {
+              "status": 200,
+              "result": "responded"
+            }
+          },
+          {
+            "url": "https://www.youtube.com/playlist?list=PLAd-RflI6rU4T-nhCICKLb8lEy9ycvb9y",
+            "label": "YouTube · подкаст Path 2 Exile",
+            "note": "Подкаст команды, на который ссылается автор.",
+            "kind": "channel",
+            "provenance": "https://www.youtube.com/watch?v=uaB4WMd9KHg",
+            "link_check": {
+              "status": 200,
+              "result": "responded"
+            }
+          },
+          {
+            "url": "https://www.reddit.com/r/pathofexile2builds/comments/1krm25u",
+            "label": "Reddit · опыт игрока с гайдом",
+            "note": "Отзывы сообщества о прошлой версии ED/C.",
+            "kind": "resource",
+            "link_check": {
+              "status": 403,
+              "result": "restricted"
+            }
+          },
+          {
+            "url": "https://linktr.ee/deadrabb1t",
+            "label": "Linktree · ссылки, лут-фильтр и планеры",
+            "note": "Авторский каталог. Часть инструментов привязана к Early Access.",
+            "kind": "channel",
+            "link_check": {
+              "status": 200,
+              "result": "responded"
+            }
+          },
+          {
+            "url": "https://www.filterblade.xyz/?game=Poe2&isPreset=false&profile=CAL1GVLA%236448&saveState=LLJ9R33TOTN2LD",
+            "label": "FilterBlade · Rabb1t Loot Filter",
+            "note": "Опубликованный автором фильтр. Перед использованием проверить версию.",
+            "kind": "resource",
+            "provenance": "https://linktr.ee/deadrabb1t",
+            "link_check": {
+              "status": 200,
+              "result": "responded"
+            }
+          },
+          {
+            "url": "https://podcasts.apple.com/us/podcast/the-path-2-exile-podcast/id1832640248",
+            "label": "Apple Podcasts · The Path 2 Exile Podcast",
+            "note": "Соведущий подкаста KallTorak и MisoxShiru. Здесь выходят общие выпуски о тестах и механиках.",
+            "kind": "resource",
+            "link_check": {
+              "status": 200,
+              "result": "responded"
+            }
+          },
+          {
+            "url": "https://anchor.fm/s/1076bece0/podcast/rss",
+            "label": "RSS · новые выпуски подкаста",
+            "note": "Общий RSS подкаста The Path 2 Exile Podcast.",
+            "kind": "resource",
+            "provenance": "https://specstream.ai/data/podcasts/category/leisure-english/page/14",
+            "link_check": {
+              "status": 200,
+              "result": "responded"
+            }
+          },
+          {
+            "url": "https://www.reddit.com/r/pathofexile2builds/comments/1trz72g/pros_cons_differences_of_plant_oracle_builds_by/",
+            "label": "Reddit · сравнение версий Plant Oracle",
+            "note": "Пользователь сравнивает ощущения от прокачки и называет старт по версии DEADRABB1T самым плавным из своих в PoE 2. Обсуждение относится к 0.5.",
+            "kind": "resource",
+            "link_check": {
+              "status": 403,
+              "result": "restricted"
+            }
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=bdmdrArjksU&t=282s",
+            "label": "ronarray · Late Endgame Blasters · 4:42",
+            "note": "Заклинатели и развитие после выхода на карты.",
+            "kind": "resource",
+            "link_check": {
+              "status": 200,
+              "result": "responded"
+            }
+          },
+          {
+            "url": "https://mobalytics.gg/poe-2/profile/deadrabb1t",
+            "label": "Mobalytics · профиль автора",
+            "note": "Каталог билдов автора на Mobalytics.",
+            "kind": "resource",
+            "provenance": "https://mobalytics.gg/poe-2/creators",
+            "link_check": {
+              "status": 403,
+              "result": "restricted"
+            }
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=gBknXlulSUM&t=3487s",
+            "label": "Участие · плейтест 1.0",
+            "note": "После теста в Мюнхене разбирает собственные находки; раздел Deadrabbit Findings в 58:07. На канале есть демонстрации ED/Contagion и растений в новом акте.",
+            "kind": "resource",
+            "link_check": {
+              "status": 200,
+              "result": "responded"
+            }
+          }
+        ],
+        "profile_and_evidence_pages": [
+          "https://www.youtube.com/watch?v=bdmdrArjksU&t=282s",
+          "https://www.youtube.com/watch?v=uaB4WMd9KHg",
+          "https://www.youtube.com/@DEADR4BB1T/about",
+          "https://linktr.ee/deadrabb1t",
+          "https://specstream.ai/data/podcasts/category/leisure-english/page/14",
+          "https://mobalytics.gg/poe-2/creators"
+        ],
+        "prior_research_links": [],
+        "prior_notes": "Выбирает Witch. Для её прокачки предлагает Essence Drain + Contagion на Lich и растения на Lich с переходом в Abyssal Lich после Кулемака. В Мюнхене тестировал оба направления. Опубликовал и отдельный вариант растений для Oracle.\n\nСпециализация по подборке ronarray: Заклинатели и развитие после выхода на карты.",
+        "limits": "Публично выбрал Witch. Точную ветку для собственного первого персонажа не устанавливаем по одному лишь факту публикации гайда. Личный Reddit, Telegram и Google-таблица для 1.0 не подтверждены.",
+        "topic": "Late Endgame Blasters"
+      }
+    },
+    {
+      "id": "connerconverse",
+      "name": "Conner Converse",
+      "handle": "@ConnerConverse",
+      "lang": "en",
+      "weight": null,
+      "summary": "Известен дорогими сборками с накоплением маны. В июне разобрал CoC Comet на Acolyte of Chayula в версиях за 70–100 и примерно 350 Divine. В декабрьском ролике обсуждает нехватку сложных целей для готового персонажа. Стартовый класс 1.0 пока не подтверждён.",
+      "picks": [],
+      "original": {
+        "name": "Conner Converse",
+        "language_group": "Англоязычные",
+        "weight": null,
+        "exilecon_2026_auckland": {
+          "status": "yes",
+          "url": "https://streamervitals.com/onemanaleft/stream/222147069",
+          "note": "Свой эфир 10 ноября назвал «Back from Exilecon»."
+        },
+        "prerelease_hands_on_poe2_1_0": {
+          "status": "unknown",
+          "url": "",
+          "note": "нет подтверждения"
+        },
+        "sources": [
+          {
+            "url": "https://www.youtube.com/@ConnerConverse",
+            "label": "YouTube · канал",
+            "note": "Основной канал автора.",
+            "kind": "channel",
+            "provenance": "https://www.youtube.com/watch?v=bdmdrArjksU&t=282s",
+            "link_check": {
+              "status": 200,
+              "result": "responded"
+            }
+          },
+          {
+            "url": "https://www.twitch.tv/onemanaleft",
+            "label": "Twitch · onemanaleft",
+            "note": "Ник на Twitch отличается от названия YouTube.",
+            "kind": "channel",
+            "provenance": "https://www.youtube.com/watch?v=5QMfz5SAu1A",
+            "link_check": {
+              "status": 200,
+              "result": "responded"
+            }
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=5QMfz5SAu1A",
+            "label": "YouTube · цели эндгейма PoE 2",
+            "note": "2 декабря. В 3:23 разбирает, почему задачи заканчиваются, в 32:10 предлагает вариант Grand Expedition.",
+            "kind": "resource",
+            "link_check": {
+              "status": 200,
+              "result": "responded"
+            }
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=FxTUJWUANXE",
+            "label": "YouTube · CoC Comet, архив 0.5",
+            "note": "3 июня. С 1:25 — бюджет, с 14:42 — более доступная версия.",
+            "kind": "resource",
+            "link_check": {
+              "status": 200,
+              "result": "responded"
+            }
+          },
+          {
+            "url": "https://pobb.in/2NbV7i8IsB4o",
+            "label": "PoB · CoC Comet за 70–100 Divine, 0.5",
+            "note": "Более дешёвая из двух конфигураций в июньском ролике.",
+            "kind": "resource",
+            "provenance": "https://www.youtube.com/watch?v=FxTUJWUANXE",
+            "link_check": {
+              "status": 200,
+              "result": "responded"
+            }
+          },
+          {
+            "url": "https://pobb.in/KSM43VeKCgM7",
+            "label": "PoB · CoC Comet за ~350 Divine, 0.5",
+            "note": "Эндгейм-версия персонажа из того же ролика.",
+            "kind": "resource",
+            "provenance": "https://www.youtube.com/watch?v=FxTUJWUANXE",
+            "link_check": {
+              "status": 200,
+              "result": "responded"
+            }
+          },
+          {
+            "url": "https://streamervitals.com/onemanaleft/stream/222147069",
+            "label": "ExileCon 2026 · архив эфира 10 ноября",
+            "note": "Запись названия стрима автора после возвращения с конвента.",
+            "kind": "resource",
+            "link_check": {
+              "status": 200,
+              "result": "responded"
+            }
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=KSCAGiPAeh0&t=1725s",
+            "label": "TheoryCast · интервью о создании билдов, 28:45",
+            "note": "Выпуск по 0.5 о способе проверки механик, крафте и кампании. Ведущий подтверждает, что OneManaLeft — Twitch этого же автора.",
+            "kind": "resource",
+            "link_check": {
+              "status": 200,
+              "result": "responded"
+            }
+          },
+          {
+            "url": "https://www.reddit.com/r/pathofexile2builds/comments/1tva4ky/4_days_into_the_league_review_your_build/",
+            "label": "Reddit · опыт старта за Spark Chayula",
+            "note": "Игрок начал Spark с кампании и сообщил о трудностях с экипировкой и выживаемостью на T11. Он сам отмечает, что отказался от позднего перехода на билд.",
+            "kind": "resource",
+            "link_check": {
+              "status": 403,
+              "result": "restricted"
+            }
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=bdmdrArjksU&t=282s",
+            "label": "ronarray · Late Endgame Blasters · 4:42",
+            "note": "Максимальное усиление сборки в позднем эндгейме.",
+            "kind": "resource",
+            "link_check": {
+              "status": 200,
+              "result": "responded"
+            }
+          }
+        ],
+        "profile_and_evidence_pages": [
+          "https://www.youtube.com/watch?v=bdmdrArjksU&t=282s",
+          "https://www.youtube.com/watch?v=5QMfz5SAu1A",
+          "https://www.youtube.com/watch?v=FxTUJWUANXE"
+        ],
+        "prior_research_links": [],
+        "prior_notes": "Известен дорогими сборками с накоплением маны. В июне разобрал CoC Comet на Acolyte of Chayula в версиях за 70–100 и примерно 350 Divine. В декабрьском ролике обсуждает нехватку сложных целей для готового персонажа. Стартовый класс 1.0 пока не подтверждён.\n\nСпециализация по подборке ronarray: Максимальное усиление сборки в позднем эндгейме.",
+        "limits": "Для личного теста демоверсии PoE 2 1.0 подтверждения не найдено. В проверенных авторских описаниях указан Twitch. Telegram, Discord, X, личный Reddit и отдельный Google-документ с планом на 1.0 не подтверждены.",
+        "topic": "Late Endgame Blasters"
+      }
+    },
+    {
+      "id": "carnariusv2",
+      "name": "Carnarius",
+      "handle": "@Carnarius_v2",
+      "lang": "en",
+      "weight": 0.5,
+      "summary": "6 декабря, до финальных патчноутов, спрогнозировал популярность стакинга Time-Lost Jewels для эндгейма. Класс для своего старта пока не назвал. Shield Wall Titan с бронёй был его стартером в 0.5.5: от этапа прокачки он доводил его до T15 с девятью модами и 200% Delirium.",
+      "picks": [
+        {
+          "classId": "",
+          "spec": "",
+          "build": "Стакинг Time-Lost Jewels · прогноз 6 декабря",
+          "role": "endgame",
+          "archetypes": [
+            "Самоцветы"
+          ],
+          "source": "https://www.youtube.com/watch?v=KqN4dCiWcDI&t=199s"
+        }
+      ],
+      "original": {
+        "name": "Carnarius",
+        "language_group": "Англоязычные",
+        "weight": 0.5,
+        "exilecon_2026_auckland": {
+          "status": "unknown",
+          "url": "",
+          "note": "нет подтверждения"
+        },
+        "prerelease_hands_on_poe2_1_0": {
+          "status": "unknown",
+          "url": "",
+          "note": "нет подтверждения"
+        },
+        "sources": [
+          {
+            "url": "https://www.youtube.com/@Carnarius_v2",
+            "label": "YouTube · канал",
+            "note": "Основной канал автора.",
+            "kind": "channel",
+            "provenance": "https://www.youtube.com/watch?v=bdmdrArjksU&t=282s",
+            "link_check": {
+              "status": 200,
+              "result": "responded"
+            }
+          },
+          {
+            "url": "https://www.twitch.tv/carnarius_v2",
+            "label": "Twitch",
+            "note": "Прямые эфиры автора.",
+            "kind": "channel",
+            "provenance": "https://www.youtube.com/watch?v=KqN4dCiWcDI",
+            "link_check": {
+              "status": 200,
+              "result": "responded"
+            }
+          },
+          {
+            "url": "https://discord.gg/BFJTa2W",
+            "label": "Discord · обновления и объявления",
+            "note": "Автор указал приглашение в описании своего разбора.",
+            "kind": "channel",
+            "provenance": "https://www.youtube.com/watch?v=KqN4dCiWcDI",
+            "link_check": {
+              "status": 200,
+              "result": "invite_valid"
+            }
+          },
+          {
+            "url": "https://mobalytics.gg/poe-2/profile/carnarius/builds",
+            "label": "Mobalytics · гайды по PoE 2",
+            "note": "Публичный авторский каталог.",
+            "kind": "resource",
+            "provenance": "https://www.youtube.com/@Carnarius_v2/about",
+            "link_check": {
+              "status": 403,
+              "result": "restricted"
+            }
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=KqN4dCiWcDI",
+            "label": "Time-Lost Jewels в 1.0 · прогноз",
+            "note": "1:19 — самоцветы до релиза, 3:19 — что, по его мнению, изменится. Выбор стартового класса в доступном описании не объявлен.",
+            "kind": "resource",
+            "link_check": {
+              "status": 200,
+              "result": "responded"
+            }
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=BTBY72GyrGI",
+            "label": "Shield Wall Titan · старт 0.5.5",
+            "note": "4 сентября. К уровню 84 заканчивается рекомендуемая в ролике версия гайда.",
+            "kind": "resource",
+            "link_check": {
+              "status": 200,
+              "result": "responded"
+            }
+          },
+          {
+            "url": "https://poe.ninja/poe2/pob/2819a",
+            "label": "Планер · стартовый Shield Wall Titan 0.5.5",
+            "note": "Планер из сентябрьской записи.",
+            "kind": "resource",
+            "provenance": "https://www.youtube.com/watch?v=BTBY72GyrGI",
+            "link_check": {
+              "status": 200,
+              "result": "responded"
+            }
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=LWwH8jC7JCM",
+            "label": "T15 и 200% Delirium · поздний Shield Wall, 0.5.5",
+            "note": "1:02 — карта, 7:50 — камни, 14:33 — предметы, 21:44 — дерево и самоцветы.",
+            "kind": "resource",
+            "link_check": {
+              "status": 200,
+              "result": "responded"
+            }
+          },
+          {
+            "url": "https://poe.ninja/poe2/pob/28dc8",
+            "label": "Планер · поздний Shield Wall Titan, 0.5.5",
+            "note": "Конкретный персонаж из демонстрации.",
+            "kind": "resource",
+            "provenance": "https://www.youtube.com/watch?v=LWwH8jC7JCM",
+            "link_check": {
+              "status": 200,
+              "result": "responded"
+            }
+          },
+          {
+            "url": "https://mobalytics.gg/poe-2/builds/shield-wall-armor-stack-titan",
+            "label": "Mobalytics · Shield Wall Armour Stack Titan",
+            "note": "Письменная версия эндгейм-сборки из 0.5.5.",
+            "kind": "resource",
+            "provenance": "https://www.youtube.com/watch?v=LWwH8jC7JCM",
+            "link_check": {
+              "status": 403,
+              "result": "restricted"
+            }
+          },
+          {
+            "url": "https://www.reddit.com/r/pathofexile2builds/comments/1nwjioy",
+            "label": "Reddit · личный опыт с Hulksmash Titan",
+            "note": "Игрок рекомендует Armour Stacker за простую двухкнопочную зачистку и выживаемость. Это отзыв о старой версии Titan.",
+            "kind": "resource",
+            "link_check": {
+              "status": 403,
+              "result": "restricted"
+            }
+          },
+          {
+            "url": "https://mobalytics.gg/poe-2/profile/27a1d48c-e8ad-4af9-8421-7b47f8df3e26",
+            "label": "Mobalytics · сборки автора",
+            "note": "Профиль с публикациями автора по PoE 2.",
+            "kind": "resource",
+            "provenance": "https://mobalytics.gg/poe-2/creators",
+            "link_check": {
+              "status": null,
+              "result": "not_verified"
+            }
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=bdmdrArjksU&t=282s",
+            "label": "ronarray · Late Endgame Blasters · 4:42",
+            "note": "Ближний бой с большими вложениями.",
+            "kind": "resource",
+            "link_check": {
+              "status": 200,
+              "result": "responded"
+            }
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=KqN4dCiWcDI&t=199s",
+            "label": "Основание · Стакинг Time-Lost Jewels · прогноз 6 декабря",
+            "note": "",
+            "kind": "resource",
+            "link_check": {
+              "status": 200,
+              "result": "responded"
+            }
+          }
+        ],
+        "profile_and_evidence_pages": [
+          "https://www.youtube.com/watch?v=bdmdrArjksU&t=282s",
+          "https://www.youtube.com/watch?v=KqN4dCiWcDI",
+          "https://www.youtube.com/@Carnarius_v2/about",
+          "https://www.youtube.com/watch?v=BTBY72GyrGI",
+          "https://www.youtube.com/watch?v=LWwH8jC7JCM",
+          "https://mobalytics.gg/poe-2/creators"
+        ],
+        "prior_research_links": [],
+        "prior_notes": "6 декабря, до финальных патчноутов, спрогнозировал популярность стакинга Time-Lost Jewels для эндгейма. Класс для своего старта пока не назвал. Shield Wall Titan с бронёй был его стартером в 0.5.5: от этапа прокачки он доводил его до T15 с девятью модами и 200% Delirium.\n\nСпециализация по подборке ronarray: Ближний бой с большими вложениями.",
+        "limits": "Прогноз меты относится к развитию дерева и самоцветам после кампании. Гайд Shield Wall 0.5.5 и Paradoxica Juggernaut из PoE 1 не подтверждают выбор для 1.0. Публичных подтверждений плейтеста 1.0 или поездки в Окленд, собственного Telegram, Reddit или Google-документа не обнаружено.",
+        "topic": "Late Endgame Blasters"
+      }
+    },
+    {
+      "id": "cyclondefinitiv",
+      "name": "CyclonDefinitiv",
+      "handle": "@CyclonDefinitiv",
+      "lang": "en",
+      "weight": 0.5,
+      "summary": "Для старта рекомендует Sorceress / Disciple of Varashta. Перед релизом сам дошёл с первого уровня до карт менее чем за пять часов в 0.5.5, обошёлся без Living Lightning. В выпуске с sirgog после патчноутов вернулся к жизнеспособности Varashta. Собственный класс на день релиза публично не закрепил.",
+      "picks": [
+        {
+          "classId": "Sorceress",
+          "spec": "Disciple of Varashta",
+          "build": "Джинны: Kelari’s Deception, Ruzhan’s Trap или Navira’s Fracturing",
+          "archetypes": [
+            "Миньоны"
+          ],
+          "role": "recommend",
+          "source": "https://www.youtube.com/watch?v=7oH8KUeO-n4"
+        }
+      ],
+      "original": {
+        "name": "CyclonDefinitiv",
+        "language_group": "Англоязычные",
+        "weight": 0.5,
+        "exilecon_2026_auckland": {
+          "status": "unknown",
+          "url": "",
+          "note": "нет подтверждения"
+        },
+        "prerelease_hands_on_poe2_1_0": {
+          "status": "unknown",
+          "url": "",
+          "note": "нет подтверждения"
+        },
+        "sources": [
+          {
+            "url": "https://www.youtube.com/@CyclonDefinitiv",
+            "label": "YouTube · канал",
+            "note": "Основной канал автора.",
+            "kind": "channel",
+            "provenance": "https://www.youtube.com/watch?v=bdmdrArjksU&t=282s",
+            "link_check": {
+              "status": 200,
+              "result": "responded"
+            }
+          },
+          {
+            "url": "https://www.twitch.tv/cyclondefinitiv",
+            "label": "Twitch",
+            "note": "Эфиры автора.",
+            "kind": "channel",
+            "provenance": "https://www.youtube.com/watch?v=VucjmdqbJw4",
+            "link_check": {
+              "status": 200,
+              "result": "responded"
+            }
+          },
+          {
+            "url": "https://discord.gg/EvJhCTgpnD",
+            "label": "Discord · приглашение из свежего видео",
+            "note": "Выпуск 8 декабря.",
+            "kind": "channel",
+            "provenance": "https://www.youtube.com/watch?v=VucjmdqbJw4",
+            "link_check": {
+              "status": 200,
+              "result": "invite_valid"
+            }
+          },
+          {
+            "url": "https://discord.gg/nTes8dBmyu",
+            "label": "Discord · приглашение из профиля YouTube",
+            "note": "Второй опубликованный адрес.",
+            "kind": "channel",
+            "provenance": "https://www.youtube.com/@CyclonDefinitiv/about",
+            "link_check": {
+              "status": 404,
+              "result": "not_found"
+            }
+          },
+          {
+            "url": "https://twitter.com/Definitiv1C",
+            "label": "X / Twitter",
+            "note": "Из описания авторского подкаста.",
+            "kind": "channel",
+            "provenance": "https://www.youtube.com/watch?v=VucjmdqbJw4",
+            "link_check": {
+              "status": 403,
+              "result": "restricted"
+            }
+          },
+          {
+            "url": "https://patreon.com/Definitiv",
+            "label": "Patreon",
+            "note": "Из описания авторского подкаста.",
+            "kind": "channel",
+            "provenance": "https://www.youtube.com/watch?v=VucjmdqbJw4",
+            "link_check": {
+              "status": 200,
+              "result": "responded"
+            }
+          },
+          {
+            "url": "https://www.pathofexile.com/account/view-profile/Cyclon_Definitiv-7347",
+            "label": "Профиль Path of Exile",
+            "note": "Игровой аккаунт из описания автора.",
+            "kind": "resource",
+            "provenance": "https://www.youtube.com/watch?v=VucjmdqbJw4",
+            "link_check": {
+              "status": 403,
+              "result": "restricted"
+            }
+          },
+          {
+            "url": "https://mobalytics.gg/poe-2/profile/cyclon-definitiv/builds",
+            "label": "Mobalytics · авторские гайды",
+            "note": "Каталог билдов обеих стадий игры.",
+            "kind": "resource",
+            "link_check": {
+              "status": 403,
+              "result": "restricted"
+            }
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=7oH8KUeO-n4",
+            "label": "Джинны от первого уровня до карт · прохождение 29 ноября",
+            "note": "0:43 — варианты до восхождения; 1:33:45 — смена билда на Varashta; 4:10:33 — Interludes старой кампании. Доказательство маршрута до 1.0.",
+            "kind": "resource",
+            "link_check": {
+              "status": 200,
+              "result": "responded"
+            }
+          },
+          {
+            "url": "https://mobalytics.gg/poe-2/builds/definitiv-guide-to-varashta-sorceress-the-perfect-allrounder",
+            "label": "Mobalytics · Varashta, три бюджета, 0.5.5",
+            "note": "Гайд от 16 сентября. Вариант SC Trade: Kelari’s Deception на боссах, Ruzhan’s Trap или Navira’s Fracturing на зачистке. В поздней версии использует ES и Chaos Inoculation.",
+            "kind": "resource",
+            "provenance": "https://www.youtube.com/watch?v=7oH8KUeO-n4",
+            "link_check": {
+              "status": 403,
+              "result": "restricted"
+            }
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=VucjmdqbJw4",
+            "label": "Патчноуты с sirgog · 8 декабря",
+            "note": "4:29 — Twister; 20:54 — Varashta; 31:28 — усиление яда; 38:32 и 54:54 — варианты лично sirgog. В собственном комментарии под выпуском положительно оценил количество новых возможностей для билдов и назвал нерфы умеренными.",
+            "kind": "resource",
+            "link_check": {
+              "status": 200,
+              "result": "responded"
+            }
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=zCJjfR5tYu4",
+            "label": "Что делать новичку на старте",
+            "note": "1:52 — фильтр под класс и кампанию, 2:25 — обновление экипировки.",
+            "kind": "resource",
+            "link_check": {
+              "status": 200,
+              "result": "responded"
+            }
+          },
+          {
+            "url": "https://www.filterblade.xyz/?game=Poe2",
+            "label": "FilterBlade · фильтр кампании",
+            "note": "Инструмент, который автор рекомендует настроить под класс.",
+            "kind": "resource",
+            "provenance": "https://www.youtube.com/watch?v=zCJjfR5tYu4",
+            "link_check": {
+              "status": 200,
+              "result": "responded"
+            }
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=ksdiJPJ8qu0",
+            "label": "Подкаст с GuyThatDies · классы и забеги",
+            "note": "Тема: Shadow, Cyclone, кровотечение на Duelist. GuyThatDies — гость, победитель гонки ExileCon.",
+            "kind": "resource",
+            "link_check": {
+              "status": 200,
+              "result": "responded"
+            }
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=-YigGmletm0",
+            "label": "Подкаст с Zizaran · его планы на 1.0",
+            "note": "11:17 — личный выбор приглашённого игрока.",
+            "kind": "resource",
+            "link_check": {
+              "status": 200,
+              "result": "responded"
+            }
+          },
+          {
+            "url": "https://mobalytics.gg/poe-2/profile/bb2f8942-e0d5-4b24-950e-f7ae5975c4f9",
+            "label": "Mobalytics · сборки Cyclon",
+            "note": "Прямая ссылка под именем Cyclon в официальном каталоге площадки.",
+            "kind": "resource",
+            "provenance": "https://mobalytics.gg/poe-2/creators",
+            "link_check": {
+              "status": 403,
+              "result": "restricted"
+            }
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=ksdiJPJ8qu0&t=1759s",
+            "label": "Mind over Meta · интервью с GuyThatDies, 29:19",
+            "note": "Беседа о старте 1.0 с победителем гонки. На 29:19 начинаются планы на старт. При цитировании различать ведущего и гостя.",
+            "kind": "resource",
+            "link_check": {
+              "status": 200,
+              "result": "responded"
+            }
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=VucjmdqbJw4&t=2312s",
+            "label": "Mind over Meta · стартеры sirgog, 38:32",
+            "note": "Ведущий разбирает патчноут с sirgog. В 38:32 и 54:54 идут варианты самого гостя.",
+            "kind": "resource",
+            "link_check": {
+              "status": 200,
+              "result": "responded"
+            }
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=bdmdrArjksU&t=282s",
+            "label": "ronarray · Late Endgame Blasters · 4:42",
+            "note": "Варианты популярных сборок и быстрое прохождение кампании.",
+            "kind": "resource",
+            "link_check": {
+              "status": 200,
+              "result": "responded"
+            }
+          }
+        ],
+        "profile_and_evidence_pages": [
+          "https://www.youtube.com/watch?v=bdmdrArjksU&t=282s",
+          "https://www.youtube.com/watch?v=VucjmdqbJw4",
+          "https://www.youtube.com/@CyclonDefinitiv/about",
+          "https://www.youtube.com/watch?v=7oH8KUeO-n4",
+          "https://www.youtube.com/watch?v=zCJjfR5tYu4",
+          "https://mobalytics.gg/poe-2/creators"
+        ],
+        "prior_research_links": [],
+        "prior_notes": "Для старта рекомендует Sorceress / Disciple of Varashta. Перед релизом сам дошёл с первого уровня до карт менее чем за пять часов в 0.5.5, обошёлся без Living Lightning. В выпуске с sirgog после патчноутов вернулся к жизнеспособности Varashta. Собственный класс на день релиза публично не закрепил.\n\nСпециализация по подборке ronarray: Варианты популярных сборок и быстрое прохождение кампании.",
+        "limits": "Ноябрьский забег сделан с Interludes, до релиза шести актов. Бюджетный эндгейм и убийства пиннаклов описаны для версии 0.5.5. В подкастах звучат собственные старты гостей GuyThatDies, Zizaran и sirgog. Личное участие Cyclon в плейтесте и ExileCon 2026, собственный Telegram, Reddit либо Google-документ не подтверждены.",
+        "topic": "Late Endgame Blasters"
       }
     }
   ],

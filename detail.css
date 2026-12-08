@@ -126,3 +126,5 @@ html.acd-lock { overflow: hidden; }
   .acd-avatar { width:3.25rem; height:3.25rem; border-radius:.6rem; }
 }
 @media(max-width:360px) { .acd-pick { grid-template-columns: 1fr; gap:.35rem; } }
+
+.acd-pick-source { width: fit-content; font-size: .83rem; }

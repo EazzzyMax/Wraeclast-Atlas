@@ -2,7 +2,7 @@
   'use strict';
 
   const labels = {
-    roles: { start: 'Личный старт', lean: 'Рассматривает', recommend: 'Рекомендует', test: 'Тестировал', doubt: 'Сомневается' },
+    roles: { start: 'Личный старт', lean: 'Рассматривает', recommend: 'Рекомендует', test: 'Тестировал', endgame: 'Поздний эндгейм', doubt: 'Сомневается' },
     languages: { ru: 'Русский', en: 'Английский', de: 'Немецкий', pl: 'Польский', ja: 'Японский' },
     checks: {
       responded: 'Адрес доступен', invite_valid: 'Приглашение активно', restricted: 'Автопроверка ограничена',
@@ -132,6 +132,7 @@
         if (title) info.append(el('strong', '', title));
         const detail = pick.build || (pick.archetypes || []).join(' · ');
         if (detail) info.append(el('span', '', detail));
+        if (safeUrl(pick.source)) info.append(anchor('Источник', pick.source, 'acd-pick-source'));
         p.append(role, info);
         box.append(p);
       }
