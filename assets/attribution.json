@@ -1,0 +1,189 @@
+{
+  "classes/duelist.webp": {
+    "artist": "Grinding Gear Games",
+    "page": "https://poe2db.tw/us/Duelist",
+    "image": "https://cdn.poe2db.tw/image/Art/2DArt/BaseClassIllustrations/DuelistBaseIllustration.webp"
+  },
+  "classes/shadow.webp": {
+    "artist": "Grinding Gear Games",
+    "page": "https://poe2db.tw/us/Shadow",
+    "image": "https://cdn.poe2db.tw/image/Art/2DArt/BaseClassIllustrations/ShadowBaseIllustration.webp"
+  },
+  "classes/warrior.webp": {
+    "artist": "Grinding Gear Games",
+    "page": "https://poe2db.tw/us/Warrior",
+    "image": "https://cdn.poe2db.tw/image/art/2dart/baseclassillustrations/warriorbaseillustration.webp"
+  },
+  "classes/witch.webp": {
+    "artist": "Grinding Gear Games",
+    "page": "https://poe2db.tw/us/Witch",
+    "image": "https://cdn.poe2db.tw/image/art/2dart/baseclassillustrations/witchbaseillustration.webp"
+  },
+  "classes/ranger.webp": {
+    "artist": "Grinding Gear Games",
+    "page": "https://poe2db.tw/us/Ranger",
+    "image": "https://cdn.poe2db.tw/image/art/2dart/baseclassillustrations/rangerbaseillustration.webp"
+  },
+  "classes/druid.webp": {
+    "artist": "Grinding Gear Games",
+    "page": "https://poe2db.tw/us/Druid",
+    "image": "https://cdn.poe2db.tw/image/art/2dart/baseclassillustrations/druidbaseillustration.webp"
+  },
+  "classes/monk.webp": {
+    "artist": "Grinding Gear Games",
+    "page": "https://poe2db.tw/us/Monk",
+    "image": "https://cdn.poe2db.tw/image/art/2dart/baseclassillustrations/monkbaseillustration.webp"
+  },
+  "classes/sorceress.webp": {
+    "artist": "Grinding Gear Games",
+    "page": "https://poe2db.tw/us/Sorceress",
+    "image": "https://cdn.poe2db.tw/image/art/2dart/baseclassillustrations/sorceressbaseillustration.webp"
+  },
+  "classes/huntress.webp": {
+    "artist": "Grinding Gear Games",
+    "page": "https://poe2db.tw/us/Huntress",
+    "image": "https://cdn.poe2db.tw/image/art/2dart/baseclassillustrations/huntressbaseillustration.webp"
+  },
+  "classes/mercenary.webp": {
+    "artist": "Grinding Gear Games",
+    "page": "https://poe2db.tw/us/Mercenary",
+    "image": "https://cdn.poe2db.tw/image/art/2dart/baseclassillustrations/mercenarybaseillustration.webp"
+  },
+  "avatars/poebota.webp": {
+    "artist": "poe bota / Батон",
+    "page": "https://www.youtube.com/@poebota",
+    "image": "https://yt3.googleusercontent.com/ytc/AIdro_kHgpZsxbnW16zNzngeEa1vJsLT1j75yzbbSn-HpMD5GYA=s900-c-k-c0x00ffffff-no-rj"
+  },
+  "avatars/skladic.webp": {
+    "artist": "Складик / Skladic",
+    "page": "https://www.youtube.com/@skladic",
+    "image": "https://yt3.googleusercontent.com/ytc/AIdro_nNvPatKiwrfxXDps-LZOwxHpwnb5m7ijlI4K1cNCJBBQ=s900-c-k-c0x00ffffff-no-rj"
+  },
+  "avatars/cardiffgaming.webp": {
+    "artist": "CARDIFF",
+    "page": "https://www.youtube.com/@CARDIFFGAMING",
+    "image": "https://yt3.googleusercontent.com/LmkbLTS3IBo_YmDQiergdTPScQAY-TZSWshH-0FmXPkP9k5M8l8xU2oHifgKlAzRMki6X-6O=s900-c-k-c0x00ffffff-no-rj"
+  },
+  "avatars/coldvision.webp": {
+    "artist": "ColdVision",
+    "page": "https://www.youtube.com/@ColdVision",
+    "image": "https://yt3.googleusercontent.com/qqiKvGdxZuvZvKPiTJ_x-zm0boGT0OwfwNNmMWGe9EVIn7bibURIXZrZuU3SWzQAOuOpRN9B4Q=s900-c-k-c0x00ffffff-no-rj"
+  },
+  "avatars/mistercop_poe.webp": {
+    "artist": "MisterCop",
+    "page": "https://www.youtube.com/@mistercop_POE",
+    "image": "https://yt3.googleusercontent.com/PRqGreazIz_QFKRroehwk-oGz_GMxhLr_eS4zKZF1LaDIj0KnI8CZsuQh724cBNgPmb3MRYxEQ=s900-c-k-c0x00ffffff-no-rj"
+  },
+  "avatars/madarapoe.webp": {
+    "artist": "Мадара / madarapoe",
+    "page": "https://www.youtube.com/@madarapoe",
+    "image": "https://yt3.googleusercontent.com/h10TvdVv6SaSIN1fex5MSKhTOvODb8J4iRKqDq2Ft5ZnQJBxxeBN9pgnN0lZadECTkxuG69wsQ=s900-c-k-c0x00ffffff-no-rj"
+  },
+  "avatars/fubgun.webp": {
+    "artist": "Fubgun",
+    "page": "https://www.youtube.com/@Fubgun",
+    "image": "https://yt3.googleusercontent.com/UWtxoXE5CuK40B-gmE1gekB78n3YtAY3Yn1phMk69xADk0jsM4vXnO40CYXYQmJIgP-0CM9esaY=s900-c-k-c0x00ffffff-no-rj"
+  },
+  "avatars/jungroan.webp": {
+    "artist": "jungroan",
+    "page": "https://www.youtube.com/@jungroan",
+    "image": "https://yt3.googleusercontent.com/-Tggd5NJAOu6MtdGKCJEEPSBViyThZUfGAUMj289KDh2CPpnf4ucapZBan38n-XDlRnQ6RUOSyw=s900-c-k-c0x00ffffff-no-rj"
+  },
+  "avatars/spicysushipoe.webp": {
+    "artist": "Spicysushi",
+    "page": "https://www.youtube.com/@SpicysushiPoE",
+    "image": "https://yt3.googleusercontent.com/dZSL-jGB0BaKwpj58DrEUVHuHP2bK90ixl9RT8AARCg4rbPLFEvIAZI8fDCXx6drKl8_UA5JHTo=s900-c-k-c0x00ffffff-no-rj"
+  },
+  "avatars/ruetoo0023.webp": {
+    "artist": "Ruetoo",
+    "page": "https://www.youtube.com/@Ruetoo0023",
+    "image": "https://yt3.googleusercontent.com/KN7yinNoUhaRX3x4y5rg0WrNYF6S5-EDv1JVESzCp0OT9yJZLYyBoKRb7NfEIRBCK0byX35C=s900-c-k-c0x00ffffff-no-rj"
+  },
+  "avatars/dr3adful.webp": {
+    "artist": "Dr3adful",
+    "page": "https://www.youtube.com/@Dr3adful",
+    "image": "https://yt3.googleusercontent.com/1mZ0EQ3pcM63OjqhHH_4YyPqjJbMxnCsKekXDPhNPL7odCva_3Po9cbF6dcR4uVSIPcz1rxN1g=s900-c-k-c0x00ffffff-no-rj"
+  },
+  "avatars/mordarim.webp": {
+    "artist": "Mordarim",
+    "page": "https://www.youtube.com/@Mordarim",
+    "image": "https://yt3.googleusercontent.com/g6IBz2tP8gpiimM7pw1h6xoyIvn9HfVDaotT5fTN7WfLb5dvb3_Hn-M-SrRPvJPFmy615NKcHg=s900-c-k-c0x00ffffff-no-rj"
+  },
+  "avatars/fgkorbyn21.webp": {
+    "artist": "FGKorbyn21",
+    "page": "https://www.youtube.com/@FGKorbyn21",
+    "image": "https://yt3.googleusercontent.com/HV5BTTycjzcUobdR36EeIQ5QsgB5VuUeNAKkKJisLW3ximbriOtRZT4fF7RC1T785cpW0EYH-g=s900-c-k-c0x00ffffff-no-rj"
+  },
+  "avatars/ronarray.webp": {
+    "artist": "ronarray",
+    "page": "https://www.youtube.com/@ronarray",
+    "image": "https://yt3.googleusercontent.com/PuiaZ2owEUVJCXNASaR5gu9hMUhNouEFh9w6zgUrvDPBB9eLJbhrg8G03BvI0yFCbRTOiJx5=s900-c-k-c0x00ffffff-no-rj"
+  },
+  "avatars/p4wnyhof.webp": {
+    "artist": "P4wnyhof",
+    "page": "https://www.youtube.com/@P4wnyhof",
+    "image": "https://yt3.googleusercontent.com/3Foz6Grii2pi43PoEP6WHg_a8Ld9ryAaZqwK4_hYV_so7SkjAo3JWI3A6P3sw3ePaFEvqKJvUg=s900-c-k-c0x00ffffff-no-rj"
+  },
+  "avatars/kingpinuwu.webp": {
+    "artist": "KingPinUwU",
+    "page": "https://www.youtube.com/@KingPinUwu",
+    "image": "https://yt3.googleusercontent.com/0LFqyf5-mpUTNEvh9vs1Sj_EuMW8L6TWBxsipx4aVXTKoD5atRGrjih_FSA9ZjHM2uNGrXYUG6g=s900-c-k-c0x00ffffff-no-rj"
+  },
+  "avatars/ulfhednartv.webp": {
+    "artist": "Ulfhednar",
+    "page": "https://www.youtube.com/@UlfhednarTV",
+    "image": "https://yt3.googleusercontent.com/s7ApHkOKVtxjEpPlW1FBUSkZcDoYtrA2iCRtWCL_KZTzZ7xObMoi-AjuPTMx6Ryx5Z0ht7jjEQ=s900-c-k-c0x00ffffff-no-rj"
+  },
+  "avatars/poeguy007.webp": {
+    "artist": "POEGuy",
+    "page": "https://www.youtube.com/@poeguy007",
+    "image": "https://yt3.googleusercontent.com/POfh2jY8tHWBd6kc3M-CrgxLiHWyKfneqUGWwfUigVw1PXpBZhkjnpuMxQKNUn8jdADCBP45rw=s900-c-k-c0x00ffffff-no-rj"
+  },
+  "avatars/zizaran.webp": {
+    "artist": "Zizaran",
+    "page": "https://www.youtube.com/@Zizaran",
+    "image": "https://yt3.googleusercontent.com/ytc/AIdro_nNKGppKZMLJ6azgxs_Ki0O-zmczOe-zbt2zIHU7Qm5Taw=s900-c-k-c0x00ffffff-no-rj"
+  },
+  "avatars/kevlarpeterson.webp": {
+    "artist": "Kevlar Peterson",
+    "page": "https://www.youtube.com/@KevlarPeterson",
+    "image": "https://yt3.googleusercontent.com/z9IExStjaqKab79QFWhOWTIx1EZqjAdTojgdIJv4grzPasjScXKBu0Xn6k3f_1co0DMAcdc4=s900-c-k-c0x00ffffff-no-rj"
+  },
+  "avatars/nihilus_ancients.webp": {
+    "artist": "Nihilus_Ancients",
+    "page": "https://www.youtube.com/@Nihilus_Ancients",
+    "image": "https://yt3.googleusercontent.com/5Pzh8OLkY4vzkbWkUabb9oB8dG7flcwhbQxzYwp-oWh16kAO5Y7lFN_cQmkkXbL9iJQsRCbNfH0=s900-c-k-c0x00ffffff-no-rj"
+  },
+  "avatars/poedivineledger.webp": {
+    "artist": "The Divine Ledger",
+    "page": "https://www.youtube.com/@poedivineledger",
+    "image": "https://yt3.googleusercontent.com/JQuqRsmP-ew3QXQMbfYzFjJAPmG18q4YAwh52iOyK14qjz1LTLK6d6gDUBMM0N1rWyueDFCD=s900-c-k-c0x00ffffff-no-rj"
+  },
+  "avatars/dmdiablo4.webp": {
+    "artist": "DarthMicrotransaction TV",
+    "page": "https://www.youtube.com/@dmdiablo4",
+    "image": "https://yt3.googleusercontent.com/QFS3staRFyrDAohvBWx0VQPm3HLQxTRzIo3jD-Bhu6f-Om84eAmEacdCRCfoOV8c4AgJRYwMkA=s900-c-k-c0x00ffffff-no-rj"
+  },
+  "avatars/kondyss.webp": {
+    "artist": "Kondyss · польский",
+    "page": "https://www.youtube.com/@Kondyss",
+    "image": "https://yt3.googleusercontent.com/W7WgT9Xo0kv8bJdVTbdmZOT_5VmFEaD0d42y2vGiwA32XdT4fkItCWKkQfhrmdvyDwNbcM_thyQ=s900-c-k-c0x00ffffff-no-rj"
+  },
+  "avatars/lowepe.webp": {
+    "artist": "Lowepe · немецкий",
+    "page": "https://www.youtube.com/@Lowepe",
+    "image": "https://yt3.googleusercontent.com/qsiW3spClnFzXli1zC8Q1k_tu7meOD2AuYYMXpygRt8RJ47HhDL-Ld_I0iTvzJgNQqCreWTVHg=s900-c-k-c0x00ffffff-no-rj"
+  },
+  "avatars/yukidnk.webp": {
+    "artist": "YukiDNK · японский",
+    "page": "https://www.youtube.com/@YukiDNK",
+    "image": "https://yt3.googleusercontent.com/krAATXtIMy9sMLFuRUFl_5lvXbrCQRwMrnJzMMZRKaLEc3_CAduKGV61A3OgCVSVBilduEh0zg=s900-c-k-c0x00ffffff-no-rj"
+  },
+  "hero.webp": {
+    "artist": "Grinding Gear Games",
+    "description": "Промо-иллюстрация Дуэлиста для gamescom 2026",
+    "page": "https://www.terra.com.br/gameon/plataformas-e-consoles/path-of-exile-2-tera-a-aguardada-versao-10-em-dezembro,6c87a3a5a16a5c68a48d85d0646a530cc78kjw7i.html",
+    "image": "https://p2.trrsf.com/image/fget/cf/1548/0/images.terra.com/2026/08/25/poe2-duelista-skmtrhxyfinl.jpg",
+    "press_release": "https://prtimes.jp/main/html/rd/p/000000003.000188965.html"
+  }
+}

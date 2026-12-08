@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#211f1c">
+<title>Атлас стартеров — Path of Exile 2</title><meta name="description" content="Кого выбирают авторы к старту Path of Exile 2: классы, сборки, плейтесты и первоисточники.">
+<link rel="icon" href="brand.svg" type="image/svg+xml"><link rel="stylesheet" href="assets/fonts/fonts.css"><link rel="stylesheet" href="atlas.css"><link rel="stylesheet" href="detail.css"><link rel="stylesheet" href="opinions.css">
+<script defer src="detail.js"></script><script defer src="opinions.js"></script><script defer src="atlas.js"></script>
+</head>
+<body>
+<a class="skip" href="#workspace">К каталогу</a>
+<header class="masthead"><div class="wrap mastinner">
+<a class="brand" href="./" aria-label="Wraeclast Atlas, главная"><img src="brand.svg" width="39" height="39" alt=""><span>Wraeclast <b>Atlas</b></span></a>
+<nav class="topnav" aria-label="Разделы"><button type="button" id="nav-catalog" class="nav-item on" aria-pressed="true">Каталог авторов</button><button type="button" id="nav-map" class="nav-item" aria-pressed="false">Карта мнений</button></nav>
+<button id="top-fav" type="button" class="saved" aria-pressed="false"><span data-icon="bookmark"></span><span>Избранное</span><b id="fav-count">0</b></button>
+</div></header>
+<section class="hero" aria-labelledby="title"><div class="heroart" aria-hidden="true"></div><div class="wrap hero-inner">
+<div class="eyebrow light"><span class="fine-line"></span> PATH OF EXILE 2 <i></i> ПАТЧ 1.0</div>
+<h1 id="title">Атлас стартеров</h1>
+<p class="hero-sub">Кого выбирают на старт лиги и кто проверял сборки лично.</p>
+<div class="hero-stats" id="hero-stats"><span><strong>26</strong> авторов</span><span><strong>12</strong> на плейтестах</span><span><strong>5</strong> на ExileCon</span></div>
+</div></section>
+<main id="workspace" class="wrap workspace">
+<div class="editionline"><span class="edition"><span data-icon="calendar"></span> Срез на <time datetime="2026-12-08">8 декабря 2026</time></span><a class="export" href="data.json" download="PoE2-1.0-atlas.json"><span data-icon="download"></span> <span>Данные для агента</span></a></div>
+<section id="catalog" aria-labelledby="catalog-title">
+<div class="catalog-head"><div class="headtitle"><h2 id="catalog-title">Каталог авторов</h2></div>
+<label class="searchbox"><span data-icon="search"></span><input id="q" type="search" placeholder="Автор, класс или умение" aria-label="Поиск по автору, классу или умению" autocomplete="off"><kbd>/</kbd></label></div>
+<div class="catalog-grid">
+<div id="filter-scrim" class="filter-scrim" hidden></div>
+<aside class="filters" id="filters" aria-label="Фильтры каталога">
+<div class="filters-head"><span class="caps"><span data-icon="sliders"></span>Фильтры</span><button type="button" class="reset" id="reset">Сбросить</button><button type="button" class="icon-btn filter-close" id="close-filters" aria-label="Закрыть фильтры"><span data-icon="x"></span></button></div>
+<div class="filter-fields">
+<fieldset><legend>Язык канала</legend><div id="languages"></div></fieldset>
+<fieldset><legend>Участие в событиях</legend><label class="check"><input type="checkbox" id="exile"><span>ExileCon 2026</span></label><label class="check"><input type="checkbox" id="play"><span>Плейтест 1.0</span></label></fieldset>
+<div id="select-filters"></div><details class="weight-help"><summary>Как читать оценку</summary><p>Вес мнения по теме автора: 0,50 — идея или обзор, 0,75 — конкретный план с ограниченной проверкой, 1,00 — подтверждённый профильный опыт. Для отдельных авторов вес задан вручную.</p></details>
+</div><button class="filter-apply" id="apply-filters" type="button">Показать авторов</button>
+</aside>
+<div class="results">
+<div class="quick-filters" id="quick" aria-label="Быстрый выбор"></div>
+<div class="result-toolbar"><div id="result-count" class="result-count" role="status" aria-live="polite"></div><button class="mobile-filter" id="open-filters" type="button" aria-expanded="false" aria-controls="filters"><span data-icon="sliders"></span>Фильтры</button>
+<div class="toolbar-actions"><label class="compact-select"><span data-icon="sort"></span><select id="sort" aria-label="Сортировка"><option value="default">По умолчанию</option><option value="weight">По доверию</option><option value="alpha">По алфавиту</option><option value="sources">По числу ссылок</option></select></label><label class="compact-select"><span data-icon="group"></span><select id="group" aria-label="Группировка"><option value="none">Без групп</option><option value="language">По языку</option><option value="class">По классу</option><option value="role">По позиции</option><option value="arch">По архетипу</option></select></label></div></div>
+<div id="active-filters" class="active-filters"></div><div id="cards"><p class="loading" role="status">Загружаем справочник…</p></div></div></div>
+</section>
+<section id="map" hidden aria-label="Карта мнений"></section>
+</main>
+<footer><div class="wrap"><span>Wraeclast Atlas</span><span>Path of Exile 2 <b>·</b> 1.0</span><button id="to-top" type="button">Наверх</button></div></footer>
+<noscript>Для поиска и фильтрации авторов включите JavaScript. <a href="data.json">Скачать данные</a></noscript>
+</body></html>
