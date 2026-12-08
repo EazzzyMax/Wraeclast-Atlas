@@ -15,7 +15,7 @@ window.Starters=(()=>{
   const displayClass=b=>classes[b.cls]||'Класс не указан';
   function option(value,title,selected){return '<option value="'+esc(value)+'"'+(value===selected?' selected':'')+'>'+esc(title)+'</option>'}
   function searchText(b){
-    const values=[b.title,displayClass(b),b.cls,b.spec,...b.tags,b.intro].join(' ');
+    const values=[b.archetypeTitle||'',b.title,displayClass(b),b.cls,b.spec,...b.tags,b.intro].join(' ');
     return norm(values+' '+Object.entries(aliases).filter(([key])=>norm(values).includes(norm(key))).map(([,term])=>term).join(' '));
   }
   function update(patch,method){save(patch,method);Object.assign(state,patch)}
@@ -48,12 +48,13 @@ window.Starters=(()=>{
   }
   function evidenceList(rows){
     return '<ul class="sb-evidence">'+orderedEvidence(rows).map(e=>{
-      const meta=[roles[e.kind],e.patch&&'PoE 2 '+e.patch,stages[e.stage],e.date].filter(Boolean).map(esc).join(' · ');
+      const meta=[roles[e.kind],(e.versions||[]).join(' / '),e.patch&&'PoE 2 '+e.patch,stages[e.stage],e.date].filter(Boolean).map(esc).join(' · ');
       return '<li><div class="sb-byline"><strong>'+authorLink(e.author)+'</strong><span>'+meta+'</span></div><p>'+esc(e.text)+'</p>'+(e.scope?'<small>'+esc(e.scope)+'</small> ':'')+source(e)+'</li>';
     }).join('')+'</ul>';
   }
   function counters(b){return [['start','Личный старт'],['guide','Авторы гайдов'],['test','Тестировали']].map(([kind,label])=>'<span>'+label+' <b>'+authors(b,kind).length+'</b></span>').join('')}
   function identity(b){
+    if(b.variants?.length>1)return '<div class="sb-identity">'+esc([...new Set(b.variants.map(v=>displayClass(v)))].join(' / '))+' · '+esc([...new Set(b.variants.map(v=>v.spec||'восхождение открыто'))].join(' / '))+'</div>';
     const img=b.cls&&Object.hasOwn(classes,b.cls)?'<img src="assets/classes/'+esc(b.cls.toLowerCase())+'.webp" alt="" width="36" height="36">':'';
     return '<div class="sb-identity">'+img+'<span>'+esc(displayClass(b))+(b.spec?' · <strong>'+esc(b.spec)+'</strong>':' · Восхождение открыто')+'</span></div>';
   }
@@ -67,9 +68,33 @@ window.Starters=(()=>{
       (caution?'<div class="sb-brief sb-caution"><b>Оговорка · '+esc(people.get(caution.author)?.name||caution.author)+'</b> '+esc(caution.text)+(caution.scope?' ('+esc(caution.scope)+')':'')+'</div>':'')+
       (has(b,'act1')?'<div class="sb-verified">Гайд с первого акта</div>':'')+'<div class="sb-stats">'+counters(b)+'</div></article>';
   }
+  function families(rows){
+    const buckets=new Map();
+    for(const row of rows){
+      const key=row.archetype||row.id;
+      if(!buckets.has(key))buckets.set(key,[]);
+      buckets.get(key).push(row);
+    }
+    return Array.from(buckets,([key,variants])=>{
+      const first=variants[0];
+      if(!first.archetype)return first;
+      const evidence=new Map();
+      for(const v of variants)for(const e of v.evidence){
+        const k=JSON.stringify([e.author,e.url,e.kind,e.text]);
+        if(!evidence.has(k))evidence.set(k,{...e,versions:[]});
+        const label=v.spec||displayClass(v);
+        if(!evidence.get(k).versions.includes(label))evidence.get(k).versions.push(label);
+      }
+      return {...first,id:key,title:first.archetypeTitle,variants,evidence:[...evidence.values()],
+        intro:variants.length===1?first.intro:variants.map(v=>{
+          const names=authors(v,'start').map(id=>people.get(id)?.name).filter(Boolean);
+          return (names.length?names.join(', ')+' · ':'')+(v.spec||displayClass(v));
+        }).join(' / ')};
+    });
+  }
   function results(){
     const words=norm(state.buildQ||'').trim().split(/\s+/).filter(Boolean);
-    const rows=builds.filter(b=>(!state.buildClass||b.cls===state.buildClass)&&(!state.buildSpec||b.spec===state.buildSpec)&&Object.keys(quick).every(k=>!state[k]||has(b,k))&&words.every(w=>b.search.includes(w)));
+    const rows=families(builds.filter(b=>(!state.buildClass||b.cls===state.buildClass)&&(!state.buildSpec||b.spec===state.buildSpec)&&Object.keys(quick).every(k=>!state[k]||has(b,k))&&words.every(w=>b.search.includes(w))));
     if(state.buildSort==='authors')rows.sort((a,b)=>authors(b,'start').length-authors(a,'start').length);
     if(state.buildSort==='tests')rows.sort((a,b)=>authors(b,'test').length-authors(a,'test').length);
     if(state.buildSort==='name')rows.sort((a,b)=>a.title.localeCompare(b.title,'ru'));
@@ -90,7 +115,7 @@ window.Starters=(()=>{
   function detail(b){
     const first=mainSource(b),current=b.evidence.filter(exact),related=b.evidence.filter(e=>e.related&&e.patch==='1.0'),arch=b.evidence.filter(e=>e.patch!=='1.0');
     const sections=[['Гайды и планеры',current.filter(e=>e.kind==='guide')],['Кто стартует и что говорят',current.filter(e=>['start','opinion','theory'].includes(e.kind))],['Что проверено',current.filter(e=>e.kind==='test')],['По отдельным умениям и смежным сборкам',related],['Материалы прошлых патчей',arch]];
-    root.innerHTML=linkTo('','Все стартеры','sb-back')+'<article class="sb-detail">'+identity(b)+'<h2 tabindex="-1">'+esc(b.title)+'</h2><p class="sb-intro">'+esc(b.intro)+'</p><div class="sb-stats">'+counters(b)+'</div><section class="sb-route"><h3>Как стартовать</h3><p>'+esc(b.route)+'</p>'+
+    root.innerHTML=linkTo('','Все стартеры','sb-back')+'<article class="sb-detail">'+identity(b)+'<h2 tabindex="-1">'+esc(b.title)+'</h2><p class="sb-intro">'+esc(b.intro)+'</p><div class="sb-stats">'+counters(b)+'</div><section class="sb-route"><h3>Как стартовать</h3><p>'+(b.variants?b.variants.map(v=>'<strong>'+esc(v.spec||displayClass(v))+' · '+esc([...new Set(v.evidence.filter(exact).map(e=>people.get(e.author)?.name))].join(', '))+'</strong><br>'+esc(v.intro)+' '+esc(v.route)).join('</p><p>'):esc(b.route))+'</p>'+
       (first?'<div class="sb-primary">'+esc(people.get(first.author)?.name||first.author)+' · '+esc(roles[first.kind])+' '+source(first)+'</div>':'')+'</section>'+
       sections.map(([title,list])=>list.length?'<section><h3>'+title+'</h3>'+evidenceList(list)+'</section>':title==='Что проверено'?'<section><h3>'+title+'</h3><p>Для этой сборки в подборке пока нет записи личного теста 1.0.</p></section>':'').join('')+'</article>';
   }
@@ -99,8 +124,12 @@ window.Starters=(()=>{
   function init(container,data,creators,classNames,onChange){
     root=container;people=new Map(creators.map(c=>[c.id,c]));classes=classNames;save=onChange;
     builds=data.map(b=>({...b,search:searchText(b)})).sort((a,b)=>Number(has(b,'act1'))-Number(has(a,'act1'))||authors(b,'start').length-authors(a,'start').length||a.title.localeCompare(b.title,'ru'));
-    byId=new Map(builds.map(b=>[b.id,b]));
-    for(const c of creators)c.starterBuilds=builds.filter(b=>b.evidence.some(e=>exact(e)&&e.author===c.id)).map(b=>({id:b.id,title:[b.title,b.spec||displayClass(b)].join(' · ')}));
+    byId=new Map();
+    for(const group of families(builds)){
+      byId.set(group.id,group);
+      for(const v of group.variants||[])byId.set(v.id,group);
+    }
+    for(const c of creators)c.starterBuilds=families(builds).filter(b=>b.evidence.some(e=>exact(e)&&e.author===c.id)).map(b=>({id:b.id,title:[b.title,b.spec||displayClass(b)].join(' · ')}));
     root.addEventListener('input',e=>{if(e.target.id==='sb-search'){update({buildQ:e.target.value});results()}});
     root.addEventListener('change',e=>{
       const k=e.target.dataset.filter;if(!k)return;

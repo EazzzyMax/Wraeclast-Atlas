@@ -1977,7 +1977,7 @@
         {
           "classId": "Duelist",
           "spec": "Knight",
-          "build": "Ранний Cyclone после исправления урона",
+          "build": "Ранний Cyclone с учётом сообщения о двойном уроне в демо",
           "role": "doubt",
           "archetypes": [
             "Мечи",
@@ -10324,7 +10324,7 @@
         {
           "author": "mordarim",
           "kind": "opinion",
-          "text": "Mordarim сообщает об ошибке, удваивавшей урон Cyclone на демо, и сомневается в ранней зачистке после исправления.",
+          "text": "По словам автора, в демо Лос-Анджелеса Cyclone наносил двойной урон. Подтверждения исправления нет.",
           "url": "https://mobalytics.gg/poe-2/profile/mordarim/builds/duelist-knight-leveling-build-league-starter",
           "stage": "acts",
           "fromAct1": false,
@@ -10347,7 +10347,9 @@
           "related": true,
           "stance": "caution"
         }
-      ]
+      ],
+      "archetype": "cyclone-worldcutter",
+      "archetypeTitle": "Cyclone + Worldcutter"
     },
     {
       "id": "charged-slash-knight",
@@ -10395,7 +10397,9 @@
           "date": "2026-11-27",
           "related": true
         }
-      ]
+      ],
+      "archetype": "charged-slash-worldcutter",
+      "archetypeTitle": "Charged Slash + Worldcutter"
     },
     {
       "id": "blade-plunge-squire-knight",
@@ -10553,7 +10557,7 @@
         {
           "author": "mordarim",
           "kind": "opinion",
-          "text": "Mordarim сообщает об ошибке, удваивавшей урон Cyclone на демо, и сомневается в ранней зачистке после исправления.",
+          "text": "По словам автора, в демо Лос-Анджелеса Cyclone наносил двойной урон. Подтверждения исправления нет.",
           "url": "https://mobalytics.gg/poe-2/profile/mordarim/builds/duelist-knight-leveling-build-league-starter",
           "stage": "acts",
           "fromAct1": false,
@@ -10576,7 +10580,9 @@
           "related": true,
           "stance": "caution"
         }
-      ]
+      ],
+      "archetype": "cyclone-worldcutter",
+      "archetypeTitle": "Cyclone + Worldcutter"
     },
     {
       "id": "charged-slash-duelist",
@@ -10636,7 +10642,9 @@
           "date": "2026-11-25",
           "related": true
         }
-      ]
+      ],
+      "archetype": "charged-slash-worldcutter",
+      "archetypeTitle": "Charged Slash + Worldcutter"
     },
     {
       "id": "earthrend-infernal-step-duelist",
@@ -10877,7 +10885,9 @@
           "date": "2026-12-07",
           "stance": "caution"
         }
-      ]
+      ],
+      "archetype": "shrapnel-impale",
+      "archetypeTitle": "Shrapnel Trap + Impale"
     },
     {
       "id": "eclipse-assassin",
@@ -11018,7 +11028,9 @@
           "related": true,
           "stance": "caution"
         }
-      ]
+      ],
+      "archetype": "viper-contagion",
+      "archetypeTitle": "Viper Strike + Contagion"
     },
     {
       "id": "ambush-darkness-daggers",
@@ -11099,7 +11111,9 @@
           "scope": "Другая сборка на Oracle",
           "related": true
         }
-      ]
+      ],
+      "archetype": "repulsion",
+      "archetypeTitle": "Repulsion Autobomber"
     },
     {
       "id": "ice-shot-deadeye",
@@ -11154,7 +11168,9 @@
           "scope": "Пересказ маршрута Fubgun",
           "related": true
         }
-      ]
+      ],
+      "archetype": "ice-shot",
+      "archetypeTitle": "Ice Shot"
     },
     {
       "id": "spark-stormweaver",
@@ -11274,7 +11290,9 @@
           "scope": "Общие изменения восхождения",
           "stance": "caution"
         }
-      ]
+      ],
+      "archetype": "plants",
+      "archetypeTitle": "Растения · Entangle и Thrashing Vines"
     },
     {
       "id": "ed-contagion-lich",
@@ -11363,7 +11381,9 @@
           "patch": "1.0",
           "scope": "Прогноз после патчноутов по десяти стартерам 0.5.5"
         }
-      ]
+      ],
+      "archetype": "plants",
+      "archetypeTitle": "Растения · Entangle и Thrashing Vines"
     },
     {
       "id": "plants-infernalist",
@@ -11413,7 +11433,9 @@
           "fromAct1": false,
           "patch": "1.0"
         }
-      ]
+      ],
+      "archetype": "plants",
+      "archetypeTitle": "Растения · Entangle и Thrashing Vines"
     },
     {
       "id": "minions-infernalist",
@@ -11513,7 +11535,9 @@
           "fromAct1": false,
           "patch": "1.0"
         }
-      ]
+      ],
+      "archetype": "viper-contagion",
+      "archetypeTitle": "Viper Strike + Contagion"
     },
     {
       "id": "awt-shaman",
@@ -11773,7 +11797,9 @@
           "scope": "Механика ловушек",
           "related": true
         }
-      ]
+      ],
+      "archetype": "shrapnel-impale",
+      "archetypeTitle": "Shrapnel Trap + Impale"
     },
     {
       "id": "shrapnel-impale-deadeye",
@@ -11808,7 +11834,9 @@
           "scope": "Механика ловушек",
           "related": true
         }
-      ]
+      ],
+      "archetype": "shrapnel-impale",
+      "archetypeTitle": "Shrapnel Trap + Impale"
     },
     {
       "id": "poison-daggers-oracle",
@@ -11905,7 +11933,9 @@
           "fromAct1": false,
           "patch": "1.0"
         }
-      ]
+      ],
+      "archetype": "repulsion",
+      "archetypeTitle": "Repulsion Autobomber"
     },
     {
       "id": "ed-ice-shot-unassigned",
@@ -11940,7 +11970,9 @@
           "fromAct1": true,
           "patch": "1.0"
         }
-      ]
+      ],
+      "archetype": "ice-shot",
+      "archetypeTitle": "Ice Shot"
     },
     {
       "id": "rapid-shot-mercenary",
@@ -12036,7 +12068,9 @@
           "scope": "Прогноз после патчноутов по десяти стартерам 0.5.5",
           "stance": "caution"
         }
-      ]
+      ],
+      "archetype": "twister",
+      "archetypeTitle": "Twister"
     },
     {
       "id": "tempest-bell-martial-artist",
@@ -12109,7 +12143,9 @@
           "scope": "Прогноз после патчноутов по десяти стартерам 0.5.5",
           "stance": "caution"
         }
-      ]
+      ],
+      "archetype": "twister",
+      "archetypeTitle": "Twister"
     }
   ]
 }
