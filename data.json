@@ -3803,7 +3803,8 @@
           "role": "start",
           "archetypes": [
             "Миньоны"
-          ]
+          ],
+          "startLabel": "Миньоны"
         }
       ],
       "original": {
@@ -6361,7 +6362,8 @@
           "build": "Shadow; выбор восхождения оставлен открытым",
           "archetypes": [],
           "role": "start",
-          "source": "https://www.youtube.com/watch?v=mYKJBuu089A"
+          "source": "https://www.youtube.com/watch?v=mYKJBuu089A",
+          "startLabel": ""
         },
         {
           "classId": "Shadow",
@@ -6684,7 +6686,8 @@
             "Яд"
           ],
           "role": "start",
-          "source": "https://www.youtube.com/watch?v=N2YlFTcGpK0"
+          "source": "https://www.youtube.com/watch?v=N2YlFTcGpK0",
+          "startLabel": "Shrapnel Trap + Viper Strike"
         }
       ],
       "original": {
@@ -7780,7 +7783,8 @@
           "spec": "",
           "build": "Личный выбор класса, две сборки на выбор",
           "archetypes": [],
-          "source": "https://www.youtube.com/watch?v=gp1Mw5Gdass&t=611s"
+          "source": "https://www.youtube.com/watch?v=gp1Mw5Gdass&t=611s",
+          "startLabel": ""
         },
         {
           "role": "recommend",
@@ -9904,7 +9908,8 @@
           "archetypes": [
             "Кинжалы"
           ],
-          "source": "https://www.youtube.com/watch?v=u9gVjQ7xj5Y"
+          "source": "https://www.youtube.com/watch?v=u9gVjQ7xj5Y",
+          "startLabel": "Кинжалы"
         },
         {
           "role": "theory",
