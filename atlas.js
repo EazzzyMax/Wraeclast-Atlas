@@ -11,23 +11,23 @@
  const languages={ru:'Русский',en:'Английский',pl:'Польский',de:'Немецкий',ja:'Японский'};
  const langCodes={ru:'RU',en:'EN',pl:'PL',de:'DE',ja:'JA'};
  const roles={start:'Личный старт',lean:'Склоняется',recommend:'Советует',test:'Тестировал',doubt:'Сомневается'};
- const fields={cls:'Класс',spec:'Восхождение',arch:'Архетип',role:'Позиция автора',trust:'Доверие от'};
+ const fields={topic:'Тема канала',cls:'Класс',spec:'Восхождение',arch:'Архетип',role:'Позиция автора',trust:'Доверие от'};
  const preferred=['skladic','fubgun','zizaran','poebota','dr3adful','madarapoe','jungroan','mistercop','kondyss','lowepe'];
  const nicks={poebota:'поебота пое бота батон',fubgun:'фубган фубгун фабган фабгун',jungroan:'джангроан жангроан джангроуан',skladic:'складик',mistercop:'мистер коп мистеркоп коп',kingpinuwu:'кингпин',ronarray:'ронаррей',mordarim:'мордарим',zizaran:'зизаран зиз',madarapoe:'мадара',spicysushi:'спайси суши спайсисуши',ruetoo:'руету руэто руиту',cardiff:'кардифф кардиф',coldvision:'колдвижн колдвизион',dr3adful:'дредфул дредфулл dreadful',lowepe:'ловепе',kondyss:'кондис кондыс'};
  const terms={Duelist:'дуалист дуэлянт дуэлист дуелист',Shadow:'шадоу',Ranger:'рейнджер охотница с луком',Huntress:'huntress охотница амазонка',Knight:'рыцарь',Infiltrator:'инфильтратор',Assassin:'ассасин',Deadeye:'снайпер',Witch:'ведьма',Druid:'друид',Warrior:'вар воин',Mercenary:'наемник',Monk:'монах',Sorceress:'сорка',Ловушки:'траппер трапер трапы ловушки ловушками trap trapper traps',Мечи:'мечник мечами sword swords','Миньоны':'миньонщик приспешники summoner minions',Cyclone:'циклон вихрь',Тотемы:'тотемщик totems'};
- const stateDefault={tab:'catalog',q:'',lang:[],cls:'',spec:'',arch:'',role:'',trust:'',exile:false,play:false,fav:false,sort:'default',group:'none',mapMode:'start',mapClass:'',mapAxis:'class'};
+ const stateDefault={tab:'catalog',q:'',lang:[],topic:'',cls:'',spec:'',arch:'',role:'',trust:'',exile:false,play:false,fav:false,sort:'default',group:'none',mapMode:'start',mapClass:'',mapAxis:'class'};
  const empty=()=>({...stateDefault,lang:[]});
  const escape=s=>String(s??'').replace(/[&<>"']/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
  const norm=s=>String(s??'').toLowerCase().replaceAll('ё','е').normalize('NFKC');
  const nameClass=cls=>classes[cls]||cls;
- const pct=w=>Number(w).toFixed(2).replace('.',',');
+ const pct=w=>w==null?'—':Number(w).toFixed(2).replace('.',',');
  const plural=(n,a,b,c)=>n%10===1&&n%100!==11?a:n%10>=2&&n%10<=4&&(n%100<10||n%100>=20)?b:c;
- let state=empty(),creators=[],archs=[],specs=[],saved=new Set(),openId='',ready=false,navFocus=null,searchTimer,filterOpener=null;
+ let state=empty(),creators=[],topics=[],archs=[],specs=[],saved=new Set(),openId='',ready=false,navFocus=null,searchTimer,filterOpener=null;
  const favoriteKey='wraeclast-atlas:favorites.v1';
  try{const list=JSON.parse(localStorage.getItem(favoriteKey)||'[]');if(Array.isArray(list))saved=new Set(list.filter(x=>typeof x==='string'))}catch{}
  function readURL(){
   const params=new URLSearchParams(location.search),s=empty();
-  for(const k of ['q','arch','cls','spec','trust','role','sort','group','mapMode','mapClass','mapAxis','tab'])if(params.has(k))s[k]=params.get(k);
+  for(const k of ['q','topic','arch','cls','spec','trust','role','sort','group','mapMode','mapClass','mapAxis','tab'])if(params.has(k))s[k]=params.get(k);
   s.lang=(params.get('lang')||'').split(',').filter(k=>Object.hasOwn(languages,k));
   for(const k of ['exile','play','fav'])s[k]=params.get(k)==='1';
   if(!['catalog','map'].includes(s.tab))s.tab='catalog';
@@ -36,10 +36,11 @@
   if(!Object.hasOwn(roles,s.mapMode))s.mapMode='start';
   if(!['class','arch'].includes(s.mapAxis))s.mapAxis='class';
   if(!specs.includes(s.spec))s.spec='';
+  if(!topics.includes(s.topic))s.topic='';
   if(!archs.includes(s.arch))s.arch='';
   if(!['','0.5','0.75','1'].includes(s.trust))s.trust='';
   if(!['default','alpha','weight','sources'].includes(s.sort))s.sort='default';
-  if(!['none','language','class','role','arch'].includes(s.group))s.group='none';
+  if(!['none','language','class','role','arch','topic'].includes(s.group))s.group='none';
   state=s;
  }
  function writeURL(method='replaceState',author=openId){
@@ -53,10 +54,11 @@
  }
  function matchesPick(p){return (!state.cls||p.classId===state.cls)&&(!state.spec||p.spec===state.spec)&&(!state.arch||p.archetypes.includes(state.arch))&&(!state.role||p.role===state.role)}
  function searchText(c){
-  const words=[c.name,c.handle,nicks[c.id]||'',c.summary,c.original.prior_notes.replace(/https?:\/\/[^)\s]+/g,''),...c.original.sources.flatMap(s=>[s.label,s.note]),languages[c.lang],...c.picks.flatMap(p=>[p.classId,nameClass(p.classId),p.spec,p.build,roles[p.role],...p.archetypes,...[p.classId,p.spec,...p.archetypes].map(a=>terms[a]||'')])];
+  const words=[c.name,c.handle,c.original.topic,nicks[c.id]||'',c.summary,c.original.prior_notes.replace(/https?:\/\/[^)\s]+/g,''),...c.original.sources.flatMap(s=>[s.label,s.note]),languages[c.lang],...c.picks.flatMap(p=>[p.classId,nameClass(p.classId),p.spec,p.build,roles[p.role],...p.archetypes,...[p.classId,p.spec,...p.archetypes].map(a=>terms[a]||'')])];
   return norm(words.join(' '));
  }
  function isMatch(c){
+  if(state.topic&&c.original.topic!==state.topic)return false;
   if(state.lang.length&&!state.lang.includes(c.lang)||state.fav&&!saved.has(c.id)||state.trust&&c.weight<Number(state.trust))return false;
   if(state.exile&&c.original.exilecon_2026_auckland.status!=='yes'||state.play&&c.original.prerelease_hands_on_poe2_1_0.status!=='yes')return false;
   if((state.cls||state.spec||state.arch||state.role)&&!c.picks.some(matchesPick))return false;
@@ -85,7 +87,7 @@
  }
  function controls(){
   $('languages').innerHTML=Object.entries(languages).map(([k,l])=>'<label class="check"><input type="checkbox" name="lang" value="'+k+'"><span>'+l+'</span><small>'+creators.filter(x=>x.lang===k).length+'</small></label>').join('');
-  const f={cls:[['','Все классы'],...Object.entries(classes)],spec:[['','Любое восхождение'],...specs.map(s=>[s,s])],arch:[['','Все архетипы'],...archs.map(a=>[a,a])],role:[['','Любая позиция'],...Object.entries(roles)],trust:[['','Любой вес'],['0.5','0,50 и выше'],['0.75','0,75 и выше'],['1','1,00']]};
+  const f={topic:[['','Все темы'],...topics.map(t=>[t,t])],cls:[['','Все классы'],...Object.entries(classes)],spec:[['','Любое восхождение'],...specs.map(s=>[s,s])],arch:[['','Все архетипы'],...archs.map(a=>[a,a])],role:[['','Любая позиция'],...Object.entries(roles)],trust:[['','Любой вес'],['0.5','0,50 и выше'],['0.75','0,75 и выше'],['1','1,00']]};
   $('select-filters').innerHTML=Object.entries(f).map(([k,op])=>'<label class="filter-select">'+fields[k]+'<select id="field-'+k+'" data-field="'+k+'">'+options(op)+'</select></label>').join('');
  }
  function syncControls(){
@@ -96,7 +98,7 @@
   renderQuick();
  }
  const tokens=()=>[
-  ...state.lang.map(l=>['lang',l,languages[l]]),...(state.cls?[['cls','',nameClass(state.cls)]]:[]),...(state.spec?[['spec','',state.spec]]:[]),...(state.arch?[['arch','',state.arch]]:[]),...(state.role?[['role','',roles[state.role]]]:[]),...(state.trust?[['trust','','Вес от '+pct(state.trust)]]:[]),
+  ...(state.topic?[['topic','',state.topic]]:[]),...state.lang.map(l=>['lang',l,languages[l]]),...(state.cls?[['cls','',nameClass(state.cls)]]:[]),...(state.spec?[['spec','',state.spec]]:[]),...(state.arch?[['arch','',state.arch]]:[]),...(state.role?[['role','',roles[state.role]]]:[]),...(state.trust?[['trust','','Вес от '+pct(state.trust)]]:[]),
   ...['exile','play','fav'].filter(k=>state[k]).map(k=>[k,'',{exile:'ExileCon 2026',play:'Плейтест 1.0',fav:'Избранное'}[k]]),...(state.q?[['q','','Поиск: '+state.q]]:[])
  ];
  function paintActive(){const tags=tokens();$('active-filters').innerHTML=tags.map(([k,v,l])=>'<button type="button" class="filter-tag" data-action="remove" data-key="'+k+'" data-val="'+escape(v)+'" aria-label="Убрать фильтр '+escape(l)+'">'+escape(l)+ico('x')+'</button>').join('');$('reset').disabled=!tags.length; }
@@ -110,7 +112,7 @@
   const ctx=c.picks.filter(matchesPick);
   const pick=(state.group==='class'?ctx.find(p=>nameClass(p.classId)===groupKey):state.group==='arch'?ctx.find(p=>p.archetypes.includes(groupKey)):state.group==='role'?ctx.find(p=>roles[p.role]===groupKey):null)||ctx[0];
   const who=pick?nameClass(pick.classId)||pick.archetypes[0]||pick.build:'';
-  const status=pick?roles[pick.role]:'Старт пока не объявлен';
+  const status=pick?roles[pick.role]:'Личный старт не подтверждён';
   const bookmarked=saved.has(c.id);
   return '<article class="person" data-person="'+c.id+'"><div class="card-body"><div class="identity"><div class="avatar" aria-hidden="true">'+escape(c.name.slice(0,1))+'<img alt="" loading="lazy" width="46" height="46" src="assets/avatars/'+encodeURIComponent(c.handle.slice(1).toLowerCase())+'.webp"></div><div class="namebox"><button class="author-name" type="button" data-action="open" data-id="'+c.id+'" aria-label="Открыть профиль '+escape(c.name)+'">'+escape(c.name)+'</button><div class="meta"><span>'+langCodes[c.lang]+'</span><span class="sep">·</span><span class="weight" title="Коэффициент доверия в профильной теме">'+ico('gem')+' <b>'+pct(c.weight)+'</b></span></div></div><button class="fav-btn" type="button" data-action="fav" data-id="'+c.id+'" aria-pressed="'+bookmarked+'" aria-label="'+(bookmarked?'Убрать из избранного':'В избранное')+' — '+escape(c.name)+'">'+ico('bookmark')+'</button></div><div class="card-pick">'+(who?'<span class="class-label" data-class="'+escape(pick.classId)+'">'+escape(who)+'</span>':'')+'<span class="role-label">'+escape(status)+'</span></div><p class="card-summary">'+escape(c.summary)+'</p></div><div class="card-foot">'+eventBadge(c.original.exilecon_2026_auckland,'ExileCon')+eventBadge(c.original.prerelease_hands_on_poe2_1_0,'Плейтест')+'</div></article>';
  }
@@ -118,7 +120,7 @@
   const buckets=new Map();
   for(const c of list){
    const ps=c.picks.filter(matchesPick);
-   const vals=state.group==='language'?[languages[c.lang]]:state.group==='class'?ps.map(p=>nameClass(p.classId)||'Класс не назван'):state.group==='role'?ps.map(p=>roles[p.role]):ps.flatMap(p=>p.archetypes);
+   const vals=state.group==='topic'?[c.original.topic||'Другие авторы']:state.group==='language'?[languages[c.lang]]:state.group==='class'?ps.map(p=>nameClass(p.classId)||'Класс не назван'):state.group==='role'?ps.map(p=>roles[p.role]):ps.flatMap(p=>p.archetypes);
    if(!vals.length)vals.push(state.group==='role'?'Позиция не заявлена':'Не указано');
    for(const v of new Set(vals)){if(!buckets.has(v))buckets.set(v,[]);buckets.get(v).push(c)}
   }
@@ -206,7 +208,7 @@
  async function init(){
   try{
    const r=await fetch('data.json');if(!r.ok)throw Error('data');const data=await r.json();
-   creators=data.creators;specs=[...new Set(creators.flatMap(c=>c.picks.map(p=>p.spec)).filter(Boolean))].sort();archs=[...new Set(creators.flatMap(c=>c.picks.flatMap(p=>p.archetypes)))].sort((a,b)=>a.localeCompare(b,'ru'));
+   creators=data.creators;topics=[...new Set(creators.map(c=>c.original.topic).filter(Boolean))].sort((a,b)=>a.localeCompare(b,'ru'));specs=[...new Set(creators.flatMap(c=>c.picks.map(p=>p.spec)).filter(Boolean))].sort();archs=[...new Set(creators.flatMap(c=>c.picks.flatMap(p=>p.archetypes)))].sort((a,b)=>a.localeCompare(b,'ru'));
    creators.forEach((c,i)=>{c.order=i;c.searchable=searchText(c)});
    const ps=creators.filter(c=>c.original.prerelease_hands_on_poe2_1_0.status==='yes').length,ec=creators.filter(c=>c.original.exilecon_2026_auckland.status==='yes').length;
    $('hero-stats').innerHTML='<span><strong>'+creators.length+'</strong> '+plural(creators.length,'автор','автора','авторов')+'</span><span><strong>'+ps+'</strong> на плейтестах</span><span><strong>'+ec+'</strong> на ExileCon</span>';

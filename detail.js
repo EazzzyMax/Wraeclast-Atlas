@@ -178,6 +178,7 @@
       if (details) status.title = details;
       meta.append(status);
     }
+    if (safeUrl(s.provenance) && s.provenance !== s.url) meta.append(anchor('Откуда ссылка', s.provenance));
     box.append(meta);
     return box;
   }
@@ -307,7 +308,7 @@
     const title = el('h2', 'acd-name', creator.name); title.id = 'acd-name'; bio.append(title);
     const meta = el('div', 'acd-authormeta');
     if (labels.languages[creator.lang]) meta.append(el('span', '', labels.languages[creator.lang]));
-    const rating = el('span', 'acd-weight', 'Доверие ' + Number(creator.weight).toLocaleString('ru', {minimumFractionDigits: 2, maximumFractionDigits: 2}));
+    const rating = el('span', 'acd-weight', creator.weight == null ? 'Доверие пока не оценено' : 'Доверие ' + Number(creator.weight).toLocaleString('ru', {minimumFractionDigits: 2, maximumFractionDigits: 2}));
     rating.title = 'Вес мнения в профильной теме: 0,50 — гипотеза или обзор, 0,75 — конкретный план с ограниченной проверкой, 1,00 — подтверждённый профильный опыт. Для отдельных авторов вес задан вручную.';
     meta.append(rating); bio.append(meta); intro.append(avatar, bio);
     head.append(bar, intro);
