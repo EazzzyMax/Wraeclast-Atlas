@@ -8,8 +8,8 @@
  function ico(name){return '<svg class="svg-ico" aria-hidden="true" viewBox="0 0 24 24">'+(glyph[name]||'')+'</svg>'}
  document.querySelectorAll('[data-icon]').forEach(s=>s.innerHTML=ico(s.dataset.icon));
  const classes={Duelist:'Дуэлист',Shadow:'Тень',Warrior:'Воин',Ranger:'Следопыт',Witch:'Ведьма',Sorceress:'Чародейка',Monk:'Монах',Mercenary:'Наёмник',Druid:'Друид',Huntress:'Охотница'};
- const languages={ru:'Русский',en:'Английский',pl:'Польский',de:'Немецкий',ja:'Японский'};
- const langCodes={ru:'RU',en:'EN',pl:'PL',de:'DE',ja:'JA'};
+ const languages={ru:'Русский',en:'Английский',pl:'Польский',de:'Немецкий',ja:'Японский',zh:'Китайский',ko:'Корейский'};
+ const langCodes={ru:'RU',en:'EN',pl:'PL',de:'DE',ja:'JA',zh:'ZH',ko:'KO'};
  const roles={start:'Личный старт',lean:'Склоняется',recommend:'Советует',test:'Тестировал',endgame:'Поздний эндгейм',theory:'Теория',doubt:'Сомневается'};
  const fields={topic:'Тема канала',cls:'Класс',spec:'Восхождение',arch:'Архетип',role:'Позиция автора',trust:'Доверие от'};
  const preferred=['skladic','fubgun','zizaran','poebota','dr3adful','madarapoe','jungroan','mistercop','kondyss','lowepe'];

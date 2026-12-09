@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-08",
+  "asOf": "2026-12-09",
   "creators": [
     {
       "id": "poebota",
@@ -10244,6 +10244,1099 @@
         "limits": "Показанный в качестве примера Oracle относится к прежним сезонам. Выбор личного персонажа, запуск этой связки с первого акта и тест в клиенте 1.0 не подтверждены. Тир-лист сам автор обозначил как прогноз.",
         "topic": "Fun & Niche Builds"
       }
+    },
+    {
+      "id": "kebu",
+      "name": "可布和常常诶 · Kebu",
+      "handle": "@可布和常常诶",
+      "lang": "zh",
+      "weight": 1,
+      "summary": "Публикует экспериментальные сборки. 8 декабря объявил конкурс необычных билдов. Свой стартер 1.0 пока не назвал.",
+      "picks": [],
+      "original": {
+        "name": "可布和常常诶 · Kebu",
+        "language_group": "Китайскоязычные",
+        "weight": 1,
+        "topic": "Fun & Niche Builds",
+        "prior_notes": "Его версию Frostbolt с Breachlord’s Amalgam и Mirror of Refraction указывает как источник xTheFarmerx. На канале также есть демонстрация Flicker Strike с сохранением зарядов.",
+        "limits": "Эти демонстрации сняты до 1.0. В описании конкурса указаны группы QQ для обсуждения билдов.",
+        "exilecon_2026_auckland": {
+          "status": "unknown",
+          "url": "",
+          "note": "Подтверждение участия пока не найдено."
+        },
+        "prerelease_hands_on_poe2_1_0": {
+          "status": "unknown",
+          "url": "",
+          "note": "Подтверждение участия пока не найдено."
+        },
+        "sources": [
+          {
+            "url": "https://space.bilibili.com/316343793",
+            "kind": "channel",
+            "label": "Bilibili · основной канал",
+            "note": "",
+            "link_check": {
+              "result": "responded",
+              "status": 200
+            }
+          },
+          {
+            "url": "https://www.youtube.com/channel/UCCksnvKjfiN4h8ISrxCYMsg",
+            "kind": "channel",
+            "label": "YouTube · 可布和常常诶",
+            "note": "",
+            "link_check": {
+              "result": "responded",
+              "status": 200
+            }
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=14noSy1f8Tg",
+            "kind": "resource",
+            "label": "Конкурс билдов и группы QQ",
+            "note": "Номера групп приведены в описании.",
+            "link_check": {
+              "result": "responded",
+              "status": 200
+            }
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=VEFSrrWQ-IM",
+            "kind": "resource",
+            "label": "Демонстрация механики Frostbolt",
+            "note": "",
+            "link_check": {
+              "result": "responded",
+              "status": 200
+            }
+          },
+          {
+            "url": "https://mobalytics.gg/poe-2/profile/xthefarmerx/builds/gemling-frost-bolt-autobomber-0-button-build",
+            "kind": "resource",
+            "label": "xTheFarmerx · версия Frostbolt с отсылкой к оригиналу",
+            "note": "",
+            "link_check": {
+              "result": "restricted",
+              "status": 403
+            }
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=EB1udIInjJw",
+            "kind": "resource",
+            "label": "Flicker Strike и заряды · архив",
+            "note": "",
+            "link_check": {
+              "result": "responded",
+              "status": 200
+            }
+          }
+        ],
+        "profile_and_evidence_pages": [],
+        "prior_research_links": [],
+        "checked_on": "2026-12-09"
+      }
+    },
+    {
+      "id": "testsser",
+      "name": "testsser · DJohnn",
+      "handle": "@testsser",
+      "lang": "zh",
+      "weight": 1,
+      "summary": "В 0.5.5 прошёл от первого уровня до Arbiter без смертей за 7 ч 40 мин на Sand Djinn. К релизу выпустил разбор прокачки. Личный билд 1.0 пока не подтверждён.",
+      "picks": [],
+      "original": {
+        "name": "testsser · DJohnn",
+        "language_group": "Китайскоязычные",
+        "weight": 1,
+        "topic": "Builds & Guides",
+        "prior_notes": "У полного забега есть таймкоды, текстовый маршрут и две ссылки на персонажа. В ноябрьской серии показал свой подход к прокачке 1–90 и 90–100.",
+        "limits": "Забег и примеры прокачки записаны в клиенте 0.5.5. Заявленное время относится к тому маршруту.",
+        "exilecon_2026_auckland": {
+          "status": "unknown",
+          "url": "",
+          "note": "Подтверждение участия пока не найдено."
+        },
+        "prerelease_hands_on_poe2_1_0": {
+          "status": "unknown",
+          "url": "",
+          "note": "Подтверждение участия пока не найдено."
+        },
+        "sources": [
+          {
+            "url": "https://www.youtube.com/@testsser",
+            "kind": "channel",
+            "label": "YouTube · testsser",
+            "note": "",
+            "link_check": {
+              "result": "responded",
+              "status": 200
+            }
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=MBIOZTAh7BI",
+            "kind": "resource",
+            "label": "Забег Sand Djinn · запись целиком",
+            "note": "",
+            "link_check": {
+              "result": "responded",
+              "status": 200
+            }
+          },
+          {
+            "url": "https://www.bilibili.com/video/BV15f4962E16/",
+            "kind": "resource",
+            "label": "Bilibili · китайское видео",
+            "note": "",
+            "link_check": {
+              "result": "responded",
+              "status": 200
+            }
+          },
+          {
+            "url": "https://my.feishu.cn/wiki/ANLxw1dT8iQliKkbXFLcHnAZnyd",
+            "kind": "resource",
+            "label": "Feishu · заметки к забегу",
+            "note": "",
+            "link_check": {
+              "result": "not_verified",
+              "status": 302
+            }
+          },
+          {
+            "url": "https://pobb.in/CORNfFhcPQSc",
+            "kind": "resource",
+            "label": "PoB · вариант на T15",
+            "note": "",
+            "link_check": {
+              "result": "responded",
+              "status": 200
+            }
+          },
+          {
+            "url": "https://poe.ninja/poe2/pob/2787a",
+            "kind": "resource",
+            "label": "PoE Ninja · второй снимок персонажа",
+            "note": "",
+            "link_check": {
+              "result": "responded",
+              "status": 200
+            }
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=DLgsS8X8Hio",
+            "kind": "resource",
+            "label": "Прокачка 1–90 · перед релизом",
+            "note": "",
+            "link_check": {
+              "result": "responded",
+              "status": 200
+            }
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=8iFmQfeloxs",
+            "kind": "resource",
+            "label": "Прокачка 90–100",
+            "note": "",
+            "link_check": {
+              "result": "responded",
+              "status": 200
+            }
+          }
+        ],
+        "profile_and_evidence_pages": [],
+        "prior_research_links": [],
+        "checked_on": "2026-12-09"
+      }
+    },
+    {
+      "id": "thymorph",
+      "name": "ThyMorph",
+      "handle": "@ThyMorph",
+      "lang": "zh",
+      "weight": 0.75,
+      "summary": "Помогал участникам китайского плейтеста осваивать новые классы. Публикует разборы механик и интервью с ExileCon. Личный стартер 1.0 пока не установлен.",
+      "picks": [],
+      "original": {
+        "name": "ThyMorph",
+        "language_group": "Китайскоязычные",
+        "weight": 0.75,
+        "topic": "Builds & Guides",
+        "prior_notes": "Спланировал круглый стол китайских авторов после демо. В 0.4 разбирал Demon Form с самоповреждением и восстановлением здоровья через Recoup.",
+        "limits": "Репортаж подтверждает роль инструктора. Какие билды он сам собирается использовать на релизе, в нём не сказано.",
+        "exilecon_2026_auckland": {
+          "status": "yes",
+          "url": "https://www.bilibili.com/video/BV1geWT6iEke/",
+          "note": "Автор интервью с Palsteron на ExileCon 2026."
+        },
+        "prerelease_hands_on_poe2_1_0": {
+          "status": "yes",
+          "url": "https://www.caimogu.cc/post/2525801.html",
+          "note": "Назван среди инструкторов на китайском плейтесте 1.0."
+        },
+        "sources": [
+          {
+            "url": "https://space.bilibili.com/88526",
+            "kind": "channel",
+            "label": "Bilibili · ThyMorph",
+            "note": "",
+            "link_check": {
+              "result": "responded",
+              "status": 200
+            }
+          },
+          {
+            "url": "https://www.bilibili.com/video/BV1H2sa6tEVF/",
+            "kind": "resource",
+            "label": "Круглый стол участников демо 1.0 · часть 1",
+            "note": "",
+            "link_check": {
+              "result": "responded",
+              "status": 200
+            }
+          },
+          {
+            "url": "https://www.caimogu.cc/post/2525801.html",
+            "kind": "resource",
+            "label": "Репортаж с плейтеста",
+            "note": "",
+            "link_check": {
+              "result": "responded",
+              "status": 200
+            }
+          },
+          {
+            "url": "https://www.bilibili.com/video/BV1geWT6iEke/",
+            "kind": "resource",
+            "label": "ExileCon · интервью с Palsteron",
+            "note": "",
+            "link_check": {
+              "result": "responded",
+              "status": 200
+            }
+          },
+          {
+            "url": "https://www.bilibili.com/video/BV1ofvsBQEFN/",
+            "kind": "resource",
+            "label": "Demon Form и Recoup · архив 0.4",
+            "note": "",
+            "link_check": {
+              "result": "responded",
+              "status": 200
+            }
+          }
+        ],
+        "profile_and_evidence_pages": [
+          "https://www.bilibili.com/video/BV1geWT6iEke/",
+          "https://www.caimogu.cc/post/2525801.html"
+        ],
+        "prior_research_links": [],
+        "checked_on": "2026-12-09"
+      }
+    },
+    {
+      "id": "pangpangding",
+      "name": "胖胖丁爱吃鱼 · Pangpangding",
+      "handle": "@胖胖丁爱吃鱼",
+      "lang": "zh",
+      "weight": 1,
+      "summary": "Спидраннер. Занял третье место в финале гонки на ExileCon 2026. Полезен для маршрутов кампании и сравнения темпа. Выбор персонажа 1.0 пока не подтверждён.",
+      "picks": [],
+      "original": {
+        "name": "胖胖丁爱吃鱼 · Pangpangding",
+        "language_group": "Китайскоязычные",
+        "weight": 1,
+        "topic": "Builds & Guides",
+        "prior_notes": "IGN China описал финиш и опубликовал фотографию финалистов. На Bilibili доступны записи забегов и текущий стрим.",
+        "limits": "Финал гонки подтверждает опыт прохождения кампании. Данных о личном плейтесте релизных классов пока нет.",
+        "exilecon_2026_auckland": {
+          "status": "yes",
+          "url": "https://www.taptap.cn/moment/870593916246688411",
+          "note": "Бронза финала гонки в Окленде."
+        },
+        "prerelease_hands_on_poe2_1_0": {
+          "status": "unknown",
+          "url": "",
+          "note": "Подтверждение участия пока не найдено."
+        },
+        "sources": [
+          {
+            "url": "https://space.bilibili.com/374273409",
+            "kind": "channel",
+            "label": "Bilibili · профиль",
+            "note": "",
+            "link_check": {
+              "result": "responded",
+              "status": 200
+            }
+          },
+          {
+            "url": "https://live.bilibili.com/32051300",
+            "kind": "channel",
+            "label": "Bilibili Live · стрим",
+            "note": "",
+            "link_check": {
+              "result": "responded",
+              "status": 200
+            }
+          },
+          {
+            "url": "https://www.taptap.cn/moment/870593916246688411",
+            "kind": "resource",
+            "label": "IGN China · финал гонки на ExileCon",
+            "note": "",
+            "link_check": {
+              "result": "responded",
+              "status": 200
+            }
+          },
+          {
+            "url": "https://www.bilibili.com/video/BV1nC8K6AEnu/",
+            "kind": "resource",
+            "label": "Bilibili · запись забега",
+            "note": "",
+            "link_check": {
+              "result": "responded",
+              "status": 200
+            }
+          },
+          {
+            "url": "https://gatorstreams.com/zh/streamer/bilibili/32051300",
+            "kind": "resource",
+            "label": "История трансляций",
+            "note": "",
+            "link_check": {
+              "result": "responded",
+              "status": 200
+            }
+          }
+        ],
+        "profile_and_evidence_pages": [
+          "https://www.taptap.cn/moment/870593916246688411"
+        ],
+        "prior_research_links": [],
+        "checked_on": "2026-12-09"
+      }
+    },
+    {
+      "id": "duzuive",
+      "name": "独醉Ve · Duzui Ve",
+      "handle": "@独醉Ve",
+      "lang": "zh",
+      "weight": 0.75,
+      "summary": "Разбирает крафт оружия и сборки для поздних карт. В 0.5 показывал Deadeye с Twister. Подтверждённого стартера 1.0 пока нет.",
+      "picks": [],
+      "original": {
+        "name": "独醉Ve · Duzui Ve",
+        "language_group": "Китайскоязычные",
+        "weight": 0.75,
+        "topic": "Late Endgame Blasters",
+        "prior_notes": "Канал пригодится для отслеживания новых способов крафта. Есть отдельный материал по копьям и серия по позднему Deadeye.",
+        "limits": "Старый Twister относится к копьям. Он не даёт оснований приписывать автору Cyclone на Дуэлисте.",
+        "exilecon_2026_auckland": {
+          "status": "unknown",
+          "url": "",
+          "note": "Подтверждение участия пока не найдено."
+        },
+        "prerelease_hands_on_poe2_1_0": {
+          "status": "unknown",
+          "url": "",
+          "note": "Подтверждение участия пока не найдено."
+        },
+        "sources": [
+          {
+            "url": "https://space.bilibili.com/392585682",
+            "kind": "channel",
+            "label": "Bilibili · 独醉Ve",
+            "note": "",
+            "link_check": {
+              "result": "responded",
+              "status": 200
+            }
+          },
+          {
+            "url": "https://www.bilibili.com/video/BV1WDTf6ZEg1/",
+            "kind": "resource",
+            "label": "Крафт копья · архив 0.5",
+            "note": "",
+            "link_check": {
+              "result": "responded",
+              "status": 200
+            }
+          },
+          {
+            "url": "https://search.bilibili.com/all?keyword=独醉Ve",
+            "kind": "resource",
+            "label": "Bilibili · подборка работ автора, включая Deadeye",
+            "note": "",
+            "link_check": {
+              "result": "responded",
+              "status": 200
+            }
+          }
+        ],
+        "profile_and_evidence_pages": [],
+        "prior_research_links": [],
+        "checked_on": "2026-12-09"
+      }
+    },
+    {
+      "id": "ds-low",
+      "name": "DS · 低欸死",
+      "handle": "@低欸死",
+      "lang": "zh",
+      "weight": 0.75,
+      "summary": "В эфире 8 декабря разбирал патчноут с упоминанием Master at Arms. Это направление для наблюдения. Окончательный выбор персонажа и умения пока не подтверждён.",
+      "picks": [
+        {
+          "role": "theory",
+          "classId": "Duelist",
+          "spec": "Master at Arms",
+          "build": "Обсуждает восхождение при чтении патчноута",
+          "archetypes": [],
+          "source": "https://www.youtube.com/watch?v=uPFfWCtgO_M"
+        }
+      ],
+      "original": {
+        "name": "DS · 低欸死",
+        "language_group": "Китайскоязычные",
+        "weight": 0.75,
+        "topic": "Builds & Guides",
+        "prior_notes": "Китайскоязычный канал из Тайваня. Ведёт разборы обновлений, публикует сборки и общий список игровых материалов.",
+        "limits": "Название эфира указывает на интерес к подклассу. Авторский гайд по големам относится к PoE 1.",
+        "exilecon_2026_auckland": {
+          "status": "unknown",
+          "url": "",
+          "note": "Подтверждение участия пока не найдено."
+        },
+        "prerelease_hands_on_poe2_1_0": {
+          "status": "unknown",
+          "url": "",
+          "note": "Подтверждение участия пока не найдено."
+        },
+        "sources": [
+          {
+            "url": "https://www.youtube.com/channel/UC_Vie1WSoIuf9-qYfRJa4Qw",
+            "kind": "channel",
+            "label": "YouTube · DS",
+            "note": "",
+            "link_check": {
+              "result": "responded",
+              "status": 200
+            }
+          },
+          {
+            "url": "https://www.twitch.tv/qwer48621530",
+            "kind": "channel",
+            "label": "Twitch · DS",
+            "note": "",
+            "link_check": {
+              "result": "responded",
+              "status": 200
+            }
+          },
+          {
+            "url": "https://discord.gg/jZwUZW5Yfc",
+            "kind": "channel",
+            "label": "Discord · сообщество",
+            "note": "",
+            "link_check": {
+              "result": "responded",
+              "status": 200
+            }
+          },
+          {
+            "url": "https://reurl.cc/NO0Dge",
+            "kind": "resource",
+            "label": "Список материалов из описания стрима",
+            "note": "",
+            "link_check": {
+              "result": "responded",
+              "status": 200
+            }
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=uPFfWCtgO_M",
+            "kind": "resource",
+            "label": "Master at Arms · стрим с патчноутом",
+            "note": "",
+            "link_check": {
+              "result": "responded",
+              "status": 200
+            }
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=2dlBZgoguKk",
+            "kind": "resource",
+            "label": "Видеообзор изменений 1.0",
+            "note": "",
+            "link_check": {
+              "result": "responded",
+              "status": 200
+            }
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=a8-Dk6IAxSg",
+            "kind": "resource",
+            "label": "Impale Stone Golems · PoE 1",
+            "note": "",
+            "link_check": {
+              "result": "responded",
+              "status": 200
+            }
+          }
+        ],
+        "profile_and_evidence_pages": [
+          "https://www.youtube.com/watch?v=uPFfWCtgO_M"
+        ],
+        "prior_research_links": [],
+        "checked_on": "2026-12-09"
+      }
+    },
+    {
+      "id": "choonsam",
+      "name": "춘삼 · Choonsam",
+      "handle": "@Choonsam_KR",
+      "lang": "ko",
+      "weight": 0.75,
+      "summary": "Разбирает Knight и его оруженосца, а также критические ловушки в 1.0. Личный старт пока не подтверждён. В 0.5 показывал Oil Barrage и Flicker Strike.",
+      "picks": [
+        {
+          "role": "theory",
+          "classId": "Duelist",
+          "spec": "Knight",
+          "build": "Возможности оруженосца",
+          "archetypes": [
+            "Оруженосец"
+          ],
+          "source": "https://www.youtube.com/watch?v=OP7VGILfsNc"
+        },
+        {
+          "role": "theory",
+          "classId": "Shadow",
+          "spec": "",
+          "build": "Критические ловушки",
+          "archetypes": [
+            "Ловушки"
+          ],
+          "source": "https://www.youtube.com/watch?v=TS-ctKJ0y3o"
+        }
+      ],
+      "original": {
+        "name": "춘삼 · Choonsam",
+        "language_group": "Корейскоязычные",
+        "weight": 0.75,
+        "topic": "Builds & Guides",
+        "prior_notes": "Есть отдельные видео по оруженосцу, ловушкам и взаимодействию Impale с кровотечением. На канале встречаются английские субтитры.",
+        "limits": "Ролик об оруженосце — разбор механики. Самостоятельный выбор Knight или конкретного мечевого умения не установлен.",
+        "exilecon_2026_auckland": {
+          "status": "unknown",
+          "url": "",
+          "note": "Подтверждение участия пока не найдено."
+        },
+        "prerelease_hands_on_poe2_1_0": {
+          "status": "unknown",
+          "url": "",
+          "note": "Подтверждение участия пока не найдено."
+        },
+        "sources": [
+          {
+            "url": "https://www.youtube.com/@Choonsam_KR",
+            "kind": "channel",
+            "label": "YouTube · 춘삼",
+            "note": "",
+            "link_check": {
+              "result": "responded",
+              "status": 200
+            }
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=OP7VGILfsNc",
+            "kind": "resource",
+            "label": "Knight · возможности оруженосца",
+            "note": "",
+            "link_check": {
+              "result": "responded",
+              "status": 200
+            }
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=TS-ctKJ0y3o",
+            "kind": "resource",
+            "label": "Критические ловушки · изменения к 1.0",
+            "note": "",
+            "link_check": {
+              "result": "responded",
+              "status": 200
+            }
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=-vFOnuhA2WU",
+            "kind": "resource",
+            "label": "Impale и кровотечение",
+            "note": "",
+            "link_check": {
+              "result": "responded",
+              "status": 200
+            }
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=Lkcm0D_6Xu8",
+            "kind": "resource",
+            "label": "Oil Barrage и Flicker Strike · архив",
+            "note": "",
+            "link_check": {
+              "result": "responded",
+              "status": 200
+            }
+          }
+        ],
+        "profile_and_evidence_pages": [
+          "https://www.youtube.com/watch?v=OP7VGILfsNc",
+          "https://www.youtube.com/watch?v=TS-ctKJ0y3o"
+        ],
+        "prior_research_links": [],
+        "checked_on": "2026-12-09"
+      }
+    },
+    {
+      "id": "daegiligyeoran",
+      "name": "대길이겨란 · Daegiligyeoran",
+      "handle": "@대길이겨란",
+      "lang": "ko",
+      "weight": 0.75,
+      "summary": "6 декабря сообщил, что выбрал билд, но оставил его название в заголовке как «???». На следующем стриме пробовал Tactician. Точный старт пока не удалось установить.",
+      "picks": [],
+      "original": {
+        "name": "대길이겨란 · Daegiligyeoran",
+        "language_group": "Корейскоязычные",
+        "weight": 0.75,
+        "topic": "Builds & Guides",
+        "prior_notes": "В 0.5.4 показывал варианты Gemling Legionnaire со сменой оружия. До релиза отдельно экспериментировал с Tactician и стартовой областью Дуэлиста на Наёмнике.",
+        "limits": "Название стрима и его описание не раскрывают выбранный билд. Проба Tactician в старом клиенте сама по себе не подтверждает выбор на релиз.",
+        "exilecon_2026_auckland": {
+          "status": "unknown",
+          "url": "",
+          "note": "Подтверждение участия пока не найдено."
+        },
+        "prerelease_hands_on_poe2_1_0": {
+          "status": "unknown",
+          "url": "",
+          "note": "Подтверждение участия пока не найдено."
+        },
+        "sources": [
+          {
+            "url": "https://www.youtube.com/channel/UCqlGj9Ojp9lY8nr8JUcTJOQ",
+            "kind": "channel",
+            "label": "YouTube · 대길이겨란",
+            "note": "",
+            "link_check": {
+              "result": "responded",
+              "status": 200
+            }
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=NZfzenvfwIE",
+            "kind": "resource",
+            "label": "Эфир о выборе стартера",
+            "note": "",
+            "link_check": {
+              "result": "responded",
+              "status": 200
+            }
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=DtPnZdAP96E",
+            "kind": "resource",
+            "label": "Предварительная проба Tactician",
+            "note": "",
+            "link_check": {
+              "result": "responded",
+              "status": 200
+            }
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=sNBnN_2yaUU",
+            "kind": "resource",
+            "label": "Проба старта на Наёмнике",
+            "note": "",
+            "link_check": {
+              "result": "responded",
+              "status": 200
+            }
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=IGy_PLkIL_k",
+            "kind": "resource",
+            "label": "Четыре варианта Gemling · архив",
+            "note": "",
+            "link_check": {
+              "result": "responded",
+              "status": 200
+            }
+          },
+          {
+            "url": "https://poe2buildsvault.com/poe2-gemling-legionnaire-build/",
+            "kind": "resource",
+            "label": "Письменный разбор Gemling · архив",
+            "note": "",
+            "link_check": {
+              "result": "responded",
+              "status": 200
+            }
+          }
+        ],
+        "profile_and_evidence_pages": [],
+        "prior_research_links": [],
+        "checked_on": "2026-12-09"
+      }
+    },
+    {
+      "id": "gamerbinu",
+      "name": "게이머비누 · Gamerbinu",
+      "handle": "@Gamerbinu",
+      "lang": "ko",
+      "weight": 0.75,
+      "summary": "Стартует на Дуэлисте с мечами. 8 декабря разбирал узлы Knight. Конкретное умение и окончательный выбор восхождения пока не подтверждены.",
+      "picks": [
+        {
+          "role": "start",
+          "classId": "Duelist",
+          "spec": "",
+          "build": "Мечи",
+          "archetypes": [
+            "Мечи"
+          ],
+          "source": "https://www.youtube.com/watch?v=bFMOf6tyUH0"
+        },
+        {
+          "role": "theory",
+          "classId": "Duelist",
+          "spec": "Knight",
+          "build": "Обсуждает узлы восхождения",
+          "archetypes": [
+            "Мечи"
+          ],
+          "source": "https://www.youtube.com/watch?v=NTOJ9f_-wIM"
+        },
+        {
+          "role": "test",
+          "classId": "Duelist",
+          "spec": "",
+          "build": "Личный тест на демо",
+          "archetypes": [],
+          "source": "https://www.youtube.com/watch?v=9GoIxHxn8-g"
+        },
+        {
+          "role": "test",
+          "classId": "Shadow",
+          "spec": "",
+          "build": "Личный тест на демо",
+          "archetypes": [],
+          "source": "https://www.youtube.com/watch?v=9GoIxHxn8-g"
+        }
+      ],
+      "original": {
+        "name": "게이머비누 · Gamerbinu",
+        "language_group": "Корейскоязычные",
+        "weight": 0.75,
+        "topic": "Builds & Guides",
+        "prior_notes": "В ролике о выборе класса говорит, что хочет играть новыми умениями и выбрал мечи. В отдельном видео делится личными впечатлениями от Duelist и Shadow. Организовывал конкурс бюджетных билдов.",
+        "limits": "В его декабрьском обзоре кадров других авторов и в ноябрьском личном тесте разные источники игрового материала.",
+        "exilecon_2026_auckland": {
+          "status": "yes",
+          "url": "https://www.youtube.com/watch?v=5ZyXSSBvSAk",
+          "note": "Эфир с GeniusMad и Chobra о личных впечатлениях с ExileCon и демо."
+        },
+        "prerelease_hands_on_poe2_1_0": {
+          "status": "yes",
+          "url": "https://www.youtube.com/watch?v=9GoIxHxn8-g",
+          "note": "В описании прямо говорит, что лично играл на обоих новых классах."
+        },
+        "sources": [
+          {
+            "url": "https://www.youtube.com/channel/UCMMNW1SNXPyYKfK123N0snQ",
+            "kind": "channel",
+            "label": "YouTube · Gamerbinu",
+            "note": "",
+            "link_check": {
+              "result": "responded",
+              "status": 200
+            }
+          },
+          {
+            "url": "https://chzzk.naver.com/e12f8c8ed9925b297a496431929bcdb1",
+            "kind": "channel",
+            "label": "CHZZK · стрим",
+            "note": "",
+            "link_check": {
+              "result": "responded",
+              "status": 200
+            }
+          },
+          {
+            "url": "https://discord.gg/dwSYPdbVVC",
+            "kind": "channel",
+            "label": "Discord · вопросы и фильтры",
+            "note": "",
+            "link_check": {
+              "result": "responded",
+              "status": 200
+            }
+          },
+          {
+            "url": "https://cafe.naver.com/gamerbinu",
+            "kind": "channel",
+            "label": "Naver Café · сообщество",
+            "note": "",
+            "link_check": {
+              "result": "responded",
+              "status": 200
+            }
+          },
+          {
+            "url": "https://www.twitch.tv/osw0225",
+            "kind": "channel",
+            "label": "Twitch · osw0225",
+            "note": "",
+            "link_check": {
+              "result": "responded",
+              "status": 200
+            }
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=bFMOf6tyUH0",
+            "kind": "resource",
+            "label": "Почему выбрал Дуэлиста и мечи",
+            "note": "",
+            "link_check": {
+              "result": "responded",
+              "status": 200
+            }
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=NTOJ9f_-wIM",
+            "kind": "resource",
+            "label": "Стрим о восхождении Knight",
+            "note": "",
+            "link_check": {
+              "result": "responded",
+              "status": 200
+            }
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=9GoIxHxn8-g",
+            "kind": "resource",
+            "label": "Личный опыт игры на Дуэлисте и Тени",
+            "note": "",
+            "link_check": {
+              "result": "responded",
+              "status": 200
+            }
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=5ZyXSSBvSAk",
+            "kind": "resource",
+            "label": "Эфир с ExileCon · впечатления о демо",
+            "note": "",
+            "link_check": {
+              "result": "responded",
+              "status": 200
+            }
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=CtrcE6ow99k",
+            "kind": "resource",
+            "label": "Декабрьский разбор чужих кадров",
+            "note": "",
+            "link_check": {
+              "result": "responded",
+              "status": 200
+            }
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=3DZ5r2HzHiA",
+            "kind": "resource",
+            "label": "Конкурс бюджетных билдов",
+            "note": "",
+            "link_check": {
+              "result": "responded",
+              "status": 200
+            }
+          }
+        ],
+        "profile_and_evidence_pages": [
+          "https://www.youtube.com/watch?v=bFMOf6tyUH0",
+          "https://www.youtube.com/watch?v=NTOJ9f_-wIM",
+          "https://www.youtube.com/watch?v=9GoIxHxn8-g",
+          "https://www.youtube.com/watch?v=5ZyXSSBvSAk"
+        ],
+        "prior_research_links": [],
+        "checked_on": "2026-12-09"
+      }
+    },
+    {
+      "id": "germansuplex",
+      "name": "저먼스플랙스 · German Suplex",
+      "handle": "@저먼스플랙스",
+      "lang": "ko",
+      "weight": 0.75,
+      "summary": "7 декабря объявил личный старт на Дуэлисте. 8 декабря выпустил стартер-гайд по гранатам под Master at Arms. На закрытом демо играл за Knight и Shadow.",
+      "picks": [
+        {
+          "role": "start",
+          "classId": "Duelist",
+          "spec": "",
+          "build": "",
+          "archetypes": [],
+          "source": "https://rallyt.kr/channel/chzzk/672f33ee806ccadf70e60a7bac468dee"
+        },
+        {
+          "role": "recommend",
+          "classId": "Duelist",
+          "spec": "Master at Arms",
+          "build": "Гранаты",
+          "archetypes": [
+            "Гранаты"
+          ],
+          "source": "https://www.youtube.com/watch?v=8WHruFpQKAs"
+        },
+        {
+          "role": "test",
+          "classId": "Duelist",
+          "spec": "Knight",
+          "build": "Личные впечатления в Пусане",
+          "archetypes": [],
+          "source": "https://www.youtube.com/watch?v=KGu3XTguE04&t=126s"
+        },
+        {
+          "role": "test",
+          "classId": "Shadow",
+          "spec": "",
+          "build": "Личный тест в Пусане",
+          "archetypes": [],
+          "source": "https://www.youtube.com/watch?v=KGu3XTguE04&t=241s"
+        }
+      ],
+      "original": {
+        "name": "저먼스플랙스 · German Suplex",
+        "language_group": "Корейскоязычные",
+        "weight": 0.75,
+        "topic": "Builds & Guides",
+        "prior_notes": "Для кампании поддерживает оверлей актов 1–4. В ролике с демо в Пусане отметки 2:06 и 4:01 ведут к впечатлениям о Knight и Shadow.",
+        "limits": "Личный выбор класса и предложенный гранатный билд подтверждаются разными публикациями. Название конкретной гранаты для собственного старта пока не установлено.",
+        "exilecon_2026_auckland": {
+          "status": "unknown",
+          "url": "",
+          "note": "Подтверждение участия пока не найдено."
+        },
+        "prerelease_hands_on_poe2_1_0": {
+          "status": "yes",
+          "url": "https://www.youtube.com/watch?v=KGu3XTguE04",
+          "note": "Разбор собственного опыта на закрытом демо в Пусане."
+        },
+        "sources": [
+          {
+            "url": "https://www.youtube.com/channel/UCwO1HWUVi4BvtTbKVwB0d7A",
+            "kind": "channel",
+            "label": "YouTube · German Suplex",
+            "note": "",
+            "link_check": {
+              "result": "responded",
+              "status": 200
+            }
+          },
+          {
+            "url": "https://chzzk.naver.com/672f33ee806ccadf70e60a7bac468dee",
+            "kind": "channel",
+            "label": "CHZZK · основной стрим",
+            "note": "",
+            "link_check": {
+              "result": "responded",
+              "status": 200
+            }
+          },
+          {
+            "url": "https://www.sooplive.com/station/kaworu98",
+            "kind": "channel",
+            "label": "SOOP · kaworu98",
+            "note": "",
+            "link_check": {
+              "result": "responded",
+              "status": 200
+            }
+          },
+          {
+            "url": "https://rallyt.kr/channel/chzzk/672f33ee806ccadf70e60a7bac468dee",
+            "kind": "resource",
+            "label": "Объявление о личном старте · CHZZK, 7 декабря",
+            "note": "",
+            "link_check": {
+              "result": "responded",
+              "status": 200
+            }
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=8WHruFpQKAs",
+            "kind": "resource",
+            "label": "Гайд · гранаты на Дуэлисте в 1.0",
+            "note": "",
+            "link_check": {
+              "result": "responded",
+              "status": 200
+            }
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=KGu3XTguE04",
+            "kind": "resource",
+            "label": "Закрытое демо в Пусане · личный опыт",
+            "note": "",
+            "link_check": {
+              "result": "responded",
+              "status": 200
+            }
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=nvS-hAbTW5U",
+            "kind": "resource",
+            "label": "Knight · оруженосец с демо",
+            "note": "",
+            "link_check": {
+              "result": "responded",
+              "status": 200
+            }
+          },
+          {
+            "url": "https://github.com/german2339/poe2_act1_4_overlay/releases/latest",
+            "kind": "resource",
+            "label": "GitHub · оверлей актов 1–4",
+            "note": "",
+            "link_check": {
+              "result": "responded",
+              "status": 200
+            }
+          },
+          {
+            "url": "https://pobarchives.com/build/RPrkVmdM",
+            "kind": "resource",
+            "label": "Low Life Gemling · архив",
+            "note": "",
+            "link_check": {
+              "result": "restricted",
+              "status": 403
+            }
+          }
+        ],
+        "profile_and_evidence_pages": [
+          "https://rallyt.kr/channel/chzzk/672f33ee806ccadf70e60a7bac468dee",
+          "https://www.youtube.com/watch?v=8WHruFpQKAs",
+          "https://www.youtube.com/watch?v=KGu3XTguE04&t=126s",
+          "https://www.youtube.com/watch?v=KGu3XTguE04&t=241s",
+          "https://www.youtube.com/watch?v=KGu3XTguE04"
+        ],
+        "prior_research_links": [],
+        "checked_on": "2026-12-09"
+      }
     }
   ],
   "game": "Path of Exile 2",
@@ -12151,6 +13244,30 @@
       ],
       "archetype": "twister",
       "archetypeTitle": "Twister"
+    },
+    {
+      "id": "duelist-grenades",
+      "title": "Гранаты на Дуэлисте",
+      "cls": "Duelist",
+      "spec": "Master at Arms",
+      "tags": [
+        "Гранаты",
+        "Арбалеты"
+      ],
+      "intro": "German Suplex предлагает начать Дуэлистом через гранаты и рассматривает Master at Arms.",
+      "route": "Автор показывает предрелизный план в стриме 8 декабря. В описании есть его оверлей для первых четырёх актов. Точная последовательность камней по уровням пока не сверена.",
+      "evidence": [
+        {
+          "author": "germansuplex",
+          "kind": "guide",
+          "text": "Гайд по гранатному стартеру на Дуэлисте с учётом Master at Arms.",
+          "url": "https://www.youtube.com/watch?v=8WHruFpQKAs",
+          "stage": "acts",
+          "fromAct1": false,
+          "patch": "1.0",
+          "date": "2026-12-08"
+        }
+      ]
     }
   ]
 }
