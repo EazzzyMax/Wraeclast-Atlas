@@ -11337,6 +11337,398 @@
         "prior_research_links": [],
         "checked_on": "2026-12-09"
       }
+    },
+    {
+      "id": "agromorph",
+      "name": "AgroMorph · Агроморф",
+      "handle": "@AgroMorph",
+      "lang": "ru",
+      "summary": "Склоняется к Тени с ловушками. В Telegram также писал, что рассматривал Ice Shot и Disciple of Varashta, но после изменений предпочёл ловушки. Точный камень и восхождение пока не названы.",
+      "weight": 0.75,
+      "picks": [
+        {
+          "role": "lean",
+          "classId": "Shadow",
+          "spec": "",
+          "build": "Ловушки",
+          "archetypes": [
+            "Ловушки"
+          ],
+          "source": "https://t.me/AgroMorph/1303"
+        },
+        {
+          "role": "doubt",
+          "classId": "",
+          "spec": "",
+          "build": "Ice Shot как личный стартер",
+          "archetypes": [
+            "Луки",
+            "Холод"
+          ],
+          "source": "https://t.me/AgroMorph/1303"
+        },
+        {
+          "role": "doubt",
+          "classId": "Sorceress",
+          "spec": "Disciple of Varashta",
+          "build": "Пересмотрел выбор восхождения для своего старта",
+          "archetypes": [],
+          "source": "https://t.me/AgroMorph/1303"
+        }
+      ],
+      "original": {
+        "name": "AgroMorph · Агроморф",
+        "language_group": "Русскоязычные",
+        "weight": 0.75,
+        "topic": "Builds & Guides",
+        "exilecon_2026_auckland": {
+          "status": "unknown",
+          "url": "",
+          "note": "Подтверждение личного участия пока не найдено."
+        },
+        "prerelease_hands_on_poe2_1_0": {
+          "status": "unknown",
+          "url": "",
+          "note": "Подтверждение личного участия пока не найдено."
+        },
+        "sources": [
+          {
+            "kind": "channel",
+            "label": "YouTube · AgroMorph Highlights, свежие ролики",
+            "url": "https://www.youtube.com/channel/UCgKsCXNjYBbLty0JCDW0TWw",
+            "note": "",
+            "provenance": "https://www.youtube.com/watch?v=5fz-sCUNHvo",
+            "link_check": {
+              "result": "responded",
+              "status": 200
+            }
+          },
+          {
+            "kind": "channel",
+            "label": "Telegram · Distant Memory",
+            "url": "https://t.me/AgroMorph",
+            "note": "",
+            "provenance": "https://www.youtube.com/watch?v=5fz-sCUNHvo",
+            "link_check": {
+              "result": "restricted",
+              "status": 403
+            }
+          },
+          {
+            "kind": "channel",
+            "label": "Twitch · AgroMorph",
+            "url": "https://www.twitch.tv/agromorph",
+            "note": "",
+            "provenance": "https://www.youtube.com/watch?v=5fz-sCUNHvo",
+            "link_check": {
+              "result": "responded",
+              "status": 200
+            }
+          },
+          {
+            "kind": "channel",
+            "label": "YouTube · AgroMorph Live",
+            "url": "https://www.youtube.com/channel/UCq_wjhi6mlLSS4prXbaEdtw",
+            "note": "",
+            "provenance": "https://www.youtube.com/watch?v=zaayn0xM_j4",
+            "link_check": {
+              "result": "responded",
+              "status": 200
+            }
+          },
+          {
+            "kind": "channel",
+            "label": "YouTube · AgroMorph, архив",
+            "url": "https://www.youtube.com/@AgroMorph",
+            "note": "",
+            "provenance": "https://t.me/AgroMorph",
+            "link_check": {
+              "result": "responded",
+              "status": 200
+            }
+          },
+          {
+            "kind": "channel",
+            "label": "VK · сообщество",
+            "url": "https://vk.com/agro_morph",
+            "note": "",
+            "provenance": "https://t.me/AgroMorph",
+            "link_check": {
+              "result": "restricted",
+              "status": 403
+            }
+          },
+          {
+            "kind": "channel",
+            "label": "Trovo · ссылка из описания Telegram",
+            "url": "https://trovo.live/AgroMorph",
+            "note": "Архивная ссылка автора.",
+            "provenance": "https://t.me/AgroMorph",
+            "link_check": {
+              "result": "not_verified",
+              "status": 503
+            }
+          },
+          {
+            "kind": "resource",
+            "label": "Профиль персонажей GGG",
+            "url": "https://www.pathofexile.com/account/view-profile/AgroMorph-2931",
+            "note": "",
+            "provenance": "https://www.youtube.com/watch?v=zaayn0xM_j4",
+            "link_check": {
+              "result": "restricted",
+              "status": 403
+            }
+          },
+          {
+            "kind": "resource",
+            "label": "Telegram · почему пересмотрел выбор",
+            "url": "https://t.me/AgroMorph/1303",
+            "note": "",
+            "link_check": {
+              "result": "restricted",
+              "status": 403
+            }
+          },
+          {
+            "kind": "resource",
+            "label": "Разбор 1.0 · на чём стартовать, 58:18",
+            "url": "https://www.youtube.com/watch?v=5fz-sCUNHvo&t=3498s",
+            "note": "",
+            "link_check": {
+              "result": "responded",
+              "status": 200
+            }
+          },
+          {
+            "kind": "resource",
+            "label": "Разбор 1.0 · Ice Shot, 57:16",
+            "url": "https://www.youtube.com/watch?v=5fz-sCUNHvo&t=3436s",
+            "note": "",
+            "link_check": {
+              "result": "responded",
+              "status": 200
+            }
+          },
+          {
+            "kind": "resource",
+            "label": "Гайд для новичков · выбор класса, 1:52",
+            "url": "https://www.youtube.com/watch?v=jyhf-tAuXP4&t=112s",
+            "note": "",
+            "link_check": {
+              "result": "responded",
+              "status": 200
+            }
+          },
+          {
+            "kind": "resource",
+            "label": "Саммонер · прогрессия, архив",
+            "url": "https://www.youtube.com/watch?v=zaayn0xM_j4",
+            "note": "",
+            "link_check": {
+              "result": "responded",
+              "status": 200
+            }
+          },
+          {
+            "kind": "resource",
+            "label": "Boneshatter и тотемы · архив",
+            "url": "https://www.youtube.com/watch?v=cFmP-CxvPco",
+            "note": "",
+            "link_check": {
+              "result": "responded",
+              "status": 200
+            }
+          }
+        ],
+        "profile_and_evidence_pages": [
+          "https://t.me/AgroMorph/1303"
+        ],
+        "prior_research_links": [],
+        "prior_notes": "В посте о старте автор назвал ловушки предварительным выбором. В описании разбора патчноутов 9 декабря отдельно упомянул Shadow и поставил таймкод 58:18 на обсуждение стартера. Ранее выпускал гайды по прогрессии приспешников и по Boneshatter.",
+        "limits": "Вес 0,75 учитывает опыт авторских гайдов. Решение по ловушкам предварительное. По Ice Shot и Varashta автор говорил о своих вариантах старта.",
+        "checked_on": "2026-12-09"
+      }
+    },
+    {
+      "id": "parkr",
+      "name": "Parkr",
+      "handle": "@butterfIy.effect",
+      "lang": "en",
+      "summary": "Личный старт — Дуэлист → Knight через кровотечение с оруженосцем. В стартовой части разбирает Bloodhunt. Когда накопит валюту, планирует перейти на Falling Thunder.",
+      "weight": 0.75,
+      "picks": [
+        {
+          "role": "start",
+          "classId": "Duelist",
+          "spec": "Knight",
+          "build": "Кровотечение · Bloodhunt",
+          "archetypes": [
+            "Кровотечение",
+            "Оруженосец"
+          ],
+          "source": "https://www.youtube.com/watch?v=neYyMIR6rA0&t=125s"
+        },
+        {
+          "role": "endgame",
+          "classId": "Duelist",
+          "spec": "Knight",
+          "build": "Falling Thunder после накопления валюты",
+          "archetypes": [
+            "Молния",
+            "Оруженосец"
+          ],
+          "source": "https://www.youtube.com/watch?v=neYyMIR6rA0&t=548s"
+        }
+      ],
+      "original": {
+        "name": "Parkr",
+        "language_group": "Англоязычные",
+        "weight": 0.75,
+        "topic": "Builds & Guides",
+        "exilecon_2026_auckland": {
+          "status": "unknown",
+          "url": "",
+          "note": "Подтверждение личного участия пока не найдено."
+        },
+        "prerelease_hands_on_poe2_1_0": {
+          "status": "unknown",
+          "url": "",
+          "note": "Подтверждение личного участия пока не найдено."
+        },
+        "sources": [
+          {
+            "kind": "channel",
+            "label": "YouTube · Parkr",
+            "url": "https://www.youtube.com/channel/UC7ksGyree4c0E50pt383L4Q",
+            "note": "",
+            "provenance": "https://www.youtube.com/watch?v=neYyMIR6rA0",
+            "link_check": {
+              "result": "responded",
+              "status": 200
+            }
+          },
+          {
+            "kind": "channel",
+            "label": "Discord · сообщество автора",
+            "url": "https://discord.gg/8AArmKsk5z",
+            "note": "",
+            "provenance": "https://www.youtube.com/watch?v=neYyMIR6rA0",
+            "link_check": {
+              "result": "responded",
+              "status": 200
+            }
+          },
+          {
+            "kind": "resource",
+            "label": "Личный стартер · Bleed → Falling Thunder",
+            "url": "https://www.youtube.com/watch?v=neYyMIR6rA0",
+            "note": "",
+            "link_check": {
+              "result": "responded",
+              "status": 200
+            }
+          },
+          {
+            "kind": "resource",
+            "label": "Стартовая механика кровотечения · 2:05",
+            "url": "https://www.youtube.com/watch?v=neYyMIR6rA0&t=125s",
+            "note": "",
+            "link_check": {
+              "result": "responded",
+              "status": 200
+            }
+          },
+          {
+            "kind": "resource",
+            "label": "Bloodhunt · 2:40",
+            "url": "https://www.youtube.com/watch?v=neYyMIR6rA0&t=160s",
+            "note": "",
+            "link_check": {
+              "result": "responded",
+              "status": 200
+            }
+          },
+          {
+            "kind": "resource",
+            "label": "Умения для кровотечения · 4:10",
+            "url": "https://www.youtube.com/watch?v=neYyMIR6rA0&t=250s",
+            "note": "",
+            "link_check": {
+              "result": "responded",
+              "status": 200
+            }
+          },
+          {
+            "kind": "resource",
+            "label": "Cyclone и Vaal Standard · 7:40",
+            "url": "https://www.youtube.com/watch?v=neYyMIR6rA0&t=460s",
+            "note": "",
+            "link_check": {
+              "result": "responded",
+              "status": 200
+            }
+          },
+          {
+            "kind": "resource",
+            "label": "Переход на Falling Thunder · 9:08",
+            "url": "https://www.youtube.com/watch?v=neYyMIR6rA0&t=548s",
+            "note": "",
+            "link_check": {
+              "result": "responded",
+              "status": 200
+            }
+          },
+          {
+            "kind": "resource",
+            "label": "Генерация зарядов · 10:52",
+            "url": "https://www.youtube.com/watch?v=neYyMIR6rA0&t=652s",
+            "note": "",
+            "link_check": {
+              "result": "responded",
+              "status": 200
+            }
+          },
+          {
+            "kind": "resource",
+            "label": "Набор силы для оруженосца · 19:58",
+            "url": "https://www.youtube.com/watch?v=neYyMIR6rA0&t=1198s",
+            "note": "",
+            "link_check": {
+              "result": "responded",
+              "status": 200
+            }
+          },
+          {
+            "kind": "resource",
+            "label": "Разбор взаимодействий оруженосца",
+            "url": "https://www.youtube.com/watch?v=-G1cnp2hBgI",
+            "note": "",
+            "link_check": {
+              "result": "responded",
+              "status": 200
+            }
+          },
+          {
+            "kind": "resource",
+            "label": "Предыдущий план Squire через силу",
+            "url": "https://www.youtube.com/watch?v=IYpwBQzCwKY",
+            "note": "",
+            "link_check": {
+              "result": "responded",
+              "status": 200
+            }
+          }
+        ],
+        "profile_and_evidence_pages": [
+          "https://www.youtube.com/watch?v=neYyMIR6rA0&t=125s",
+          "https://www.youtube.com/watch?v=neYyMIR6rA0&t=548s"
+        ],
+        "prior_research_links": [],
+        "prior_notes": "Показывает приоритеты экипировки на старте и отдельно разбирает переход на молнию, генерацию Power Charges и набор силы для Squire. Cyclone с Vaal Standard обсуждает в разделе про кровотечение.",
+        "limits": "Вес 0,75 за конкретный предрелизный маршрут. Свою готовность к переходу автор связывает с валютой. Прямого подтверждения личного теста в демо не найдено.",
+        "checked_on": "2026-12-09"
+      }
     }
   ],
   "game": "Path of Exile 2",
@@ -11837,7 +12229,9 @@
           "date": "2026-12-06",
           "related": true
         }
-      ]
+      ],
+      "archetype": "duelist-bleed",
+      "archetypeTitle": "Кровотечение на Дуэлисте"
     },
     {
       "id": "concussive-trap-infiltrator",
@@ -12265,6 +12659,18 @@
           "patch": "1.0",
           "scope": "Пересказ маршрута Fubgun",
           "related": true
+        },
+        {
+          "author": "agromorph",
+          "kind": "opinion",
+          "text": "Первоначально рассматривал Ice Shot, затем предпочёл ловушки. Конкретную сборку Deadeye в посте не оценивал.",
+          "url": "https://t.me/AgroMorph/1303",
+          "stage": "unknown",
+          "fromAct1": false,
+          "patch": "1.0",
+          "related": true,
+          "scope": "Выбор умения для собственного старта",
+          "stance": "caution"
         }
       ],
       "archetype": "ice-shot",
@@ -13263,6 +13669,55 @@
           "text": "Гайд по гранатному стартеру на Дуэлисте с учётом Master at Arms.",
           "url": "https://www.youtube.com/watch?v=8WHruFpQKAs",
           "stage": "acts",
+          "fromAct1": false,
+          "patch": "1.0",
+          "date": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "id": "bleed-knight-parkr",
+      "archetype": "duelist-bleed",
+      "archetypeTitle": "Кровотечение на Дуэлисте",
+      "title": "Knight с оруженосцем · Bleed → Falling Thunder",
+      "cls": "Duelist",
+      "spec": "Knight",
+      "tags": [
+        "Кровотечение",
+        "Оруженосец",
+        "Bloodhunt",
+        "Falling Thunder",
+        "Молния"
+      ],
+      "intro": "Parkr выбрал Knight с кровотечением и оруженосцем для старта без накопленной валюты.",
+      "route": "Начинает через кровотечение. Bloodhunt показывает с 2:40, остальную связку умений с 4:10. После накопления валюты планирует перейти на Falling Thunder с генерацией Power Charges. Переход разбирает с 9:08.",
+      "evidence": [
+        {
+          "author": "parkr",
+          "kind": "start",
+          "text": "Автор прямо объявил личный старт через Bleed на Knight.",
+          "url": "https://www.youtube.com/watch?v=neYyMIR6rA0",
+          "stage": "acts",
+          "fromAct1": false,
+          "patch": "1.0",
+          "date": "2026-12-08"
+        },
+        {
+          "author": "parkr",
+          "kind": "guide",
+          "text": "Старт без накопленной валюты. В гайде есть Bloodhunt, оружие, вестник и метка.",
+          "url": "https://www.youtube.com/watch?v=neYyMIR6rA0&t=125s",
+          "stage": "acts",
+          "fromAct1": false,
+          "patch": "1.0",
+          "date": "2026-12-08"
+        },
+        {
+          "author": "parkr",
+          "kind": "guide",
+          "text": "План перехода на Falling Thunder и затем разбор генерации зарядов.",
+          "url": "https://www.youtube.com/watch?v=neYyMIR6rA0&t=548s",
+          "stage": "maps",
           "fromAct1": false,
           "patch": "1.0",
           "date": "2026-12-08"
