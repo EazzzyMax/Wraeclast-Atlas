@@ -206,6 +206,24 @@
               "status": 403,
               "result": "restricted"
             }
+          },
+          {
+            "url": "https://poe.ninja/poe2/profile/dtnhdantalian-7989",
+            "label": "poe.ninja · dtnhdantalian#7989",
+            "note": "Streamers · Twitch pathofexilebota → dtnhdantalian#7989. Персонаж temporalisvitalik (Standard). Это не подтверждение старта в 1.0.",
+            "kind": "resource",
+            "provenance": "https://poe.ninja/poe2/builds/streamers?sort=dps",
+            "shortcut": "ninja",
+            "shortcutTitle": "poe.ninja · dtnhdantalian#7989"
+          },
+          {
+            "url": "https://www.pathofexile.com/account/view-profile/dtnhdantalian-7989/item-filters",
+            "label": "Фильтры GGG · Батон · есть архивные",
+            "note": "Батон дал ссылку на весь аккаунт в посте по PoE 1. В списке GGG отдельно проверены пять фильтров PoE 2. Совместимость с 1.0 не подтверждена.",
+            "kind": "resource",
+            "provenance": "https://t.me/podval_batona/2007",
+            "shortcut": "filters",
+            "shortcutTitle": "Фильтры GGG · dtnhdantalian-7989"
           }
         ],
         "profile_and_evidence_pages": [
@@ -413,6 +431,15 @@
               "status": 200,
               "result": "responded"
             }
+          },
+          {
+            "url": "https://poe.ninja/poe2/profile/SkladicTwitch-4933",
+            "label": "poe.ninja · SkladicTwitch#4933",
+            "note": "Streamers · Twitch skladic → SkladicTwitch#4933. Персонаж СкладикПалка (Solo Self-Found). Это не подтверждение старта в 1.0.",
+            "kind": "resource",
+            "provenance": "https://poe.ninja/poe2/builds/streamers",
+            "shortcut": "ninja",
+            "shortcutTitle": "poe.ninja · SkladicTwitch#4933"
           }
         ],
         "profile_and_evidence_pages": [
@@ -941,6 +968,15 @@
               "status": 200,
               "result": "responded"
             }
+          },
+          {
+            "url": "https://poe.ninja/poe2/profile/mistercop-7525",
+            "label": "poe.ninja · по аккаунту GGG · видимость не проверена",
+            "note": "Аккаунт mistercop-7525. Адрес составлен по ID GGG. Наличие публичных персонажей в PoE 2 не подтверждено. Персонаж лиги 1.0 не проверен.",
+            "kind": "resource",
+            "provenance": "https://www.pathofexile.com/account/view-profile/mistercop-7525/characters",
+            "shortcut": "ninja",
+            "shortcutTitle": "poe.ninja · по аккаунту GGG · видимость не проверена"
           }
         ],
         "profile_and_evidence_pages": [
@@ -1125,6 +1161,23 @@
               "status": 200,
               "result": "responded"
             }
+          },
+          {
+            "url": "https://poe.ninja/poe2/profile/Madara-2149",
+            "label": "poe.ninja · Madara#2149",
+            "note": "Streamers · Twitch madarapoe → Madara#2149. Персонаж Divine (Standard). Это не подтверждение старта в 1.0.",
+            "kind": "resource",
+            "provenance": "https://poe.ninja/poe2/builds/streamers",
+            "shortcut": "ninja",
+            "shortcutTitle": "poe.ninja · Madara#2149"
+          },
+          {
+            "url": "https://www.pathofexile.com/account/view-profile/Madara-2149/item-filters",
+            "label": "Фильтры GGG · Madara-2149",
+            "note": "В списке GGG есть фильтры PoE 2, в том числе poe2kal, Madara Bow Cumpaying, Madara early mapping. Проверяйте версию игры перед подпиской.",
+            "kind": "resource",
+            "shortcut": "filters",
+            "shortcutTitle": "Фильтры GGG · Madara-2149"
           }
         ],
         "profile_and_evidence_pages": [
@@ -1296,16 +1349,6 @@
             }
           },
           {
-            "label": "Сайт PoE 2",
-            "url": "https://fubgun.com/pathofexiletwo",
-            "note": "Прокачка, стратегии Атласа и фильтры.",
-            "kind": "resource",
-            "link_check": {
-              "status": 200,
-              "result": "responded"
-            }
-          },
-          {
             "label": "Google Sheets · PoE2",
             "url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vR35NJkrhF1Zf9SZZOPlsdpqbTibL2AqOiZosya0NSjEN5A1Dx8a_MeQox9VDLQw3kB0ibZCNb_e6VJ/pubhtml#gid=1901167750",
             "note": "Открывается вкладка PoE2 с билдами, Атласом и фильтрами. Соседние вкладки 3.xx относятся к PoE 1.",
@@ -1343,7 +1386,9 @@
             "link_check": {
               "status": 403,
               "result": "restricted"
-            }
+            },
+            "shortcut": "filters",
+            "shortcutTitle": "Фильтры GGG · fubgun-1755"
           },
           {
             "label": "Второй YouTube",
@@ -1364,13 +1409,21 @@
               "status": 200,
               "result": "responded"
             }
+          },
+          {
+            "url": "https://poe.ninja/poe2/profile/fubgun-1755",
+            "label": "poe.ninja · fubgun#1755",
+            "note": "Streamers · Twitch fubgun → fubgun#1755. Персонаж FubgunMana (Standard). Это не подтверждение старта в 1.0.",
+            "kind": "resource",
+            "provenance": "https://poe.ninja/poe2/builds/streamers",
+            "shortcut": "ninja",
+            "shortcutTitle": "poe.ninja · fubgun#1755"
           }
         ],
         "profile_and_evidence_pages": [
           "https://www.youtube.com/@Fubgun/about",
           "https://www.youtube.com/watch?v=LdZppajzllA",
-          "https://www.youtube.com/watch?v=Wl2_H1ADtv8",
-          "https://fubgun.com/"
+          "https://www.youtube.com/watch?v=Wl2_H1ADtv8"
         ],
         "prior_research_links": [
           {
@@ -1654,6 +1707,23 @@
               "status": 200,
               "result": "responded"
             }
+          },
+          {
+            "url": "https://poe.ninja/poe2/profile/Jezie-4328",
+            "label": "poe.ninja · Jezie#4328",
+            "note": "Streamers · Twitch jungroan → Jezie#4328. Персонаж JungroanPathfinder (Standard). Это не подтверждение старта в 1.0.",
+            "kind": "resource",
+            "shortcut": "ninja",
+            "shortcutTitle": "poe.ninja · Jezie#4328",
+            "provenance": "https://poe.ninja/poe2/builds/streamers"
+          },
+          {
+            "url": "https://www.pathofexile.com/account/view-profile/Jezie-4328/item-filters",
+            "label": "Фильтры GGG · Jezie-4328",
+            "note": "В списке GGG есть фильтры PoE 2, в том числе Jungroan Monk League Start, Monk Levelling. Проверяйте версию игры перед подпиской.",
+            "kind": "resource",
+            "shortcut": "filters",
+            "shortcutTitle": "Фильтры GGG · Jezie-4328"
           }
         ],
         "profile_and_evidence_pages": [
@@ -1893,6 +1963,23 @@
               "status": 200,
               "result": "responded"
             }
+          },
+          {
+            "url": "https://poe.ninja/poe2/profile/TwitchTVSpicysushi-7614",
+            "label": "poe.ninja · TwitchTVSpicysushi#7614",
+            "note": "Streamers · Twitch spicysushi_poe → TwitchTVSpicysushi#7614. Персонаж SushiToppingFub (Standard). Это не подтверждение старта в 1.0.",
+            "kind": "resource",
+            "provenance": "https://poe.ninja/poe2/builds/streamers?sort=dps",
+            "shortcut": "ninja",
+            "shortcutTitle": "poe.ninja · TwitchTVSpicysushi#7614"
+          },
+          {
+            "url": "https://www.pathofexile.com/account/view-profile/TwitchTVSpicysushi-7614/item-filters",
+            "label": "Фильтры GGG · TwitchTVSpicysushi-7614",
+            "note": "В списке GGG есть фильтры PoE 2, в том числе CopyOf_level2-xbow, CopyOf_level2-spear, CopyOf_level2-minion. Проверяйте версию игры перед подпиской.",
+            "kind": "resource",
+            "shortcut": "filters",
+            "shortcutTitle": "Фильтры GGG · TwitchTVSpicysushi-7614"
           }
         ],
         "profile_and_evidence_pages": [
@@ -2076,6 +2163,24 @@
               "status": 403,
               "result": "restricted"
             }
+          },
+          {
+            "url": "https://poe.ninja/poe2/profile/RueRue-0023",
+            "kind": "resource",
+            "shortcut": "ninja",
+            "shortcutTitle": "poe.ninja · RueRue#0023",
+            "label": "poe.ninja · RueRue#0023",
+            "provenance": "https://poe.ninja/poe2/builds/streamers",
+            "note": "Streamers · Twitch ruetoo → RueRue#0023. Персонаж RueRaptorabuser (Standard). Это не подтверждение старта в 1.0."
+          },
+          {
+            "url": "https://www.pathofexile.com/account/view-profile/RueRue-0023/item-filters",
+            "kind": "resource",
+            "label": "Фильтры GGG · RueRue#0023",
+            "shortcut": "filters",
+            "shortcutTitle": "Фильтры GGG · RueRue#0023",
+            "provenance": "https://poe.ninja/poe2/builds/streamers",
+            "note": "Список аккаунта из Streamers. Фильтры PoE 2: Tactician League Start Leveling, Tactician Maps, GigaStrict. Совместимость с 1.0 не проверена."
           }
         ],
         "profile_and_evidence_pages": [
@@ -2261,6 +2366,24 @@
               "status": 200,
               "result": "responded"
             }
+          },
+          {
+            "url": "https://poe.ninja/poe2/profile/SpectrumOfHeroes-5736",
+            "kind": "resource",
+            "shortcut": "ninja",
+            "shortcutTitle": "poe.ninja · SpectrumOfHeroes#5736",
+            "label": "poe.ninja · SpectrumOfHeroes#5736",
+            "provenance": "https://poe.ninja/poe2/builds/streamers",
+            "note": "Streamers · Twitch dr3adful__ → SpectrumOfHeroes#5736. Персонаж BoningMyShatter (Standard). Это не подтверждение старта в 1.0."
+          },
+          {
+            "url": "https://www.pathofexile.com/account/view-profile/SpectrumOfHeroes-5736/item-filters",
+            "kind": "resource",
+            "label": "Фильтры GGG · SpectrumOfHeroes#5736",
+            "shortcut": "filters",
+            "shortcutTitle": "Фильтры GGG · SpectrumOfHeroes#5736",
+            "provenance": "https://poe.ninja/poe2/builds/streamers",
+            "note": "Список аккаунта из Streamers. Фильтры PoE 2: Dr3ad Quarterstaff SSF. Совместимость с 1.0 не проверена."
           }
         ],
         "profile_and_evidence_pages": [
@@ -2651,17 +2774,6 @@
             }
           },
           {
-            "label": "Рекомендованные фильтры",
-            "url": "https://www.pathofexile.com/account/view-profile/Mr9LivesTwitch-0687/item-filters",
-            "note": "Фильтры Mr9LivesTwitch, ссылка в описании гайда FG, проверять отметку игры и лиги.",
-            "kind": "resource",
-            "link_check": {
-              "status": 403,
-              "result": "restricted"
-            },
-            "provenance": "https://www.youtube.com/watch?v=GxKUuvERpsQ"
-          },
-          {
             "url": "https://mobalytics.gg/poe-2/profile/fgkorbyn21",
             "label": "Mobalytics",
             "note": "",
@@ -2723,6 +2835,15 @@
               "status": 403,
               "result": "restricted"
             }
+          },
+          {
+            "url": "https://poe.ninja/poe2/profile/Korbyn21-9553",
+            "label": "poe.ninja · по аккаунту GGG · видимость не проверена",
+            "note": "Аккаунт Korbyn21-9553. Адрес составлен по ID GGG. Наличие публичных персонажей в PoE 2 не подтверждено. Персонаж лиги 1.0 не проверен.",
+            "kind": "resource",
+            "provenance": "https://www.youtube.com/watch?v=J174QNWSYzQ",
+            "shortcut": "ninja",
+            "shortcutTitle": "poe.ninja · по аккаунту GGG · видимость не проверена"
           }
         ],
         "profile_and_evidence_pages": [
@@ -3354,16 +3475,6 @@
             }
           },
           {
-            "label": "Фильтр GGG · 0.5.5",
-            "url": "https://www.pathofexile.com/item-filter/2XD1aBcj",
-            "note": "Фильтр из того же ролика. Совместимость с 1.0 не подтверждена",
-            "kind": "resource",
-            "link_check": {
-              "status": 403,
-              "result": "restricted"
-            }
-          },
-          {
             "label": "Корейский канал",
             "url": "https://www.youtube.com/@%EC%A1%B0%EC%84%A0%ED%8E%AD%EA%B7%84",
             "note": "Второй канал из раздела «О канале» KingPin.",
@@ -3457,6 +3568,23 @@
               "status": 200,
               "result": "responded"
             }
+          },
+          {
+            "url": "https://poe.ninja/poe2/profile/dota2enjoyer-1809",
+            "label": "poe.ninja · dota2enjoyer#1809",
+            "note": "Streamers · Twitch kingpinuwu → dota2enjoyer#1809. Персонаж KingPinUwU_Youtube (Forbidden Rites). Это не подтверждение старта в 1.0.",
+            "kind": "resource",
+            "provenance": "https://poe.ninja/poe2/builds/streamers?sort=dps",
+            "shortcut": "ninja",
+            "shortcutTitle": "poe.ninja · dota2enjoyer#1809"
+          },
+          {
+            "url": "https://www.pathofexile.com/account/view-profile/dota2enjoyer-1809/item-filters",
+            "label": "Фильтры GGG · dota2enjoyer-1809",
+            "note": "В списке GGG есть фильтры PoE 2, в том числе KingPinGrenadeAct, KingPinStrictPoE2. Проверяйте версию игры перед подпиской.",
+            "kind": "resource",
+            "shortcut": "filters",
+            "shortcutTitle": "Фильтры GGG · dota2enjoyer-1809"
           }
         ],
         "profile_and_evidence_pages": [
@@ -3886,6 +4014,24 @@
               "status": 200,
               "result": "responded"
             }
+          },
+          {
+            "url": "https://poe.ninja/poe2/profile/POEGuy007-2677",
+            "kind": "resource",
+            "shortcut": "ninja",
+            "shortcutTitle": "poe.ninja · POEGuy007#2677",
+            "label": "poe.ninja · POEGuy007#2677",
+            "provenance": "https://poe.ninja/poe2/builds/streamers?league=Forbidden+Rites",
+            "note": "Streamers · Twitch poeguy007 → POEGuy007#2677. Персонаж TRULI_LULI (Forbidden Rites). Это не подтверждение старта в 1.0."
+          },
+          {
+            "url": "https://www.pathofexile.com/account/view-profile/POEGuy007-2677/item-filters",
+            "kind": "resource",
+            "label": "Фильтры GGG · POEGuy007#2677",
+            "shortcut": "filters",
+            "shortcutTitle": "Фильтры GGG · POEGuy007#2677",
+            "provenance": "https://poe.ninja/poe2/builds/streamers?league=Forbidden+Rites",
+            "note": "Список аккаунта из Streamers. Фильтры PoE 2: TempleOfSex. Совместимость с 1.0 не проверена."
           }
         ],
         "profile_and_evidence_pages": [
@@ -4088,6 +4234,24 @@
               "status": 200,
               "result": "responded"
             }
+          },
+          {
+            "url": "https://poe.ninja/poe2/profile/Zizaran-6796",
+            "kind": "resource",
+            "shortcut": "ninja",
+            "shortcutTitle": "poe.ninja · Zizaran#6796",
+            "label": "poe.ninja · Zizaran#6796",
+            "provenance": "https://poe.ninja/poe2/builds/streamers?league=Forbidden+Rites",
+            "note": "Streamers · Twitch zizaran → Zizaran#6796. Персонаж Zizgormus (Forbidden Rites). Это не подтверждение старта в 1.0."
+          },
+          {
+            "url": "https://www.pathofexile.com/account/view-profile/Zizaran-6796/item-filters",
+            "kind": "resource",
+            "label": "Фильтры GGG · Zizaran#6796",
+            "shortcut": "filters",
+            "shortcutTitle": "Фильтры GGG · Zizaran#6796",
+            "provenance": "https://poe.ninja/poe2/builds/streamers?league=Forbidden+Rites",
+            "note": "Список аккаунта из Streamers. Фильтры PoE 2: ZizaranCompanionStrict, varashtaendgame, ZizMonkEarly. Совместимость с 1.0 не проверена."
           }
         ],
         "profile_and_evidence_pages": [
@@ -4382,6 +4546,31 @@
               "status": 200,
               "result": "responded"
             }
+          },
+          {
+            "url": "https://poe.ninja/poe2/pob/2bd34",
+            "label": "poe.ninja · сохранённый PoB (архив)",
+            "note": "Снимок сборки из описания видео «RAW CHAOTIC POWER! #1 Chayula Monk Build Guide | PoE 2». Не отслеживает персонажа.",
+            "kind": "resource",
+            "provenance": "https://www.youtube.com/watch?v=7Md2QN6O3RU"
+          },
+          {
+            "url": "https://poe.ninja/poe2/profile/KevlarPeterson-7083",
+            "kind": "resource",
+            "shortcut": "ninja",
+            "shortcutTitle": "poe.ninja · KevlarPeterson#7083",
+            "label": "poe.ninja · KevlarPeterson#7083",
+            "provenance": "https://poe.ninja/poe2/builds/streamers?sort=dps",
+            "note": "Streamers · Twitch kevlarpeterson → KevlarPeterson#7083. Персонаж ChayulaKevlar (Standard). Это не подтверждение старта в 1.0."
+          },
+          {
+            "url": "https://www.pathofexile.com/account/view-profile/KevlarPeterson-7083/item-filters",
+            "kind": "resource",
+            "label": "Фильтры GGG · KevlarPeterson#7083",
+            "shortcut": "filters",
+            "shortcutTitle": "Фильтры GGG · KevlarPeterson#7083",
+            "provenance": "https://poe.ninja/poe2/builds/streamers?sort=dps",
+            "note": "Список аккаунта из Streamers. Фильтры PoE 2: Kevlar Filter, KP, Kevlar Filter. Совместимость с 1.0 не проверена."
           }
         ],
         "profile_and_evidence_pages": [
@@ -4546,6 +4735,23 @@
               "status": 200,
               "result": "responded"
             }
+          },
+          {
+            "url": "https://poe.ninja/poe2/profile/solopdc-5697",
+            "label": "poe.ninja · профиль",
+            "note": "Аккаунт solopdc-5697. Есть ссылка на профиль или персонажа PoE 2. Персонаж лиги 1.0 не проверен.",
+            "kind": "resource",
+            "provenance": "https://poe.ninja/poe2/profile/solopdc-5697/runesofaldur/character/Nihilus_Pici",
+            "shortcut": "ninja",
+            "shortcutTitle": "poe.ninja · профиль"
+          },
+          {
+            "url": "https://www.pathofexile.com/account/view-profile/solopdc-5697/item-filters",
+            "label": "Фильтры GGG · solopdc-5697",
+            "note": "В списке GGG есть фильтры PoE 2, в том числе RoTA Endgame, TIMYYS, Forbidden. Проверяйте версию игры перед подпиской.",
+            "kind": "resource",
+            "shortcut": "filters",
+            "shortcutTitle": "Фильтры GGG · solopdc-5697"
           }
         ],
         "profile_and_evidence_pages": [
@@ -4860,6 +5066,24 @@
               "status": 200,
               "result": "responded"
             }
+          },
+          {
+            "url": "https://poe.ninja/poe2/profile/Chorzo-3240",
+            "kind": "resource",
+            "shortcut": "ninja",
+            "shortcutTitle": "poe.ninja · Chorzo#3240",
+            "label": "poe.ninja · Chorzo#3240",
+            "provenance": "https://poe.ninja/poe2/builds/streamers?sort=dps&sort-asc=true",
+            "note": "Streamers · Twitch darthmicrotransaction → Chorzo#3240. Персонаж Will_Not_Die_Ever_Maybe (SSF Forbidden Rites). Это не подтверждение старта в 1.0."
+          },
+          {
+            "url": "https://www.pathofexile.com/account/view-profile/Chorzo-3240/item-filters",
+            "kind": "resource",
+            "label": "Фильтры GGG · Chorzo#3240",
+            "shortcut": "filters",
+            "shortcutTitle": "Фильтры GGG · Chorzo#3240",
+            "provenance": "https://poe.ninja/poe2/builds/streamers?sort=dps&sort-asc=true",
+            "note": "Список аккаунта из Streamers. Фильтры PoE 2: 0.5 Fresh, Very Strict 0.5, Uber Strict. Совместимость с 1.0 не проверена."
           }
         ],
         "profile_and_evidence_pages": [
@@ -5030,14 +5254,17 @@
             }
           },
           {
-            "label": "poe.ninja · профиль",
+            "label": "poe.ninja · Kondyss#0403",
             "url": "https://poe.ninja/poe2/profile/Kondyss-0403",
-            "note": "Публичный персонаж и фактическая экипировка.",
+            "note": "Streamers · Twitch kondyss → Kondyss#0403. Персонаж DUZEMIECZE (Standard). Это не подтверждение старта в 1.0.",
             "kind": "resource",
             "link_check": {
               "status": 200,
               "result": "responded"
-            }
+            },
+            "shortcut": "ninja",
+            "shortcutTitle": "poe.ninja · Kondyss#0403",
+            "provenance": "https://poe.ninja/poe2/builds/streamers"
           },
           {
             "label": "Профиль GGG",
@@ -5069,6 +5296,14 @@
               "invite_name": "Kondyss",
               "result": "invite_valid"
             }
+          },
+          {
+            "url": "https://www.pathofexile.com/account/view-profile/Kondyss-0403/item-filters",
+            "label": "Фильтры GGG · Kondyss-0403",
+            "note": "В списке GGG есть фильтры PoE 2, в том числе 05_MIROS_VS, UberStrict05, Kusza05. Проверяйте версию игры перед подпиской.",
+            "kind": "resource",
+            "shortcut": "filters",
+            "shortcutTitle": "Фильтры GGG · Kondyss-0403"
           }
         ],
         "profile_and_evidence_pages": [
@@ -5341,6 +5576,23 @@
               "status": 200,
               "result": "responded"
             }
+          },
+          {
+            "url": "https://poe.ninja/poe2/profile/Lowepe-1630",
+            "label": "poe.ninja · Lowepe#1630",
+            "note": "Streamers · Twitch lowepe → Lowepe#1630. Персонаж LowepeHunter (Standard). Это не подтверждение старта в 1.0.",
+            "kind": "resource",
+            "shortcut": "ninja",
+            "shortcutTitle": "poe.ninja · Lowepe#1630",
+            "provenance": "https://poe.ninja/poe2/builds/streamers"
+          },
+          {
+            "url": "https://www.pathofexile.com/account/view-profile/Lowepe-1630/item-filters",
+            "label": "Фильтры GGG · Lowepe-1630",
+            "note": "В списке GGG есть фильтры PoE 2, в том числе Endgame Start, Endgame Farming, Leveling Attacks. Проверяйте версию игры перед подпиской.",
+            "kind": "resource",
+            "shortcut": "filters",
+            "shortcutTitle": "Фильтры GGG · Lowepe-1630"
           }
         ],
         "profile_and_evidence_pages": [
@@ -5822,6 +6074,23 @@
               "status": 403,
               "result": "restricted"
             }
+          },
+          {
+            "url": "https://poe.ninja/poe2/profile/Palsteron-4374",
+            "label": "poe.ninja · Palsteron#4374",
+            "note": "Streamers · Twitch palsteron → Palsteron#4374. Персонаж Pal_DroodGrim (Forbidden Rites). Это не подтверждение старта в 1.0.",
+            "kind": "resource",
+            "provenance": "https://poe.ninja/poe2/builds/streamers?league=Forbidden+Rites",
+            "shortcut": "ninja",
+            "shortcutTitle": "poe.ninja · Palsteron#4374"
+          },
+          {
+            "url": "https://www.pathofexile.com/account/view-profile/Palsteron-4374/item-filters",
+            "label": "Фильтры GGG · Palsteron-4374",
+            "note": "В списке GGG есть фильтры PoE 2, в том числе Pal_SpellTotem_Campaign, Pal_Endgame_Aeroplane, GrimPillarsCampaign. Проверяйте версию игры перед подпиской.",
+            "kind": "resource",
+            "shortcut": "filters",
+            "shortcutTitle": "Фильтры GGG · Palsteron-4374"
           }
         ],
         "profile_and_evidence_pages": [
@@ -6033,6 +6302,15 @@
               "status": null,
               "result": "not_verified"
             }
+          },
+          {
+            "url": "https://poe.ninja/poe2/profile/Ghazzy-0404",
+            "kind": "resource",
+            "shortcut": "ninja",
+            "shortcutTitle": "poe.ninja · Ghazzy#0404",
+            "label": "poe.ninja · Ghazzy#0404",
+            "provenance": "https://poe.ninja/poe2/builds/streamers",
+            "note": "Streamers · Twitch ghazzytv → Ghazzy#0404. Персонаж GhazzyTV_Wolfies (Standard). Это не подтверждение старта в 1.0."
           }
         ],
         "profile_and_evidence_pages": [
@@ -6227,16 +6505,6 @@
             }
           },
           {
-            "url": "https://poe.kakaogames.com/account/view-profile/Goratha-2898/item-filters",
-            "label": "Профиль GGG / Kakao · фильтры",
-            "note": "Официальное региональное зеркало показывает в том числе старые фильтры PoE 1. Проверять игру и last valid version.",
-            "kind": "resource",
-            "link_check": {
-              "status": 200,
-              "result": "responded"
-            }
-          },
-          {
             "url": "https://www.reddit.com/r/pathofexile2builds/comments/1tuobqe/varashta_plants_vs_arbiter_seeking_the_st_damage/",
             "label": "Reddit · сверка двух персонажей Varashta",
             "note": "Игрок по гайду Горáты дошёл до T15, хвалит зачистку и защиту, застрял на Arbiter. Другой показывает персонажа, убивавшего Arbiter, и объясняет отличия в поддержках и шоке. Опыт 0.5.",
@@ -6245,6 +6513,23 @@
               "status": 403,
               "result": "restricted"
             }
+          },
+          {
+            "url": "https://poe.ninja/poe2/profile/Goratha-2898",
+            "label": "poe.ninja · Goratha#2898",
+            "note": "Streamers · Twitch goratha → Goratha#2898. Персонаж Goratha_NOBAIT (Standard). Это не подтверждение старта в 1.0.",
+            "kind": "resource",
+            "shortcut": "ninja",
+            "shortcutTitle": "poe.ninja · Goratha#2898",
+            "provenance": "https://poe.ninja/poe2/builds/streamers"
+          },
+          {
+            "url": "https://www.pathofexile.com/account/view-profile/Goratha-2898/item-filters",
+            "label": "Фильтры GGG · Goratha-2898",
+            "note": "В списке GGG есть фильтры PoE 2, в том числе campaign staff, Random Filter, Twister Into Staff Leveling. Проверяйте версию игры перед подпиской.",
+            "kind": "resource",
+            "shortcut": "filters",
+            "shortcutTitle": "Фильтры GGG · Goratha-2898"
           }
         ],
         "profile_and_evidence_pages": [
@@ -6449,6 +6734,23 @@
               "status": 403,
               "result": "restricted"
             }
+          },
+          {
+            "url": "https://poe.ninja/poe2/profile/Crouching_Tuna-1733",
+            "label": "poe.ninja · Crouching_Tuna#1733",
+            "note": "Streamers · Twitch crouching_tuna → Crouching_Tuna#1733. Персонаж hsaufdpophuasdfpohsadfp (Solo Self-Found). Это не подтверждение старта в 1.0.",
+            "kind": "resource",
+            "shortcut": "ninja",
+            "shortcutTitle": "poe.ninja · Crouching_Tuna#1733",
+            "provenance": "https://poe.ninja/poe2/builds/streamers"
+          },
+          {
+            "url": "https://www.pathofexile.com/account/view-profile/Crouching_Tuna-1733/item-filters",
+            "label": "Фильтры GGG · Crouching_Tuna-1733",
+            "note": "В списке GGG есть фильтры PoE 2, в том числе Monk Leveling, Maps2, Oil Grenade Prog. Проверяйте версию игры перед подпиской.",
+            "kind": "resource",
+            "shortcut": "filters",
+            "shortcutTitle": "Фильтры GGG · Crouching_Tuna-1733"
           }
         ],
         "profile_and_evidence_pages": [
@@ -6733,7 +7035,9 @@
             "link_check": {
               "status": 403,
               "result": "restricted"
-            }
+            },
+            "shortcut": "filters",
+            "shortcutTitle": "Фильтры GGG · phazeplays-4855"
           },
           {
             "url": "https://www.reddit.com/r/PathOfExile2/comments/1pxp5ja/whats_the_best_minion_build_in_04_in_ssf/",
@@ -6754,6 +7058,14 @@
               "status": 403,
               "result": "restricted"
             }
+          },
+          {
+            "url": "https://poe.ninja/poe2/profile/phazeplays-4855",
+            "label": "poe.ninja · по аккаунту GGG · видимость не проверена",
+            "note": "Аккаунт phazeplays-4855. Адрес составлен по ID GGG. Наличие публичных персонажей в PoE 2 не подтверждено. Персонаж лиги 1.0 не проверен.",
+            "kind": "resource",
+            "shortcut": "ninja",
+            "shortcutTitle": "poe.ninja · по аккаунту GGG · видимость не проверена"
           }
         ],
         "profile_and_evidence_pages": [
@@ -6949,6 +7261,24 @@
               "status": 403,
               "result": "restricted"
             }
+          },
+          {
+            "url": "https://poe.ninja/poe2/profile/ItsMeLazy-1173",
+            "kind": "resource",
+            "shortcut": "ninja",
+            "shortcutTitle": "poe.ninja · ItsMeLazy#1173",
+            "label": "poe.ninja · ItsMeLazy#1173",
+            "provenance": "https://poe.ninja/poe2/builds/streamers?league=Forbidden+Rites",
+            "note": "Streamers · Twitch lazyexdee → ItsMeLazy#1173. Персонаж vcbcvbcvb (Forbidden Rites). Это не подтверждение старта в 1.0."
+          },
+          {
+            "url": "https://www.pathofexile.com/account/view-profile/ItsMeLazy-1173/item-filters",
+            "kind": "resource",
+            "label": "Фильтры GGG · ItsMeLazy#1173",
+            "shortcut": "filters",
+            "shortcutTitle": "Фильтры GGG · ItsMeLazy#1173",
+            "provenance": "https://poe.ninja/poe2/builds/streamers?league=Forbidden+Rites",
+            "note": "Список аккаунта из Streamers. Фильтры PoE 2: LazyExile_Leveling, LazyExile_Leveling_NS, LazyExile_T15s. Совместимость с 1.0 не проверена."
           }
         ],
         "profile_and_evidence_pages": [
@@ -7460,6 +7790,23 @@
               "status": 200,
               "result": "responded"
             }
+          },
+          {
+            "url": "https://poe.ninja/poe2/profile/xsnowingx-1952",
+            "label": "poe.ninja · по аккаунту GGG · видимость не проверена",
+            "note": "Аккаунт xsnowingx-1952. Адрес составлен по ID GGG. Наличие публичных персонажей в PoE 2 не подтверждено. Персонаж лиги 1.0 не проверен.",
+            "kind": "resource",
+            "provenance": "https://www.pathofexile.com/account/view-profile/xsnowingx-1952",
+            "shortcut": "ninja",
+            "shortcutTitle": "poe.ninja · по аккаунту GGG · видимость не проверена"
+          },
+          {
+            "url": "https://www.pathofexile.com/account/view-profile/xsnowingx-1952/item-filters",
+            "label": "Фильтры GGG · xsnowingx-1952",
+            "note": "В списке GGG есть фильтры PoE 2, в том числе PoE 2 AnimePrincess Endgame, Animeprincess 1.0 Spellcaster Lvling, AnimePrincess Minion leveling. Проверяйте версию игры перед подпиской.",
+            "kind": "resource",
+            "shortcut": "filters",
+            "shortcutTitle": "Фильтры GGG · xsnowingx-1952"
           }
         ],
         "profile_and_evidence_pages": [
@@ -7684,6 +8031,24 @@
               "status": 200,
               "result": "responded"
             }
+          },
+          {
+            "url": "https://poe.ninja/poe2/profile/Travic-3167",
+            "kind": "resource",
+            "shortcut": "ninja",
+            "shortcutTitle": "poe.ninja · Travic#3167",
+            "label": "poe.ninja · Travic#3167",
+            "provenance": "https://poe.ninja/poe2/builds/streamers?league=Forbidden+Rites",
+            "note": "Streamers · Twitch travic → Travic#3167. Персонаж NotLazyButTravic (Forbidden Rites). Это не подтверждение старта в 1.0."
+          },
+          {
+            "url": "https://www.pathofexile.com/account/view-profile/Travic-3167/item-filters",
+            "kind": "resource",
+            "label": "Фильтры GGG · Travic#3167",
+            "shortcut": "filters",
+            "shortcutTitle": "Фильтры GGG · Travic#3167",
+            "provenance": "https://poe.ninja/poe2/builds/streamers?league=Forbidden+Rites",
+            "note": "Список аккаунта из Streamers. Фильтры PoE 2: 0.55 Trav. Совместимость с 1.0 не проверена."
           }
         ],
         "profile_and_evidence_pages": [
@@ -8295,6 +8660,23 @@
               "status": 403,
               "result": "restricted"
             }
+          },
+          {
+            "url": "https://poe.ninja/poe2/profile/ITheCon-2183",
+            "label": "poe.ninja · профиль",
+            "note": "Аккаунт ITheCon-2183. Есть ссылка на профиль или персонажа PoE 2. Персонаж лиги 1.0 не проверен.",
+            "kind": "resource",
+            "provenance": "https://poe.ninja/poe2/profile/ITheCon-2183/runesofaldur/character/SkadooshFartedAgain",
+            "shortcut": "ninja",
+            "shortcutTitle": "poe.ninja · профиль"
+          },
+          {
+            "url": "https://www.pathofexile.com/account/view-profile/ITheCon-2183/item-filters",
+            "label": "Фильтры GGG · ITheCon-2183",
+            "note": "В списке GGG есть фильтры PoE 2, в том числе Neversink-Bear-Campaign, Neversink-Regular-Titan, Neversink-HC-Warbringer. Проверяйте версию игры перед подпиской.",
+            "kind": "resource",
+            "shortcut": "filters",
+            "shortcutTitle": "Фильтры GGG · ITheCon-2183"
           }
         ],
         "profile_and_evidence_pages": [
@@ -8783,7 +9165,9 @@
             "link_check": {
               "status": 403,
               "result": "restricted"
-            }
+            },
+            "shortcut": "filters",
+            "shortcutTitle": "Фильтры GGG · JayTX-4704"
           },
           {
             "url": "https://poe.ninja/poe2/builds/runesofaldur/character/JayTX-4704/JayTX_Blackfyre",
@@ -8879,6 +9263,15 @@
               "status": 200,
               "result": "responded"
             }
+          },
+          {
+            "url": "https://poe.ninja/poe2/profile/JayTX-4704",
+            "label": "poe.ninja · профиль",
+            "note": "Аккаунт JayTX-4704. Есть ссылка на профиль или персонажа PoE 2. Персонаж лиги 1.0 не проверен.",
+            "kind": "resource",
+            "provenance": "https://www.pathofexile.com/account/view-profile/JayTX-4704",
+            "shortcut": "ninja",
+            "shortcutTitle": "poe.ninja · профиль"
           }
         ],
         "profile_and_evidence_pages": [
@@ -9090,6 +9483,23 @@
               "status": 200,
               "result": "responded"
             }
+          },
+          {
+            "url": "https://poe.ninja/poe2/profile/CaptainLance9-7822",
+            "label": "poe.ninja · CaptainLance9#7822",
+            "note": "Streamers · Twitch captainlance9 → CaptainLance9#7822. Персонаж afwetwertweart (Standard). Это не подтверждение старта в 1.0.",
+            "kind": "resource",
+            "shortcut": "ninja",
+            "shortcutTitle": "poe.ninja · CaptainLance9#7822",
+            "provenance": "https://poe.ninja/poe2/builds/streamers"
+          },
+          {
+            "url": "https://www.pathofexile.com/account/view-profile/CaptainLance9-7822/item-filters",
+            "label": "Фильтры GGG · CaptainLance9-7822",
+            "note": "В списке GGG есть фильтры PoE 2, в том числе CobaltSemi, Cobalt Semi, Cobal Semi Strict. Проверяйте версию игры перед подпиской.",
+            "kind": "resource",
+            "shortcut": "filters",
+            "shortcutTitle": "Фильтры GGG · CaptainLance9-7822"
           }
         ],
         "profile_and_evidence_pages": [
@@ -9420,17 +9830,6 @@
             }
           },
           {
-            "url": "https://www.filterblade.xyz/?game=Poe2&isPreset=false&profile=CAL1GVLA%236448&saveState=LLJ9R33TOTN2LD",
-            "label": "FilterBlade · Rabb1t Loot Filter",
-            "note": "Опубликованный автором фильтр. Перед использованием проверить версию.",
-            "kind": "resource",
-            "provenance": "https://linktr.ee/deadrabb1t",
-            "link_check": {
-              "status": 200,
-              "result": "responded"
-            }
-          },
-          {
             "url": "https://podcasts.apple.com/us/podcast/the-path-2-exile-podcast/id1832640248",
             "label": "Apple Podcasts · The Path 2 Exile Podcast",
             "note": "Соведущий подкаста KallTorak и MisoxShiru. Здесь выходят общие выпуски о тестах и механиках.",
@@ -9491,6 +9890,23 @@
               "status": 200,
               "result": "responded"
             }
+          },
+          {
+            "url": "https://poe.ninja/poe2/profile/CAL1GVLA-6448",
+            "label": "poe.ninja · CAL1GVLA#6448",
+            "note": "Streamers · Twitch deadrabb1t → CAL1GVLA#6448. Персонаж edcontagiondemon (Solo Self-Found). Это не подтверждение старта в 1.0.",
+            "kind": "resource",
+            "shortcut": "ninja",
+            "shortcutTitle": "poe.ninja · CAL1GVLA#6448",
+            "provenance": "https://poe.ninja/poe2/builds/streamers"
+          },
+          {
+            "url": "https://www.pathofexile.com/account/view-profile/CAL1GVLA-6448/item-filters",
+            "label": "Фильтры GGG · CAL1GVLA-6448",
+            "note": "В списке GGG есть фильтры PoE 2, в том числе RABBITFILTER, CASTER LEVELING, Plants SSF. Проверяйте версию игры перед подпиской.",
+            "kind": "resource",
+            "shortcut": "filters",
+            "shortcutTitle": "Фильтры GGG · CAL1GVLA-6448"
           }
         ],
         "profile_and_evidence_pages": [
@@ -9911,6 +10327,22 @@
               "status": 200,
               "result": "responded"
             }
+          },
+          {
+            "url": "https://poe.ninja/poe2/pob/2cae3",
+            "label": "poe.ninja · сохранённый PoB (архив)",
+            "note": "Снимок сборки из описания видео «[PoE 2] My 2 Previous Build Concepts Got Buffed And Will Be Great In Patch 1.0». Не отслеживает персонажа.",
+            "kind": "resource",
+            "provenance": "https://www.youtube.com/watch?v=R80wZrfNJX0"
+          },
+          {
+            "url": "https://poe.ninja/poe2/profile/grizzly40-2276",
+            "kind": "resource",
+            "shortcut": "ninja",
+            "shortcutTitle": "poe.ninja · grizzly40#2276",
+            "label": "poe.ninja · grizzly40#2276",
+            "provenance": "https://poe.ninja/poe2/builds/streamers",
+            "note": "Streamers · Twitch carnarius_v2 → grizzly40#2276. Персонаж sdfsdgdfgdf (Standard). Это не подтверждение старта в 1.0."
           }
         ],
         "profile_and_evidence_pages": [
@@ -10144,17 +10576,6 @@
             }
           },
           {
-            "url": "https://www.filterblade.xyz/?game=Poe2",
-            "label": "FilterBlade · фильтр кампании",
-            "note": "Инструмент, который автор рекомендует настроить под класс.",
-            "kind": "resource",
-            "provenance": "https://www.youtube.com/watch?v=zCJjfR5tYu4",
-            "link_check": {
-              "status": 200,
-              "result": "responded"
-            }
-          },
-          {
             "url": "https://www.youtube.com/watch?v=ksdiJPJ8qu0",
             "label": "Подкаст с GuyThatDies · классы и забеги",
             "note": "Тема: Shadow, Cyclone, кровотечение на Duelist. GuyThatDies — гость, победитель гонки ExileCon.",
@@ -10214,6 +10635,23 @@
               "status": 200,
               "result": "responded"
             }
+          },
+          {
+            "url": "https://poe.ninja/poe2/profile/Cyclon_Definitiv-7347",
+            "label": "poe.ninja · по аккаунту GGG · видимость не проверена",
+            "note": "Аккаунт Cyclon_Definitiv-7347. Адрес составлен по ID GGG. Наличие публичных персонажей в PoE 2 не подтверждено. Персонаж лиги 1.0 не проверен.",
+            "kind": "resource",
+            "provenance": "https://www.pathofexile.com/account/view-profile/Cyclon_Definitiv-7347",
+            "shortcut": "ninja",
+            "shortcutTitle": "poe.ninja · по аккаунту GGG · видимость не проверена"
+          },
+          {
+            "url": "https://www.pathofexile.com/account/view-profile/Cyclon_Definitiv-7347/item-filters",
+            "label": "Фильтры GGG · Cyclon_Definitiv-7347",
+            "note": "В списке GGG есть фильтры PoE 2, в том числе PoE 2 Stage 1 - Endgame, Ranger Endgame, Ranger LvLing. Проверяйте версию игры перед подпиской.",
+            "kind": "resource",
+            "shortcut": "filters",
+            "shortcutTitle": "Фильтры GGG · Cyclon_Definitiv-7347"
           }
         ],
         "profile_and_evidence_pages": [
@@ -10440,6 +10878,15 @@
               "status": 200,
               "result": "responded"
             }
+          },
+          {
+            "url": "https://poe.ninja/poe2/profile/Mathil-3128",
+            "label": "poe.ninja · по аккаунту GGG · видимость не проверена",
+            "note": "Аккаунт Mathil-3128. Адрес составлен по ID GGG. Наличие публичных персонажей в PoE 2 не подтверждено. Персонаж лиги 1.0 не проверен.",
+            "kind": "resource",
+            "provenance": "https://www.pathofexile.com/account/view-profile/Mathil-3128",
+            "shortcut": "ninja",
+            "shortcutTitle": "poe.ninja · по аккаунту GGG · видимость не проверена"
           }
         ],
         "profile_and_evidence_pages": [
@@ -10669,6 +11116,15 @@
               "status": 200,
               "result": "responded"
             }
+          },
+          {
+            "url": "https://poe.ninja/poe2/profile/MAGEFISTtv-5398",
+            "label": "poe.ninja · по аккаунту GGG · видимость не проверена",
+            "note": "Аккаунт MAGEFISTtv-5398. Адрес составлен по ID GGG. Наличие публичных персонажей в PoE 2 не подтверждено. Персонаж лиги 1.0 не проверен.",
+            "kind": "resource",
+            "provenance": "https://www.pathofexile.com/account/view-profile/MAGEFISTtv-5398",
+            "shortcut": "ninja",
+            "shortcutTitle": "poe.ninja · по аккаунту GGG · видимость не проверена"
           }
         ],
         "profile_and_evidence_pages": [
@@ -11526,6 +11982,24 @@
               "status": 200,
               "result": "responded"
             }
+          },
+          {
+            "url": "https://poe.ninja/poe2/profile/aer0_-2690",
+            "kind": "resource",
+            "shortcut": "ninja",
+            "shortcutTitle": "poe.ninja · aer0_#2690",
+            "label": "poe.ninja · aer0_#2690",
+            "provenance": "https://poe.ninja/poe2/builds/streamers?league=Forbidden+Rites",
+            "note": "Streamers · Twitch aer0__ → aer0_#2690. Персонаж aerOThrowsIce (Forbidden Rites). Это не подтверждение старта в 1.0."
+          },
+          {
+            "url": "https://www.pathofexile.com/account/view-profile/aer0_-2690/item-filters",
+            "kind": "resource",
+            "label": "Фильтры GGG · aer0_#2690",
+            "shortcut": "filters",
+            "shortcutTitle": "Фильтры GGG · aer0_#2690",
+            "provenance": "https://poe.ninja/poe2/builds/streamers?league=Forbidden+Rites",
+            "note": "Список аккаунта из Streamers. Фильтры PoE 2: LOLCOFILTER 0.3, aer0 Xbow WH 0.4 start, aer0 endgame mapping 0.4. Совместимость с 1.0 не проверена."
           }
         ],
         "profile_and_evidence_pages": [
@@ -11750,6 +12224,15 @@
               "status": 200,
               "result": "responded"
             }
+          },
+          {
+            "url": "https://poe.ninja/poe2/pob/20b4e",
+            "label": "poe.ninja · сохранённый PoB (архив)",
+            "note": "Снимок сборки из описания видео «Path of Exile 2: Reverse Chill Build Final Update (300%+ Movement Speed)». Не отслеживает персонажа.",
+            "kind": "resource",
+            "provenance": "https://www.youtube.com/watch?v=k6k_U4DD8To",
+            "shortcut": "ninja",
+            "shortcutTitle": "poe.ninja · сохранённый PoB (архив)"
           }
         ],
         "profile_and_evidence_pages": [
@@ -12183,6 +12666,15 @@
               "result": "responded",
               "status": 200
             }
+          },
+          {
+            "url": "https://poe.ninja/poe2/pob/2b0c8",
+            "label": "poe.ninja · сохранённый PoB (архив)",
+            "note": "Снимок сборки из описания видео «[0.5.5]Poe2 3M+Armor|90%Res|90%Block|TANKIEST Bd». Не отслеживает персонажа.",
+            "kind": "resource",
+            "provenance": "https://www.youtube.com/watch?v=KsyhApY5fI8",
+            "shortcut": "ninja",
+            "shortcutTitle": "poe.ninja · сохранённый PoB (архив)"
           }
         ],
         "profile_and_evidence_pages": [],
@@ -12821,6 +13313,15 @@
               "result": "responded",
               "status": 200
             }
+          },
+          {
+            "url": "https://poe.ninja/poe2/pob/2c26f",
+            "label": "poe.ninja · сохранённый PoB (архив)",
+            "note": "Снимок сборки из описания видео «철퇴 하나로 전장을 초토화한다! 광역 지진 쇄도빌드! 젬링 스킬 쇼케이스[POE2 0.55]». Не отслеживает персонажа.",
+            "kind": "resource",
+            "provenance": "https://www.youtube.com/watch?v=67ADXi9JNh4",
+            "shortcut": "ninja",
+            "shortcutTitle": "poe.ninja · сохранённый PoB (архив)"
           }
         ],
         "profile_and_evidence_pages": [],
@@ -13027,6 +13528,15 @@
               "result": "responded",
               "status": 200
             }
+          },
+          {
+            "url": "https://poe.ninja/poe2/profile/rrqnrl2-4755",
+            "kind": "resource",
+            "shortcut": "ninja",
+            "shortcutTitle": "poe.ninja · rrqnrl2#4755",
+            "label": "poe.ninja · rrqnrl2#4755",
+            "provenance": "https://poe.ninja/poe2/builds/streamers?sort=dps",
+            "note": "Streamers · Twitch osw0225 → rrqnrl2#4755. Персонаж 게이머비누_의식 (Standard). Это не подтверждение старта в 1.0."
           }
         ],
         "profile_and_evidence_pages": [
@@ -13437,6 +13947,23 @@
               "result": "responded",
               "status": 200
             }
+          },
+          {
+            "url": "https://poe.ninja/poe2/profile/AgroMorph-2931",
+            "label": "poe.ninja · AgroMorph#2931",
+            "note": "Streamers · Twitch agromorph → AgroMorph#2931. Персонаж Нуб (Standard). Это не подтверждение старта в 1.0.",
+            "kind": "resource",
+            "provenance": "https://poe.ninja/poe2/builds/streamers?sort=dps",
+            "shortcut": "ninja",
+            "shortcutTitle": "poe.ninja · AgroMorph#2931"
+          },
+          {
+            "url": "https://www.pathofexile.com/account/view-profile/AgroMorph-2931/item-filters",
+            "label": "Фильтры GGG · AgroMorph-2931",
+            "note": "В списке GGG есть фильтры PoE 2, в том числе Endgame, T15 maps, xboss. Проверяйте версию игры перед подпиской.",
+            "kind": "resource",
+            "shortcut": "filters",
+            "shortcutTitle": "Фильтры GGG · AgroMorph-2931"
           }
         ],
         "profile_and_evidence_pages": [
@@ -13642,6 +14169,256 @@
         "after": "По последнему разбору выбор прежний.",
         "urls": [],
         "checkedAt": "2026-12-10"
+      }
+    },
+    {
+      "id": "ckaiba9",
+      "name": "Скаиба",
+      "handle": "@ckaiba9",
+      "lang": "ru",
+      "weight": null,
+      "summary": "Стартера на первую неделю выбирают зрители. 10 декабря Скаиба объявил аукцион после подкаста. Победитель пока не опубликован.",
+      "picks": [
+        {
+          "role": "theory",
+          "classId": "Shadow",
+          "spec": "",
+          "build": "Ловушки или кинжалы",
+          "archetypes": [
+            "Ловушки"
+          ],
+          "source": "https://t.me/scarab9/796",
+          "date": "2026-12-08"
+        },
+        {
+          "role": "theory",
+          "classId": "Duelist",
+          "spec": "",
+          "build": "Мечи",
+          "archetypes": [],
+          "source": "https://t.me/scarab9/796",
+          "date": "2026-12-08"
+        },
+        {
+          "role": "theory",
+          "classId": "",
+          "spec": "",
+          "build": "Кровоток · возможная скрытая мета",
+          "archetypes": [
+            "Кровоток"
+          ],
+          "source": "https://t.me/scarab9/796",
+          "date": "2026-12-08"
+        },
+        {
+          "role": "doubt",
+          "classId": "Shadow",
+          "spec": "Assassin",
+          "build": "Prospero Coins",
+          "archetypes": [],
+          "source": "https://t.me/scarab9/800",
+          "date": "2026-12-10"
+        }
+      ],
+      "original": {
+        "name": "Скаиба",
+        "language_group": "Русскоязычные",
+        "weight": null,
+        "prerelease_hands_on_poe2_1_0": {
+          "status": "yes",
+          "note": "Стамбул, ноябрь 2026",
+          "url": "https://t.me/scarab9/779",
+          "other_evidence": [
+            "https://t.me/scarab9/747",
+            "https://t.me/scarab9/773"
+          ]
+        },
+        "sources": [
+          {
+            "label": "YouTube · ckaiba9",
+            "url": "https://www.youtube.com/@ckaiba9",
+            "note": "Основной канал.",
+            "kind": "channel",
+            "date": "2026-12-09",
+            "provenance": "https://t.me/scarab9/797"
+          },
+          {
+            "label": "Блог скарабеевы мысли",
+            "url": "https://t.me/scarab9",
+            "note": "Telegram · @scarab9. Выбор стартера, фильтры и заметки со стримов.",
+            "kind": "channel"
+          },
+          {
+            "label": "Twitch · ckaiba9",
+            "url": "https://www.twitch.tv/ckaiba9",
+            "note": "Прямые эфиры и аукцион.",
+            "kind": "channel",
+            "date": "2026-12-10",
+            "provenance": "https://t.me/scarab9/803"
+          },
+          {
+            "label": "poe.ninja · IMBOTASHER_FEMENIST#1983",
+            "url": "https://poe.ninja/poe2/profile/IMBOTASHER_FEMENIST-1983",
+            "note": "Twitch ckaiba9 совпадает в Streamers. Есть персонажи Standard и Forbidden Rites.",
+            "kind": "resource",
+            "shortcut": "ninja",
+            "shortcutTitle": "poe.ninja · IMBOTASHER_FEMENIST#1983",
+            "date": "2025-09-01",
+            "provenance": "https://t.me/scarab9/373"
+          },
+          {
+            "label": "Фильтры GGG · Скаиба",
+            "url": "https://www.pathofexile.com/account/view-profile/IMBOTASHER_FEMENIST-1983/item-filters",
+            "note": "Четыре фильтра PoE 2, включая «РУССКИЙ фильтр», endgamus_stricter и endgamus_uber. Перед подпиской проверьте версию.",
+            "kind": "resource",
+            "shortcut": "filters",
+            "shortcutTitle": "Фильтры GGG · IMBOTASHER_FEMENIST#1983",
+            "date": "2026-11-13",
+            "provenance": "https://t.me/scarab9/742"
+          },
+          {
+            "label": "Профиль GGG",
+            "url": "https://www.pathofexile.com/account/view-profile/IMBOTASHER_FEMENIST-1983",
+            "note": "Игровой аккаунт Скаибы.",
+            "kind": "resource",
+            "date": "2025-09-01",
+            "provenance": "https://t.me/scarab9/373"
+          },
+          {
+            "label": "Аукцион после подкаста",
+            "url": "https://t.me/scarab9/803",
+            "note": "Выбор билда и отдельное голосование за цель. Итог пока не опубликован.",
+            "kind": "resource",
+            "date": "2026-12-10"
+          },
+          {
+            "label": "Правила выбора стартера",
+            "url": "https://t.me/scarab9/792",
+            "note": "Зрители выбирают класс или умение на первую неделю.",
+            "kind": "resource",
+            "date": "2026-12-06"
+          },
+          {
+            "label": "Варианты аукциона",
+            "url": "https://t.me/scarab9/794",
+            "note": "«Волк в тумане» — один из предложенных вариантов.",
+            "kind": "resource",
+            "date": "2026-12-07"
+          },
+          {
+            "label": "Реакция на патчноут",
+            "url": "https://t.me/scarab9/795",
+            "note": "Упомянул оруженосца. Позже подтвердил, что аукцион ещё впереди.",
+            "kind": "resource",
+            "date": "2026-12-08"
+          },
+          {
+            "label": "Тир-лист стартеров 1.0",
+            "url": "https://t.me/scarab9/796",
+            "note": "Оценка выхода в эндгейм. Отдельно отметил кровоток, ловушки, кинжалы и мечи.",
+            "kind": "resource",
+            "date": "2026-12-08"
+          },
+          {
+            "label": "Assassin · Prospero Coins",
+            "url": "https://t.me/scarab9/800",
+            "note": "Критика механики монет.",
+            "kind": "resource",
+            "date": "2026-12-10"
+          },
+          {
+            "label": "Подкаст CARDIFF",
+            "url": "https://t.me/scarab9/797",
+            "note": "Анонс обсуждения патча 1.0 с участием Ckaiba9.",
+            "kind": "resource",
+            "date": "2026-12-09"
+          },
+          {
+            "label": "Плейтест PoE 2 1.0 в Турции",
+            "url": "https://t.me/scarab9/747",
+            "note": "Объявил о поездке на тестирование.",
+            "kind": "resource",
+            "date": "2026-11-18"
+          },
+          {
+            "label": "Встреча с GGG",
+            "url": "https://t.me/scarab9/773",
+            "note": "Рассказал о вопросах разработчикам на мероприятии.",
+            "kind": "resource",
+            "date": "2026-11-21"
+          },
+          {
+            "label": "После мероприятия в Стамбуле",
+            "url": "https://t.me/scarab9/779",
+            "note": "Подтверждает присутствие. Класс на тесте не установлен.",
+            "kind": "resource",
+            "date": "2026-11-22"
+          },
+          {
+            "label": "Персонаж в Abyss",
+            "url": "https://t.me/scarab9/373",
+            "note": "Ссылка на ckaiba_spear в собственном канале.",
+            "kind": "resource",
+            "date": "2025-09-01"
+          },
+          {
+            "label": "Для новичков · релиз 1.0",
+            "url": "https://www.youtube.com/watch?v=R_gTEtYO1cM",
+            "note": "Короткий вводный ролик.",
+            "kind": "resource",
+            "date": "2026-12-10",
+            "provenance": "https://t.me/scarab9/802"
+          },
+          {
+            "label": "Стартовый фарм · 0.5",
+            "url": "https://www.youtube.com/watch?v=t9r_Fg1h4Cc",
+            "note": "Архив. Ролик указан в описании фильтра GGG.",
+            "kind": "resource"
+          },
+          {
+            "label": "Фарм виспов и сундуков · 0.5.5",
+            "url": "https://www.youtube.com/watch?v=-2lzTPBq8b4",
+            "note": "Архив. Автор отметил, что стратегию исправили.",
+            "kind": "resource"
+          },
+          {
+            "label": "Maxroll · дерево Атласа",
+            "url": "https://maxroll.gg/poe2/atlas-tree/kp5rj80q",
+            "note": "Архив стратегии с виспами и сундуками.",
+            "kind": "resource",
+            "date": "2026-09-13",
+            "provenance": "https://t.me/scarab9/695"
+          },
+          {
+            "label": "Maxroll · экипировка",
+            "url": "https://maxroll.gg/poe2/planner/6dqc0vy5",
+            "note": "Архив декабря 2024 года.",
+            "kind": "resource",
+            "date": "2024-12-18",
+            "provenance": "https://t.me/scarab9/170"
+          },
+          {
+            "label": "Maxroll · бюджетный вариант",
+            "url": "https://maxroll.gg/poe2/planner/u3jwz03l",
+            "note": "Архив декабря 2024 года.",
+            "kind": "resource",
+            "date": "2024-12-18",
+            "provenance": "https://t.me/scarab9/170"
+          }
+        ],
+        "profile_and_evidence_pages": [],
+        "prior_research_links": [],
+        "prior_notes": "",
+        "limits": ""
+      },
+      "review": {
+        "before": "К 9 декабря опубликовал тир-лист и правила аукциона. Оценки билдов не означают личный выбор.",
+        "after": "Стартера на первую неделю выбирают зрители. 10 декабря Скаиба объявил аукцион после подкаста. Победитель пока не опубликован.",
+        "urls": [
+          "https://t.me/scarab9/792",
+          "https://t.me/scarab9/796",
+          "https://t.me/scarab9/803"
+        ]
       }
     }
   ],

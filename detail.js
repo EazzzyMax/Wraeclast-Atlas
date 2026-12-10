@@ -1,8 +1,38 @@
 (() => {
   'use strict';
 
-  function authorLinks({original, handle, id, name}) {
+  const playtestBadge = '<span class="tested" role="img" aria-label="Участвовал в плейтесте PoE 2 1.0" title="Участвовал в плейтесте PoE 2 1.0"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5" stroke-width="1.7"/><path d="m7.6 12.2 2.9 2.9 5.9-6.2" stroke-width="2.1"/></svg></span>';
+
+  function fitNames() {
+    const nodes = [...document.querySelectorAll('.author-name, .acd-name')];
+    for (const node of nodes) node.style.removeProperty('font-size');
+    const sizes = nodes.map(node => {
+      const available = node.clientWidth;
+      if (!available || node.scrollWidth <= available) return null;
+      const fixed = node.querySelector('.tested')?.offsetWidth || 0;
+      const ratio = (available - fixed - 3) / (node.scrollWidth - fixed);
+      return Math.floor(parseFloat(getComputedStyle(node).fontSize) * ratio * 10) / 10;
+    });
+    nodes.forEach((node, i) => { if (sizes[i]) node.style.fontSize = sizes[i] + 'px'; });
+  }
+  window.addEventListener('resize', fitNames);
+  document.fonts.addEventListener('loadingdone', fitNames);
+
+  const sites = {zizaran:'zizaran.com', kondyss:'kondyss.pl', yukidnk:'yukidnk.github.io',
+    ghazzytv:'ghazzytv.com', p4wnyhof:'p4wnyhof.com', asmodeusclips:'asmology.com'};
+  function siteIcon(id) {
+    const img = el('img', 'site-favicon');
+    img.alt = '';
+    img.width = img.height = 22;
+    img.src = 'assets/sites/' + id + (id === 'asmodeusclips' ? '.ico' : '.png');
+    return img;
+  }
+
+  const filterProfile = /^https:\/\/www\.pathofexile\.com\/account\/view-profile\/[^/?#]+\/item-filters$/;
+
+  function authorLinks({original, handle, id, name}, full = false) {
     const links = new Map([['YouTube', 'https://www.youtube.com/' + handle]]);
+    const titles = {website:'Личный сайт', filters:'Фильтры GGG', ninja:'poe.ninja · профиль'};
     const sheets = {
       madarapoe: /все лиги/, fubgun: /PoE2/, jungroan: /Jungroan Builds/,
       ruetoo: /PoE 2/, goratha: /общая таблица/, mas0ny11: /расчёты билдов/,
@@ -14,6 +44,14 @@
       const host = url.hostname.replace(/^www\./, '');
       const parts = url.pathname.split('/').filter(Boolean);
       const channel = parts[0] === 's' ? parts[1] : parts[0];
+      if (host === sites[id] && !links.has('website')) links.set('website', url.href);
+      if (host === 'poe.ninja' && parts[0] === 'poe2' &&
+          (parts[1] === 'profile' || parts[1] === 'builds' && parts.includes('character'))) {
+        links.set('ninja', url.href);
+        if (parts.includes('character')) titles.ninja = 'poe.ninja · архивный персонаж ' + decodeURIComponent(parts.at(-1));
+      }
+      if (full && host === 'reddit.com' && ['user','u'].includes(parts[0]) && parts[1])
+        links.set('Reddit', 'https://www.reddit.com/user/' + parts[1] + '/');
       if (host === 't.me' && /^\w{5,}$/.test(channel || '') && !links.has('Telegram'))
         links.set('Telegram', 'https://t.me/' + channel);
       if (host === 'twitch.tv' && parts.length === 1 && /^\w+$/.test(parts[0]))
@@ -28,20 +66,32 @@
       if (host === 'docs.google.com' && parts[0] === 'spreadsheets' && sheets[id]?.test(entry.label))
         links.set(id === 'jaytx' ? 'Таблица прокачки' : 'Таблица билдов', url.href);
     }
+    for (const source of original.sources) {
+      if (!['filters','ninja'].includes(source.shortcut) || !safeUrl(source.url)) continue;
+      if (source.shortcut === 'filters' && !filterProfile.test(source.url)) continue;
+      links.set(source.shortcut, source.url);
+      titles[source.shortcut] = source.shortcutTitle;
+    }
     const row = el('nav', 'author-links');
     row.setAttribute('aria-label', 'Ресурсы автора ' + name);
-    const order = ['youtube','telegram','twitch','discord','googlesheets','googledocs','mobalytics'];
+    const order = ['youtube','telegram','twitch','discord','reddit','googlesheets','googledocs','mobalytics','ninja','filters','website'];
     for (const [label, href] of links) {
       const service = label.startsWith('Таблица') ? 'googlesheets' :
         label.startsWith('Google Docs') ? 'googledocs' : label.toLowerCase();
-      const a = el('a', 'service-' + service);
+      const a = anchor('', href, 'service-' + service);
       a.style.order = order.indexOf(service);
-      a.title = service === 'googlesheets' ? 'Google Таблицы · ' + label : label;
+      a.title = service === 'googlesheets' ? 'Google Таблицы · ' + label : (titles[service] || label);
       a.setAttribute('aria-label', name + ' · ' + a.title);
       const icon = el('span');
       icon.setAttribute('aria-hidden', 'true');
-      a.append(icon);
-      a.href = href; a.target = '_blank'; a.rel = 'noopener noreferrer';
+      if (service === 'website') a.append(siteIcon(id));
+      else if (service === 'ninja') {
+        const logo = el('img', 'ninja-logo');
+        logo.alt = '';
+        logo.width = logo.height = 22;
+        logo.src = 'assets/services/ninja-logo.webp';
+        a.append(logo);
+      } else a.append(icon);
       row.append(a);
     }
     return row;
@@ -187,7 +237,7 @@
     }
 
     if (o.prior_notes || o.limits) {
-      const notes = section('Архив на 9 декабря · основания оценки');
+      const notes = section('Архив на 9 декабря');
       prose(notes, o.prior_notes);
       if (o.limits) notes.append(el('p', 'acd-limit', o.limits));
       frag.append(notes);
@@ -208,10 +258,35 @@
     return frag;
   }
   function fold(v) { return String(v || '').toLocaleLowerCase('ru').replace(/ё/g, 'е'); }
+  const platforms = {
+    'youtube.com':'youtube','youtu.be':'youtube','twitch.tv':'twitch','discord.gg':'discord',
+    'discord.com':'discord','t.me':'telegram','reddit.com':'reddit','mobalytics.gg':'mobalytics',
+    'x.com':'x','twitter.com':'x','instagram.com':'instagram','tiktok.com':'tiktok',
+    'patreon.com':'patreon','bilibili.com':'bilibili','vk.com':'vk','podcasts.apple.com':'applepodcasts',
+    'boosty.to':'boosty','linktr.ee':'linktree','facebook.com':'facebook','spotify.com':'spotify',
+    'github.com':'github','kick.com':'kick','steamcommunity.com':'steam','steampowered.com':'steam',
+    'soundcloud.com':'soundcloud','notion.site':'notion','naver.com':'naver','itch.io':'itchdotio',
+    'claude.ai':'claude','note.com':'note'
+  };
+  function sourceLink(label, href) {
+    const a = anchor(label, href, 'acd-platform');
+    const host = hostname(href);
+    const domain = Object.keys(platforms).find(d => host === d || host.endsWith('.' + d));
+    const service = host === 'poe.ninja' ? 'ninja' :
+      filterProfile.test(href) ? 'filters' :
+      host === 'docs.google.com' ?
+      (safeUrl(href).pathname.startsWith('/spreadsheets/') ? 'googlesheets' : 'googledocs') : platforms[domain];
+    const icon = el('span', 'source-icon', service ? '' : host.slice(0,1).toUpperCase());
+    icon.setAttribute('aria-hidden','true');
+    a.classList.add('service-' + (service || 'site'));
+    const owner = Object.keys(sites).find(id => sites[id] === host);
+    a.prepend(owner ? siteIcon(owner) : icon);
+    return a;
+  }
   function sourceRow(s) {
     const box = el('article', 'acd-source');
-    const top = anchor(s.label, s.url, 'acd-source-link');
-    top.append(svg('link'));
+    const top = sourceLink(s.label, s.url);
+    top.classList.add('acd-source-link');
     box.append(top);
     if (s.note) box.append(el('p', '', s.note));
     const meta = el('div', 'acd-source-meta');
@@ -225,7 +300,7 @@
       if (details) status.title = details;
       meta.append(status);
     }
-    if (safeUrl(s.provenance) && s.provenance !== s.url) meta.append(anchor('Откуда ссылка', s.provenance));
+    if (safeUrl(s.provenance) && s.provenance !== s.url) meta.append(sourceLink('Откуда ссылка', s.provenance));
     box.append(meta);
     return box;
   }
@@ -355,15 +430,11 @@
     const title = el('h2', 'acd-name', creator.name); title.id = 'acd-name'; bio.append(title);
     const meta = el('div', 'acd-authormeta');
     if (labels.languages[creator.lang]) meta.append(el('span', '', labels.languages[creator.lang]));
-    const rating = el('span', 'acd-weight', creator.weight == null ? 'Доверие пока не оценено' : 'Доверие ' + Number(creator.weight).toLocaleString('ru', {minimumFractionDigits: 2, maximumFractionDigits: 2}));
-    rating.title = 'Вес мнения в профильной теме: 0,50 — гипотеза или обзор, 0,75 — конкретный план с ограниченной проверкой, 1,00 — подтверждённый профильный опыт. Для отдельных авторов вес задан вручную.';
-    meta.append(rating); bio.append(meta); intro.append(avatar, bio);
+    bio.append(meta); intro.append(avatar, bio);
     if (creator.original.prerelease_hands_on_poe2_1_0.status === 'yes') {
-      const mark = el('span', 'tested', '✓');
-      mark.title = 'Участвовал в плейтесте PoE 2 1.0';
-      title.append(mark);
+      title.insertAdjacentHTML('beforeend', playtestBadge);
     }
-    head.append(bar, intro, authorLinks(creator));
+    head.append(bar, intro, authorLinks(creator, true));
     const tabs = el('div', 'acd-tabs'); tabs.setAttribute('role', 'tablist'); tabs.setAttribute('aria-label', 'Разделы карточки');
     for (const [key, name] of [['overview', 'Обзор'], ['sources', 'Источники (' + (creator.original.sources?.length || 0) + ')']]) {
       const b = btn(name, null, 'acd-tab', () => tab(state, key), name);
@@ -387,6 +458,7 @@
     document.body.append(dialog);
     document.documentElement.classList.add('acd-lock');
     dialog.showModal();
+    fitNames();
     dismiss.focus({ preventScroll: true });
   }
   function cleanup(state) {
@@ -406,5 +478,5 @@
     if (state.dialog.open) state.dialog.close();
     cleanup(state);
   }
-  window.AuthorDetail = { open, close, authorLinks };
+  window.AuthorDetail = { open, close, authorLinks, playtestBadge, fitNames };
 })();

@@ -14,7 +14,7 @@
  const roles={start:'Личный старт',lean:'Склоняется',recommend:'Советует',test:'Тестировал',endgame:'Поздний эндгейм',theory:'Теория',doubt:'Сомневается'};
  const fields={cls:'Класс',spec:'Восхождение',role:'Позиция автора'};
  const preferred=['skladic','fubgun','zizaran','poebota','dr3adful','madarapoe','jungroan','mistercop','kondyss','lowepe'];
- const nicks={magefist:'магeфист магефист мейджфист мейдж фист',mathilification:'матил матхил',jorgenpoe:'йорген джорген',aer0:'аэро аэрo',unclejay69:'анклджей анкл джей',forefinger404:'форфингер',asmodeusclips:'асмодеус',poebota:'поебота пое бота батон',fubgun:'фубган фубгун фабган фабгун',jungroan:'джангроан жангроан джангроуан',skladic:'складик',mistercop:'мистер коп мистеркоп коп',kingpinuwu:'кингпин',ronarray:'ронаррей',mordarim:'мордарим',zizaran:'зизаран зиз',madarapoe:'мадара',spicysushi:'спайси суши спайсисуши',ruetoo:'руету руэто руиту',cardiff:'кардифф кардиф',coldvision:'колдвижн колдвизион',dr3adful:'дредфул дредфулл dreadful',lowepe:'ловепе',kondyss:'кондис кондыс'};
+ const nicks={ckaiba9:'скайба скаиба скарабей скарабеевы мысли скарабьи мысли scarab9 ckaiba9 skaiba skyba',magefist:'магeфист магефист мейджфист мейдж фист',mathilification:'матил матхил',jorgenpoe:'йорген джорген',aer0:'аэро аэрo',unclejay69:'анклджей анкл джей',forefinger404:'форфингер',asmodeusclips:'асмодеус',poebota:'поебота пое бота батон',fubgun:'фубган фубгун фабган фабгун',jungroan:'джангроан жангроан джангроуан',skladic:'складик',mistercop:'мистер коп мистеркоп коп',kingpinuwu:'кингпин',ronarray:'ронаррей',mordarim:'мордарим',zizaran:'зизаран зиз',madarapoe:'мадара',spicysushi:'спайси суши спайсисуши',ruetoo:'руету руэто руиту',cardiff:'кардифф кардиф',coldvision:'колдвижн колдвизион',dr3adful:'дредфул дредфулл dreadful',lowepe:'ловепе',kondyss:'кондис кондыс'};
  const terms={Duelist:'дуалист дуэлянт дуэлист дуелист',Shadow:'шадоу',Ranger:'рейнджер охотница с луком',Huntress:'huntress охотница амазонка',Knight:'рыцарь',Infiltrator:'инфильтратор',Assassin:'ассасин',Deadeye:'снайпер',Witch:'ведьма',Druid:'друид',Warrior:'вар воин',Mercenary:'наемник',Monk:'монах',Sorceress:'сорка',Ловушки:'траппер трапер трапы ловушки ловушками trap trapper traps',Мечи:'мечник мечами sword swords','Миньоны':'миньонщик приспешники summoner minions',Cyclone:'циклон вихрь',Тотемы:'тотемщик totems'};
  const stateDefault={tab:'catalog',build:'',buildClass:'',buildSpec:'',buildQ:'',buildSort:'',act1:false,ownStart:false,ownTest:false,q:'',cls:'',spec:'',arch:'',role:'',play:false,fav:false,sort:'default',group:'none',mapMode:'start',mapClass:'',mapAxis:'class'};
  const empty=()=>({...stateDefault});
@@ -38,7 +38,7 @@
   if(!specs.includes(s.spec))s.spec='';
   s.arch=params.get('direction')||'';
   if(!archs.includes(s.arch))s.arch='';
-  if(!['default','alpha','weight','sources'].includes(s.sort))s.sort='default';
+  if(!['default','alpha','sources'].includes(s.sort))s.sort='default';
   if(!['none','language','class','spec','role'].includes(s.group))s.group='none';
   state=s;
  }
@@ -69,7 +69,6 @@
   return creators.filter(isMatch).sort((a,b)=>{
    if(state.sort==='alpha')return a.name.localeCompare(b.name,'ru',{sensitivity:'base'});
    if(state.sort==='sources')return b.original.sources.length-a.original.sources.length||defaultCompare(a,b);
-   if(state.sort==='weight')return b.weight-a.weight||defaultCompare(a,b);
    return defaultCompare(a,b);
   });
  }
@@ -113,7 +112,7 @@
   const who=state.group==='spec'&&pick?.spec?[pick.classId,pick.spec,pick.build].filter(Boolean).join(' → '):pick?nameClass(pick.classId)||pick.archetypes[0]||pick.build:'';
   const status=pick?roles[pick.role]:'Личный старт не подтверждён';
   const bookmarked=saved.has(c.id);
-  return '<article class="person" data-person="'+c.id+'"><div class="card-body"><div class="identity"><div class="avatar" aria-hidden="true">'+escape(c.name.slice(0,1))+'<img alt="" loading="lazy" width="46" height="46" src="assets/avatars/'+encodeURIComponent(c.handle.slice(1).toLowerCase())+'.webp"></div><div class="namebox"><button class="author-name" type="button" data-action="open" data-id="'+c.id+'" aria-label="Открыть профиль '+escape(c.name)+'">'+escape(c.name)+(c.original.prerelease_hands_on_poe2_1_0.status==='yes'?'<span class="tested" title="Участвовал в плейтесте PoE 2 1.0">✓</span>':'')+'</button><div class="meta"><span class="card-language" title="'+languages[c.lang]+'"><img src="assets/flags/'+flagFiles[c.lang]+'.svg" width="18" height="13" alt="">'+langCodes[c.lang]+'</span><span class="sep">·</span><span class="weight" title="Коэффициент доверия в профильной теме">'+ico('gem')+' <b>'+pct(c.weight)+'</b></span></div></div><button class="fav-btn" type="button" data-action="fav" data-id="'+c.id+'" aria-pressed="'+bookmarked+'" aria-label="'+(bookmarked?'Убрать из избранного':'В избранное')+' — '+escape(c.name)+'">'+ico('bookmark')+'</button></div>'+startHTML+(pick?.role==='start'?'':'<div class="card-pick">'+(who?'<span class="class-label" data-class="'+escape(pick.classId)+'">'+escape(who)+'</span>':'')+'<span class="role-label">'+escape(status)+'</span></div>')+'<p class="card-summary">'+escape(c.summary)+'</p></div>'+window.AuthorDetail.authorLinks(c).outerHTML+'</article>';
+  return '<article class="person" data-person="'+c.id+'"><div class="card-body"><div class="identity"><div class="avatar" aria-hidden="true">'+escape(c.name.slice(0,1))+'<img alt="" loading="lazy" width="46" height="46" src="assets/avatars/'+encodeURIComponent(c.handle.slice(1).toLowerCase())+'.webp"></div><div class="namebox"><button class="author-name" type="button" data-action="open" data-id="'+c.id+'" aria-label="Открыть профиль '+escape(c.name)+'">'+escape(c.name)+(c.original.prerelease_hands_on_poe2_1_0.status==='yes'?window.AuthorDetail.playtestBadge:'')+'</button><div class="meta"><span class="card-language" title="'+languages[c.lang]+'"><img src="assets/flags/'+flagFiles[c.lang]+'.svg" width="18" height="13" alt="">'+langCodes[c.lang]+'</span></div></div><button class="fav-btn" type="button" data-action="fav" data-id="'+c.id+'" aria-pressed="'+bookmarked+'" aria-label="'+(bookmarked?'Убрать из избранного':'В избранное')+' — '+escape(c.name)+'">'+ico('bookmark')+'</button></div>'+startHTML+(pick?.role==='start'?'':'<div class="card-pick">'+(who?'<span class="class-label" data-class="'+escape(pick.classId)+'">'+escape(who)+'</span>':'')+'<span class="role-label">'+escape(status)+'</span></div>')+'<p class="card-summary">'+escape(c.summary)+'</p></div>'+window.AuthorDetail.authorLinks(c).outerHTML+'</article>';
  }
  function groupRows(list){
   const buckets=new Map();
@@ -133,6 +132,7 @@
   if(!n){$('cards').innerHTML='<div class="empty"><h3>'+(state.fav&&!saved.size?'В избранном пока пусто':'Совпадений пока нет')+'</h3><p>'+(state.fav&&!saved.size?'Нажми на закладку в карточке автора.':'Попробуй убрать один из фильтров или изменить запрос.')+'</p><button type="button" data-action="reset">Показать всех авторов</button></div>';return}
   const grid=(ls,key)=>'<div class="cardgrid">'+ls.map(c=>card(c,key)).join('')+'</div>';
   $('cards').innerHTML=state.group==='none'?grid(list,''):groupRows(list).map(([k,ls])=>'<h3 class="group-title">'+escape(k)+' <small>'+ls.length+'</small></h3>'+grid(ls,k)).join('');
+  window.AuthorDetail.fitNames();
  }
  function openAuthor(id,add=true){
   const c=creators.find(x=>x.id===id);if(!c||!window.AuthorDetail)return;

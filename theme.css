@@ -120,7 +120,7 @@
   color: var(--green); background: var(--positive); border-color: #4f6e55;
 }
 [data-theme="dark"] .e-status.good { color: var(--green) }
-[data-theme="dark"] .person:hover { border-color: var(--selected-line); box-shadow: none }
+[data-theme="dark"] .person:hover { background-color: color-mix(in srgb, var(--surface) 95%, white) }
 [data-theme="dark"] :is(.qf, .fav-btn, .op-mode, .op-class, .op-catalog-link,
   .acd-iconbtn, .acd-copy, .mx-scroll button):hover {
   color: var(--ink);
@@ -158,14 +158,17 @@
 [data-theme="dark"] .mx-scroll button { background: #362e24; border-color: #795d40 }
 [data-theme="dark"] .mx-scroll button strong { color: var(--gold) }
 
-.tested {
-  display:inline-grid; place-items:center; position:relative; z-index:2;
-  width:1.25em; height:1.25em; margin-inline-start:.42em; vertical-align:middle;
-  border-radius:50%; background:#dceede; color:#245637; cursor:help;
-  font:700 .78rem/1 system-ui; letter-spacing:0;
+.author-name, .acd h2.acd-name {
+  display:flex;align-items:center;white-space:nowrap;width:100%;min-width:0;
 }
-[data-theme="dark"] .tested {background:#304737;color:#afe4b9}
-.acd-name .tested {font-size:1rem}
+.acd-titleblock {flex:1}
+.tested {
+  position:relative;z-index:2;flex:none;display:inline-flex;align-items:center;
+  width:23px;padding-left:5px;box-sizing:border-box;color:#925716;opacity:.72;
+}
+.tested svg {display:block;width:100%;height:auto}
+[data-theme="dark"] .tested {color:#f6bd69}
+.acd-name .tested {width:32px;padding-left:7px}
 [data-theme="dark"] select {color-scheme:dark}
 [data-theme="dark"] select option {background:#242420;color:#eee9de}
 @supports (appearance:base-select) {
@@ -215,3 +218,75 @@
 [data-theme="dark"] .service-googlesheets {--brand:#55cc91}
 .service-mobalytics {--logo:url("assets/services/mobalytics.svg");--brand:#773ac6}
 [data-theme="dark"] .service-mobalytics {--brand:#cb95ff}
+
+.acd .acd-source a.acd-platform {
+  display:inline-flex; align-items:flex-start; gap:.48em; max-width:100%;
+  color:var(--brand,var(--ad-accent)); text-decoration:none; overflow-wrap:anywhere;
+}
+.acd .acd-source a.acd-platform:hover {filter:brightness(.82)}
+[data-theme="dark"] .acd .acd-source a.acd-platform:hover {filter:brightness(1.22)}
+.source-icon {flex:none;width:1.15em;height:1.15em;margin-top:.16em;background:currentColor;mask:var(--logo) center/contain no-repeat}
+.service-site .source-icon {mask:none;background:none;border:1px solid;border-radius:4px;text-align:center;font:bold .85em/1.1 system-ui;width:1.35em;height:1.35em}
+.service-reddit {--logo:url("assets/services/reddit.svg");--brand:#bc3900}
+[data-theme="dark"] .service-reddit {--brand:#ff814e}
+.service-tiktok {--logo:url("assets/services/tiktok.svg");--brand:#00676c}
+[data-theme="dark"] .service-tiktok {--brand:#60e9e9}
+.service-x {--logo:url("assets/services/x.svg");--brand:#242424}
+[data-theme="dark"] .service-x {--brand:#f2f2f2}
+.service-instagram {--logo:url("assets/services/instagram.svg");--brand:#b5226d}
+[data-theme="dark"] .service-instagram {--brand:#ff88bc}
+.service-patreon {--logo:url("assets/services/patreon.svg");--brand:#b6332a}
+[data-theme="dark"] .service-patreon {--brand:#ff8a78}
+.service-bilibili {--logo:url("assets/services/bilibili.svg");--brand:#006f99}
+[data-theme="dark"] .service-bilibili {--brand:#69d6ff}
+.service-vk {--logo:url("assets/services/vk.svg");--brand:#125daa}
+[data-theme="dark"] .service-vk {--brand:#72b5ff}
+.service-applepodcasts {--logo:url("assets/services/applepodcasts.svg");--brand:#8132af}
+[data-theme="dark"] .service-applepodcasts {--brand:#d295ff}
+.service-boosty {--logo:url("assets/services/boosty.svg");--brand:#ac4700}
+[data-theme="dark"] .service-boosty {--brand:#ff9955}
+.service-linktree {--logo:url("assets/services/linktree.svg");--brand:#216c26}
+[data-theme="dark"] .service-linktree {--brand:#84e982}
+.service-facebook {--logo:url("assets/services/facebook.svg");--brand:#1254b4}
+[data-theme="dark"] .service-facebook {--brand:#78afff}
+.service-spotify {--logo:url("assets/services/spotify.svg");--brand:#126b34}
+[data-theme="dark"] .service-spotify {--brand:#63df90}
+.service-github {--logo:url("assets/services/github.svg");--brand:#242424}
+[data-theme="dark"] .service-github {--brand:#f2f2f2}
+.service-kick {--logo:url("assets/services/kick.svg");--brand:#307300}
+[data-theme="dark"] .service-kick {--brand:#8ae845}
+.service-steam {--logo:url("assets/services/steam.svg");--brand:#205685}
+[data-theme="dark"] .service-steam {--brand:#87c6ff}
+.service-soundcloud {--logo:url("assets/services/soundcloud.svg");--brand:#b53b00}
+[data-theme="dark"] .service-soundcloud {--brand:#ff9059}
+.service-notion {--logo:url("assets/services/notion.svg");--brand:#252525}
+[data-theme="dark"] .service-notion {--brand:#eaeaea}
+.service-naver {--logo:url("assets/services/naver.svg");--brand:#087536}
+[data-theme="dark"] .service-naver {--brand:#69da87}
+.service-itchdotio {--logo:url("assets/services/itchdotio.svg");--brand:#b33535}
+[data-theme="dark"] .service-itchdotio {--brand:#ff8989}
+.service-claude {--logo:url("assets/services/claude.svg");--brand:#9f452c}
+[data-theme="dark"] .service-claude {--brand:#ee987b}
+.service-note {--logo:url("assets/services/note.svg");--brand:#256c59}
+[data-theme="dark"] .service-note {--brand:#79d8bb}
+.service-website {--logo:url("assets/services/website.svg");--brand:#106c80}
+[data-theme="dark"] .service-website {--brand:#63c6de}
+.service-filters {--logo:url("assets/services/filters.svg");--brand:#925716}
+[data-theme="dark"] .service-filters {--brand:#f6bd69}
+
+.author-links .ninja-logo {display:block;object-fit:contain}
+
+.person, .author-name::after, a[href], a[href] :is(img,span,svg,path),
+button:enabled, button:enabled :is(svg,path,span), select:enabled, summary,
+label.check, .tested { cursor: pointer; }
+.service-ninja {--brand:#29313a}
+[data-theme=dark] .service-ninja {--brand:#9b9b9b}
+
+.acd .service-ninja {--brand:#415574}
+[data-theme=dark] .acd .service-ninja {--brand:#b6cce9}
+.acd-platform.service-ninja .source-icon {mask:none;background:transparent url("assets/services/ninja-logo.webp") center/contain no-repeat}
+
+.site-favicon {display:block;object-fit:contain;border-radius:4px}
+.acd-platform .site-favicon {width:1.15em;height:1.15em;margin-top:.16em;flex:none}
+
+.cardgrid > .person:is(:hover, :focus-within) { transform:none; translate:none; box-shadow:none; transition-property:background-color; }
