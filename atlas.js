@@ -215,6 +215,49 @@
  matchMedia('(min-width:851px)').addEventListener('change',()=>{if($('filters').classList.contains('is-open'))showFilters(false)});
  window.addEventListener('popstate',()=>{if(!ready)return;const wanted=new URLSearchParams(location.search).get('author');if(openId!==wanted&&openId){openId='';window.AuthorDetail?.close()}readURL();render();if(wanted&&!openId)openAuthor(wanted,false)});
  window.addEventListener('storage',e=>{if(e.key===favoriteKey){try{saved=new Set(JSON.parse(e.newValue||'[]'));render()}catch{}}});
+ function initReviews(){
+  const labels={start:'Новый личный старт',detail:'Изменение плана',opinion:'Мнение или гайд',none:'Без новых подтверждений',limited:'Ограниченный доступ'};
+  const order=Object.keys(labels);
+  const rows=creators.filter(c=>c.review).sort((a,b)=>order.indexOf(a.review.change)-order.indexOf(b.review.change)||a.name.localeCompare(b.name,'ru'));
+  if(!rows.length)return;
+  const menu=$('review-type'),query=$('review-query'),list=$('review-list'),panel=$('updates');
+  const count=type=>rows.filter(c=>c.review.change===type).length;
+  menu.add(new Option('Все авторы',''));
+  for(const type of order)menu.add(new Option(labels[type]+' · '+count(type),type));
+  $('update-count').textContent=count('start')+' новых стартов';
+  function paint(){
+   const words=norm(query.value).trim().split(/\s+/).filter(Boolean);
+   const matches=rows.filter(c=>(!menu.value||menu.value===c.review.change)&&words.every(w=>norm([c.name,c.handle,nicks[c.id],c.review.before,c.review.after].join(' ')).includes(w)));
+   $('review-total').textContent=matches.length+' из '+rows.length;
+   list.replaceChildren();
+   for(const c of matches){
+    const row=document.createElement('article'),head=document.createElement('div');
+    const author=document.createElement('button');
+    author.type='button';author.textContent=c.name;author.onclick=()=>openAuthor(c.id);
+    const tag=document.createElement('small');tag.textContent=labels[c.review.change];
+    head.append(author,tag);row.append(head);
+    for(const [label,content] of [['9 дек.',c.review.before],['10 дек.',c.review.after]]){
+     const p=document.createElement('p'),date=document.createElement('b');
+     date.textContent=label;p.append(date,content);row.append(p);
+    }
+    for(const url of c.review.urls){
+     const source=c.original.sources.find(s=>s.url===url);
+     if(!source||!/^https:\/\//.test(url))continue;
+     const a=document.createElement('a');a.href=url;a.target='_blank';a.rel='noopener noreferrer';
+     a.textContent=source.label;row.append(a);
+    }
+    list.append(row);
+   }
+   list.scrollTop=0;
+  }
+  menu.onchange=query.oninput=paint;
+  panel.hidden=false;
+  panel.ontoggle=()=>{if(panel.open&&!list.childElementCount)paint()};
+  function jump(){
+   if(location.hash==='#updates'){panel.open=true;paint();panel.scrollIntoView()}
+  }
+  window.addEventListener('hashchange',jump);jump();
+ }
  async function init(){
   try{
    const r=await fetch('data.json');if(!r.ok)throw Error('data');const data=await r.json();
@@ -225,7 +268,7 @@
    window.Starters.init($('starters'),data.starters||[],creators,classes,(patch,method='replaceState')=>{
     Object.assign(state,patch);writeURL(method);
    });
-   controls();readURL();ready=true;render();const id=new URLSearchParams(location.search).get('author');if(id)openAuthor(id,false);
+   controls();readURL();ready=true;render();initReviews();const id=new URLSearchParams(location.search).get('author');if(id)openAuthor(id,false);
   }catch(e){$('cards').innerHTML='<div class="empty"><h3>Справочник не загрузился</h3><p>Попробуй обновить страницу.</p><button type="button" id="again">Обновить</button></div>';$('again').onclick=()=>location.reload()}
  }
  init();

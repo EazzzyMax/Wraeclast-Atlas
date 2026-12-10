@@ -121,6 +121,20 @@
     const c = state.creator, o = c.original || {};
     const frag = document.createDocumentFragment();
     if (c.summary) frag.append(el('p', 'acd-lead', c.summary));
+    if (c.review) {
+      const update = section('По сравнению с 9 декабря');
+      update.append(el('p', '', c.review.before));
+      if (c.review.after !== c.summary) update.append(el('p', '', c.review.after));
+      for (const url of c.review.urls) {
+        const item = o.sources.find(s => s.url === url);
+        if (item) {
+          const line = el('p');
+          line.append(anchor(item.label, url, 'acd-pick-source'));
+          update.append(line);
+        }
+      }
+      frag.append(update);
+    }
     if (c.picks?.length) {
       const box = section('Классы и билды');
       for (const pick of c.picks) {
@@ -150,7 +164,7 @@
     events.append(eventRow('ExileCon 2026 · Окленд', o.exilecon_2026_auckland), eventRow('Предрелизный плейтест 1.0', o.prerelease_hands_on_poe2_1_0));
     frag.append(events);
     if (o.prior_notes || o.limits) {
-      const notes = section('Комментарий и основания оценки');
+      const notes = section('Архив на 9 декабря · основания оценки');
       prose(notes, o.prior_notes);
       if (o.limits) notes.append(el('p', 'acd-limit', o.limits));
       frag.append(notes);
@@ -179,6 +193,7 @@
     if (s.note) box.append(el('p', '', s.note));
     const meta = el('div', 'acd-source-meta');
     meta.append(el('span', '', hostname(s.url)));
+    if (s.date) meta.append(el('span', '', s.date));
     const check = s.link_check || {};
     if (labels.checks[check.result]) {
       const status = el('span', 'acd-status', labels.checks[check.result]);

@@ -2,16 +2,24 @@
 <html lang="ru">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#211f1c">
+<script src="theme.js"></script>
 <title>Атлас стартеров — Path of Exile 2</title><meta name="description" content="Кого выбирают авторы к старту Path of Exile 2: классы, сборки, плейтесты и первоисточники.">
 <link rel="icon" href="brand.svg" type="image/svg+xml"><link rel="stylesheet" href="assets/fonts/fonts.css"><link rel="stylesheet" href="atlas.css"><link rel="stylesheet" href="detail.css"><link rel="stylesheet" href="opinions.css">
 <script defer src="detail.js"></script><script defer src="opinions.js"></script><link rel="stylesheet" href="starters.css"><script defer src="starters.js"></script><script defer src="matrix.js"></script><script defer src="atlas.js"></script>
+<link rel="stylesheet" href="theme.css">
 </head>
 <body>
 <a class="skip" href="#workspace">К каталогу</a>
 <header class="masthead"><div class="wrap mastinner">
 <a class="brand" href="./" aria-label="Wraeclast Atlas, главная"><img src="brand.svg" width="39" height="39" alt=""><span>Wraeclast <b>Atlas</b></span></a>
 <nav class="topnav" aria-label="Разделы"><button type="button" id="nav-catalog" class="nav-item on" aria-pressed="true">Каталог авторов</button><button type="button" id="nav-map" class="nav-item" aria-pressed="false">Карта мнений</button><button type="button" id="nav-starters" class="nav-item" aria-pressed="false">Стартеры</button><button id="nav-matrix" type="button" class="nav-item" aria-pressed="false">Матрица</button></nav>
+<div class="mast-actions">
 <button id="top-fav" type="button" class="saved" aria-pressed="false"><span data-icon="bookmark"></span><span>Избранное</span><b id="fav-count">0</b></button>
+<button id="theme-toggle" type="button" aria-label="Тёмная тема" aria-pressed="false" hidden>
+<svg aria-hidden="true" class="svg-ico theme-moon" viewBox="0 0 24 24"><path d="M21 13a9 9 0 0 1-10-10 9.1 9.1 0 1 0 10 10Z"/></svg>
+<svg aria-hidden="true" class="svg-ico theme-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19m0-14-1.5 1.5m-11 11L5 19"/></svg>
+</button>
+</div>
 </div></header>
 <section class="hero" aria-labelledby="title"><div class="heroart" aria-hidden="true"></div><div class="wrap hero-inner">
 <div class="eyebrow light"><span class="fine-line"></span> PATH OF EXILE 2 <i></i> ПАТЧ 1.0</div>
@@ -20,7 +28,16 @@
 <div class="hero-stats" id="hero-stats"><span><strong>65</strong> авторов</span><span><strong>22</strong> на плейтестах</span><span><strong>16</strong> на ExileCon</span></div>
 </div></section>
 <main id="workspace" class="wrap workspace">
-<div class="editionline"><span class="edition"><span data-icon="calendar"></span> Срез на <time datetime="2026-12-09">9 декабря 2026</time></span><a class="export" href="data.json" download="PoE2-1.0-atlas.json"><span data-icon="download"></span> <span>Данные для агента</span></a></div>
+<div class="editionline"><span class="edition"><span data-icon="calendar"></span> Срез на <time datetime="2026-12-10">10 декабря 2026</time></span><a class="export" href="data.json" download="PoE2-1.0-atlas.json"><span data-icon="download"></span> <span>Данные для агента</span></a></div>
+<details id="updates" hidden>
+  <summary>Что изменилось с 9 декабря <span id="update-count"></span></summary>
+  <div class="review-controls">
+    <select aria-label="Вид изменений" id="review-type"></select>
+    <input type="search" id="review-query" placeholder="Автор или билд" aria-label="Поиск в изменениях">
+    <span id="review-total" role="status"></span>
+  </div>
+  <div id="review-list" tabindex="0" role="region" aria-label="Изменения по авторам"></div>
+</details>
 <section id="catalog" aria-labelledby="catalog-title">
 <div class="catalog-head"><div class="headtitle"><h2 id="catalog-title">Каталог авторов</h2></div>
 <label class="searchbox"><span data-icon="search"></span><input id="q" type="search" placeholder="Автор, класс или умение" aria-label="Поиск по автору, классу или умению" autocomplete="off"><kbd>/</kbd></label></div>

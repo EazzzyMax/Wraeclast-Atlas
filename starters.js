@@ -92,9 +92,12 @@ window.Starters=(()=>{
         }).join(' / ')};
     });
   }
-  function results(){
+  function matchingFamilies(){
     const words=norm(state.buildQ||'').trim().split(/\s+/).filter(Boolean);
-    const rows=families(builds.filter(b=>(!state.buildClass||b.cls===state.buildClass)&&(!state.buildSpec||b.spec===state.buildSpec)&&Object.keys(quick).every(k=>!state[k]||has(b,k))&&words.every(w=>b.search.includes(w))));
+    return families(builds.filter(b=>(!state.buildClass||b.cls===state.buildClass)&&(!state.buildSpec||b.spec===state.buildSpec)&&Object.keys(quick).every(k=>!state[k]||has(b,k))&&words.every(w=>b.search.includes(w))));
+  }
+  function results(){
+    const rows=matchingFamilies();
     if(state.buildSort==='authors')rows.sort((a,b)=>authors(b,'start').length-authors(a,'start').length);
     if(state.buildSort==='tests')rows.sort((a,b)=>authors(b,'test').length-authors(a,'test').length);
     if(state.buildSort==='name')rows.sort((a,b)=>a.title.localeCompare(b.title,'ru'));
@@ -119,7 +122,13 @@ window.Starters=(()=>{
       (first?'<div class="sb-primary">'+esc(people.get(first.author)?.name||first.author)+' · '+esc(roles[first.kind])+' '+source(first)+'</div>':'')+'</section>'+
       sections.map(([title,list])=>list.length?'<section><h3>'+title+'</h3>'+evidenceList(list)+'</section>':title==='Что проверено'?'<section><h3>'+title+'</h3><p>Для этой сборки в подборке пока нет записи личного теста 1.0.</p></section>':'').join('')+'</article>';
   }
-  function render(s){state=s;const b=byId.get(s.build);if(b)detail(b);else catalog()}
+  function render(s){
+    state=s;
+    const group=byId.get(s.build);
+    if(!group){catalog();return}
+    const filtered=matchingFamilies().find(b=>b.id===group.id);
+    detail(filtered||group);
+  }
   function focusSearch(){if(state.build){update({build:''},'pushState');catalog()}root.querySelector('#sb-search')?.focus()}
   function init(container,data,creators,classNames,onChange){
     root=container;people=new Map(creators.map(c=>[c.id,c]));classes=classNames;save=onChange;
@@ -129,7 +138,12 @@ window.Starters=(()=>{
       byId.set(group.id,group);
       for(const v of group.variants||[])byId.set(v.id,group);
     }
-    for(const c of creators)c.starterBuilds=families(builds).filter(b=>b.evidence.some(e=>exact(e)&&e.author===c.id)).map(b=>({id:b.id,title:[b.title,b.spec||displayClass(b)].join(' · ')}));
+    for(const c of creators)c.starterBuilds=[...new Set(byId.values())].flatMap(b=>{
+      const own=(b.variants||[b]).filter(v=>v.evidence.some(e=>exact(e)&&e.author===c.id));
+      if(!own.length)return [];
+      const labels=[...new Set(own.map(v=>v.spec||displayClass(v)))];
+      return [{id:b.id,title:[b.title,labels.join(' / ')].join(' · ')}];
+    });
     root.addEventListener('input',e=>{if(e.target.id==='sb-search'){update({buildQ:e.target.value});results()}});
     root.addEventListener('change',e=>{
       const k=e.target.dataset.filter;if(!k)return;
