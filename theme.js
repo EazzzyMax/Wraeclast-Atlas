@@ -33,3 +33,15 @@
     });
   });
 })();
+
+(() => {
+  if (window.self !== window.top) return;
+  const root = document.documentElement;
+  root.classList.add('atlas-shadow');
+  function moveShadow() {
+    root.style.setProperty('--shadow-y', -Math.max(0, window.scrollY) / 5 + 'px');
+  }
+  window.addEventListener('scroll', moveShadow, {passive:true});
+  window.addEventListener('pageshow', moveShadow);
+  moveShadow();
+})();

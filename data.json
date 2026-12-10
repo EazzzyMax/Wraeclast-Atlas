@@ -14420,6 +14420,219 @@
           "https://t.me/scarab9/803"
         ]
       }
+    },
+    {
+      "id": "talamoana",
+      "name": "Tala Moana",
+      "handle": "@TalaMoana",
+      "lang": "ru",
+      "weight": null,
+      "summary": "Выбирает между Duelist и Shadow. На старт 1.0 планирует эфиры по 3–4 часа. Класс, восхождение и основной навык пока не объявил.",
+      "picks": [
+        {
+          "role": "lean",
+          "classId": "Duelist",
+          "spec": "",
+          "build": "",
+          "archetypes": [],
+          "source": "https://t.me/talamoan/874",
+          "date": "2026-12-10"
+        },
+        {
+          "role": "lean",
+          "classId": "Shadow",
+          "spec": "",
+          "build": "",
+          "archetypes": [],
+          "source": "https://t.me/talamoan/874",
+          "date": "2026-12-10"
+        }
+      ],
+      "original": {
+        "name": "Tala Moana",
+        "language_group": "Русскоязычные",
+        "weight": null,
+        "prerelease_hands_on_poe2_1_0": {
+          "status": "unknown",
+          "note": "",
+          "url": "",
+          "other_evidence": []
+        },
+        "sources": [
+          {
+            "label": "YouTube · Tala Moana",
+            "url": "https://www.youtube.com/@TalaMoana",
+            "note": "Канал с гайдами по PoE 2 и другим играм.",
+            "kind": "channel",
+            "provenance": "https://t.me/talamoan"
+          },
+          {
+            "label": "Telegram · Tala Moana",
+            "url": "https://t.me/talamoan",
+            "note": "Анонсы стримов, планы и обновления сборок.",
+            "kind": "channel",
+            "provenance": "https://www.youtube.com/@TalaMoana"
+          },
+          {
+            "label": "Twitch · TalaMoana2",
+            "url": "https://www.twitch.tv/talamoana2",
+            "note": "Основной канал прямых эфиров.",
+            "kind": "channel",
+            "provenance": "https://t.me/talamoan"
+          },
+          {
+            "label": "Discord · Tala Moana",
+            "url": "https://discord.gg/rfpfxv7j4M",
+            "note": "Сервер из описания Telegram-канала. Приглашение проверено 11 декабря.",
+            "kind": "channel",
+            "provenance": "https://t.me/talamoan",
+            "link_check": {
+              "result": "invite_valid",
+              "invite_name": "Tala Moana",
+              "status": 200
+            }
+          },
+          {
+            "label": "Telegram · Tala Moana Chat",
+            "url": "https://t.me/+IJ0l_3QyMmpkYmZi",
+            "note": "Чат сообщества из описания канала.",
+            "kind": "channel",
+            "provenance": "https://t.me/talamoan"
+          },
+          {
+            "label": "Старт 1.0 · Duelist или Shadow",
+            "url": "https://t.me/talamoan/874",
+            "note": "Подтвердил участие в старте и планы на эфиры по 3–4 часа. В конце публикации спрашивает зрителей, кого из двух выбрать.",
+            "kind": "resource",
+            "date": "2026-12-10"
+          },
+          {
+            "label": "Ответ про STR-стакера",
+            "url": "https://t.me/talamoan/874?comment=684815",
+            "note": "В обсуждении старта низко оценил собственную прошлую сборку через силу. Это не рекомендация на 1.0.",
+            "kind": "resource",
+            "date": "2026-12-10"
+          },
+          {
+            "label": "poe.ninja · mrshock3d#6920",
+            "url": "https://poe.ninja/poe2/profile/mrshock3d-6920",
+            "note": "Игровой аккаунт подтверждён ссылками автора на TalaSTR и TalaKoalaa. Персонаж 1.0 пока не установлен.",
+            "kind": "resource",
+            "provenance": "https://t.me/talamoan/680",
+            "shortcut": "ninja",
+            "shortcutTitle": "poe.ninja · mrshock3d#6920"
+          },
+          {
+            "label": "Профиль GGG · mrshock3d#6920",
+            "url": "https://www.pathofexile.com/account/view-profile/mrshock3d-6920",
+            "note": "Аккаунт из публикаций автора.",
+            "kind": "resource",
+            "provenance": "https://t.me/talamoan/486"
+          },
+          {
+            "label": "Список GGG · только PoE 1",
+            "url": "https://www.pathofexile.com/account/view-profile/mrshock3d-6920/item-filters",
+            "note": "На 11 декабря опубликован только TalaVeryStrict для PoE 1 PC. Публичных фильтров PoE 2 в списке нет.",
+            "kind": "resource",
+            "provenance": "https://t.me/talamoan/593"
+          },
+          {
+            "label": "TalaSTR · первый день 0.5",
+            "url": "https://t.me/talamoan/677",
+            "note": "Ход кампании и подготовка к переходу на сборку через силу.",
+            "kind": "resource",
+            "date": "2026-05-30"
+          },
+          {
+            "label": "TalaSTR · прогрессия 0.5",
+            "url": "https://t.me/talamoan/680",
+            "note": "Сетап и нюансы Molten Blast.",
+            "kind": "resource",
+            "date": "2026-06-02"
+          },
+          {
+            "label": "Gemling Legionnaire · 0.5",
+            "url": "https://t.me/talamoan/707",
+            "note": "Черновой вариант сборки и ссылка на PoB.",
+            "kind": "resource",
+            "date": "2026-06-20"
+          },
+          {
+            "label": "TalaKoalaa · второй день 0.4",
+            "url": "https://t.me/talamoan/486",
+            "note": "Переход на энергетический щит и ссылка на персонажа.",
+            "kind": "resource",
+            "date": "2025-12-15"
+          },
+          {
+            "label": "Убежище автора · Canal Hideout",
+            "url": "https://t.me/talamoan/33",
+            "note": "Файл для импорта и инструкция. Архив 2025 года.",
+            "kind": "resource",
+            "date": "2025-02-01"
+          },
+          {
+            "label": "Gemling Legionnaire · Раскаты грома",
+            "url": "https://www.youtube.com/watch?v=JkHLDAHAd3E&t=118s",
+            "note": "С 1:58 автор предупреждает о зависимости сборки от сочетания механик. Архив 0.5.",
+            "kind": "resource",
+            "date": "2026-06-22"
+          },
+          {
+            "label": "Titan · сборка через силу",
+            "url": "https://www.youtube.com/watch?v=bDztx-wkikI",
+            "note": "Гайд 0.5. В описании указан персонаж TalaSTR.",
+            "kind": "resource",
+            "date": "2026-06-03"
+          },
+          {
+            "label": "Titan · фарм в 0.5",
+            "url": "https://www.youtube.com/watch?v=kEENBSDKhjc",
+            "note": "В описании три варианта PoB.",
+            "kind": "resource",
+            "date": "2026-06-11"
+          },
+          {
+            "label": "Sorceress · старт 0.5",
+            "url": "https://www.youtube.com/watch?v=mWLkpJEzIcc",
+            "note": "Архивный гайд для предыдущей лиги.",
+            "kind": "resource",
+            "date": "2026-05-27"
+          },
+          {
+            "label": "Sorceress · Кольцо льда",
+            "url": "https://www.youtube.com/watch?v=av7f6Uzigro",
+            "note": "В описании указан персонаж TalaKoalaa. Архив 0.4.",
+            "kind": "resource",
+            "date": "2025-12-29"
+          },
+          {
+            "label": "poe.ninja · TalaSTR",
+            "url": "https://poe.ninja/poe2/builds/runesofaldur/character/mrshock3d-6920/TalaSTR",
+            "note": "Снимок персонажа Runes of Aldur.",
+            "kind": "resource",
+            "provenance": "https://t.me/talamoan/680"
+          },
+          {
+            "label": "poe.ninja · TalaKoalaa",
+            "url": "https://poe.ninja/poe2/profile/mrshock3d-6920/character/TalaKoalaa",
+            "note": "Персонаж из публикации о втором дне лиги 0.4.",
+            "kind": "resource",
+            "provenance": "https://t.me/talamoan/486"
+          },
+          {
+            "label": "PoB · Gemling Legionnaire",
+            "url": "https://poe.ninja/poe2/pob/21993",
+            "note": "Сборка из июньского гайда. Архив 0.5.",
+            "kind": "resource",
+            "provenance": "https://www.youtube.com/watch?v=JkHLDAHAd3E"
+          }
+        ],
+        "profile_and_evidence_pages": [],
+        "prior_research_links": [],
+        "prior_notes": "",
+        "limits": ""
+      }
     }
   ],
   "game": "Path of Exile 2",

@@ -1,7 +1,10 @@
 (() => {
   'use strict';
 
-  const playtestBadge = '<span class="tested" role="img" aria-label="Участвовал в плейтесте PoE 2 1.0" title="Участвовал в плейтесте PoE 2 1.0"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5" stroke-width="1.7"/><path d="m7.6 12.2 2.9 2.9 5.9-6.2" stroke-width="2.1"/></svg></span>';
+  function liveBadge(login) {
+    if (!login) return '';
+    return '<a class="live-badge" href="https://www.twitch.tv/'+login+'" target="_blank" rel="noopener noreferrer" aria-label="Смотреть эфир '+login+' на Twitch" data-login="'+login+'"'+(streamStatus.get(login)===true?'':' hidden')+' title="Сейчас в эфире на Twitch">Онлайн</a>';
+  }
 
   function fitNames() {
     const nodes = [...document.querySelectorAll('.author-name, .acd-name')];
@@ -9,7 +12,7 @@
     const sizes = nodes.map(node => {
       const available = node.clientWidth;
       if (!available || node.scrollWidth <= available) return null;
-      const fixed = node.querySelector('.tested')?.offsetWidth || 0;
+      const fixed = (node.querySelector('.live-badge:not([hidden])')?.offsetWidth || 0) + 7;
       const ratio = (available - fixed - 3) / (node.scrollWidth - fixed);
       return Math.floor(parseFloat(getComputedStyle(node).fontSize) * ratio * 10) / 10;
     });
@@ -30,8 +33,24 @@
 
   const filterProfile = /^https:\/\/www\.pathofexile\.com\/account\/view-profile\/[^/?#]+\/item-filters$/;
 
+  function twitchLogin(original) {
+    for (const item of [...original.sources,...original.prior_research_links,...original.profile_and_evidence_pages]) {
+      const match = String(item.url || item).match(/^https?:\/\/(?:www\.)?twitch\.tv\/(\w+)\/?(?:[?#].*)?$/i);
+      if (match && !/^(videos|directory|clips|downloads|settings)$/i.test(match[1])) return match[1].toLowerCase();
+    }
+    return '';
+  }
+  const streamStatus = new Map();
+  function updateTwitch(a) {
+    const live = streamStatus.get(a.dataset.login);
+    a.classList.toggle('is-live',live === true);
+    a.title = 'Twitch · ' + (live === true ? 'Сейчас в эфире' : live === false ? 'Вне эфира' : 'Статус неизвестен');
+    a.setAttribute('aria-label',a.dataset.login+' · '+a.title);
+  }
   function authorLinks({original, handle, id, name}, full = false) {
     const links = new Map([['YouTube', 'https://www.youtube.com/' + handle]]);
+    const login = twitchLogin(original);
+    if (login) links.set('Twitch','https://www.twitch.tv/'+login);
     const titles = {website:'Личный сайт', filters:'Фильтры GGG', ninja:'poe.ninja · профиль'};
     const sheets = {
       madarapoe: /все лиги/, fubgun: /PoE2/, jungroan: /Jungroan Builds/,
@@ -54,8 +73,7 @@
         links.set('Reddit', 'https://www.reddit.com/user/' + parts[1] + '/');
       if (host === 't.me' && /^\w{5,}$/.test(channel || '') && !links.has('Telegram'))
         links.set('Telegram', 'https://t.me/' + channel);
-      if (host === 'twitch.tv' && parts.length === 1 && /^\w+$/.test(parts[0]))
-        links.set('Twitch', url.href);
+
       if ((host === 'discord.gg' && parts.length === 1 || host === 'discord.com' && parts[0] === 'invite' && parts[1])
           && entry.link_check?.result === 'invite_valid' && !links.has('Discord'))
         links.set('Discord', url.href);
@@ -92,6 +110,7 @@
         logo.src = 'assets/services/ninja-logo.webp';
         a.append(logo);
       } else a.append(icon);
+      if (service === 'twitch') { a.dataset.login = login; updateTwitch(a); }
       row.append(a);
     }
     return row;
@@ -431,9 +450,7 @@
     const meta = el('div', 'acd-authormeta');
     if (labels.languages[creator.lang]) meta.append(el('span', '', labels.languages[creator.lang]));
     bio.append(meta); intro.append(avatar, bio);
-    if (creator.original.prerelease_hands_on_poe2_1_0.status === 'yes') {
-      title.insertAdjacentHTML('beforeend', playtestBadge);
-    }
+    title.insertAdjacentHTML('beforeend', liveBadge(twitchLogin(creator.original)));
     head.append(bar, intro, authorLinks(creator, true));
     const tabs = el('div', 'acd-tabs'); tabs.setAttribute('role', 'tablist'); tabs.setAttribute('aria-label', 'Разделы карточки');
     for (const [key, name] of [['overview', 'Обзор'], ['sources', 'Источники (' + (creator.original.sources?.length || 0) + ')']]) {
@@ -478,5 +495,5 @@
     if (state.dialog.open) state.dialog.close();
     cleanup(state);
   }
-  window.AuthorDetail = { open, close, authorLinks, playtestBadge, fitNames };
+  window.AuthorDetail = { twitchLogin, streamStatus, updateTwitch, open, close, authorLinks, liveBadge, fitNames };
 })();
