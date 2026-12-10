@@ -1,6 +1,52 @@
 (() => {
   'use strict';
 
+  function authorLinks({original, handle, id, name}) {
+    const links = new Map([['YouTube', 'https://www.youtube.com/' + handle]]);
+    const sheets = {
+      madarapoe: /все лиги/, fubgun: /PoE2/, jungroan: /Jungroan Builds/,
+      ruetoo: /PoE 2/, goratha: /общая таблица/, mas0ny11: /расчёты билдов/,
+      jaytx: /обновлённая таблица/
+    };
+    for (const entry of [...original.sources, ...original.prior_research_links, ...original.profile_and_evidence_pages]) {
+      const url = safeUrl(entry.url || entry);
+      if (!url) continue;
+      const host = url.hostname.replace(/^www\./, '');
+      const parts = url.pathname.split('/').filter(Boolean);
+      const channel = parts[0] === 's' ? parts[1] : parts[0];
+      if (host === 't.me' && /^\w{5,}$/.test(channel || '') && !links.has('Telegram'))
+        links.set('Telegram', 'https://t.me/' + channel);
+      if (host === 'twitch.tv' && parts.length === 1 && /^\w+$/.test(parts[0]))
+        links.set('Twitch', url.href);
+      if ((host === 'discord.gg' && parts.length === 1 || host === 'discord.com' && parts[0] === 'invite' && parts[1])
+          && entry.link_check?.result === 'invite_valid' && !links.has('Discord'))
+        links.set('Discord', url.href);
+      if (host === 'docs.google.com' && parts[0] === 'document' && entry.label)
+        links.set(entry.label + ' (архив)', url.href);
+      if (host === 'mobalytics.gg' && parts[0] === 'profile' && parts[1])
+        links.set('Mobalytics', 'https://mobalytics.gg/profile/' + parts[1]);
+      if (host === 'docs.google.com' && parts[0] === 'spreadsheets' && sheets[id]?.test(entry.label))
+        links.set(id === 'jaytx' ? 'Таблица прокачки' : 'Таблица билдов', url.href);
+    }
+    const row = el('nav', 'author-links');
+    row.setAttribute('aria-label', 'Ресурсы автора ' + name);
+    const order = ['youtube','telegram','twitch','discord','googlesheets','googledocs','mobalytics'];
+    for (const [label, href] of links) {
+      const service = label.startsWith('Таблица') ? 'googlesheets' :
+        label.startsWith('Google Docs') ? 'googledocs' : label.toLowerCase();
+      const a = el('a', 'service-' + service);
+      a.style.order = order.indexOf(service);
+      a.title = service === 'googlesheets' ? 'Google Таблицы · ' + label : label;
+      a.setAttribute('aria-label', name + ' · ' + a.title);
+      const icon = el('span');
+      icon.setAttribute('aria-hidden', 'true');
+      a.append(icon);
+      a.href = href; a.target = '_blank'; a.rel = 'noopener noreferrer';
+      row.append(a);
+    }
+    return row;
+  }
+
   const labels = {
     roles: { start: 'Личный старт', lean: 'Рассматривает', recommend: 'Рекомендует', test: 'Тестировал', endgame: 'Поздний эндгейм', theory: 'Теория', doubt: 'Сомневается' },
     languages: { ru: 'Русский', en: 'Английский', de: 'Немецкий', pl: 'Польский', ja: 'Японский', zh: 'Китайский', ko: 'Корейский' },
@@ -85,27 +131,6 @@
     node.setAttribute('aria-label', label);
     node.title = label;
   }
-  function eventRow(title, event) {
-    const row = el('div', 'acd-event');
-    const yes = event?.status === 'yes';
-    const mark = el('span', 'acd-eventmark ' + (yes ? 'acd-positive' : 'acd-neutral'));
-    mark.append(svg(yes ? 'yes' : 'unknown'));
-    const body = el('div', 'acd-event-info');
-    body.append(el('strong', '', title), el('span', 'acd-event-status', yes ? 'Подтверждено' : 'Нет подтверждения'));
-    if (event?.note && !/^нет подтверждения\.?$/i.test(event.note)) body.append(el('p', '', event.note));
-    const urls = Array.from(new Set([event?.url, ...(event?.other_evidence || [])].filter(Boolean)));
-    if (urls.length) {
-      const links = el('div', 'acd-proof');
-      urls.forEach((u, i) => {
-        const a = anchor(i === 0 ? 'Источник' : hostname(u), u);
-        a.append(svg('link'));
-        links.append(a);
-      });
-      body.append(links);
-    }
-    row.append(mark, body);
-    return row;
-  }
   function knownPageLabel(url, original) {
     const found = [...(original.sources || []), ...(original.prior_research_links || [])].find(s => s.url === url);
     if (found) return found.label;
@@ -160,9 +185,7 @@
       }
       box.append(list);frag.append(box);
     }
-    const events = section('Участие в событиях');
-    events.append(eventRow('ExileCon 2026 · Окленд', o.exilecon_2026_auckland), eventRow('Предрелизный плейтест 1.0', o.prerelease_hands_on_poe2_1_0));
-    frag.append(events);
+
     if (o.prior_notes || o.limits) {
       const notes = section('Архив на 9 декабря · основания оценки');
       prose(notes, o.prior_notes);
@@ -335,7 +358,12 @@
     const rating = el('span', 'acd-weight', creator.weight == null ? 'Доверие пока не оценено' : 'Доверие ' + Number(creator.weight).toLocaleString('ru', {minimumFractionDigits: 2, maximumFractionDigits: 2}));
     rating.title = 'Вес мнения в профильной теме: 0,50 — гипотеза или обзор, 0,75 — конкретный план с ограниченной проверкой, 1,00 — подтверждённый профильный опыт. Для отдельных авторов вес задан вручную.';
     meta.append(rating); bio.append(meta); intro.append(avatar, bio);
-    head.append(bar, intro);
+    if (creator.original.prerelease_hands_on_poe2_1_0.status === 'yes') {
+      const mark = el('span', 'tested', '✓');
+      mark.title = 'Участвовал в плейтесте PoE 2 1.0';
+      title.append(mark);
+    }
+    head.append(bar, intro, authorLinks(creator));
     const tabs = el('div', 'acd-tabs'); tabs.setAttribute('role', 'tablist'); tabs.setAttribute('aria-label', 'Разделы карточки');
     for (const [key, name] of [['overview', 'Обзор'], ['sources', 'Источники (' + (creator.original.sources?.length || 0) + ')']]) {
       const b = btn(name, null, 'acd-tab', () => tab(state, key), name);
@@ -378,5 +406,5 @@
     if (state.dialog.open) state.dialog.close();
     cleanup(state);
   }
-  window.AuthorDetail = { open, close };
+  window.AuthorDetail = { open, close, authorLinks };
 })();

@@ -12,9 +12,9 @@
   ];
 
   const classes = {
-    Duelist: 'Дуэлист', Shadow: 'Тень', Warrior: 'Воин',
-    Witch: 'Ведьма', Sorceress: 'Чародейка', Ranger: 'Следопыт',
-    Druid: 'Друид', Mercenary: 'Наёмник', Huntress: 'Охотница', Monk: 'Монах',
+    Duelist: 'Duelist', Shadow: 'Shadow', Warrior: 'Warrior',
+    Witch: 'Witch', Sorceress: 'Sorceress', Ranger: 'Ranger',
+    Druid: 'Druid', Mercenary: 'Mercenary', Huntress: 'Huntress', Monk: 'Monk',
   };
 
   function el(tag, style, text) {

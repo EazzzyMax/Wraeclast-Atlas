@@ -157,3 +157,61 @@
 [data-theme="dark"] .op-class[aria-pressed="true"] .op-fill { background: var(--gold) }
 [data-theme="dark"] .mx-scroll button { background: #362e24; border-color: #795d40 }
 [data-theme="dark"] .mx-scroll button strong { color: var(--gold) }
+
+.tested {
+  display:inline-grid; place-items:center; position:relative; z-index:2;
+  width:1.25em; height:1.25em; margin-inline-start:.42em; vertical-align:middle;
+  border-radius:50%; background:#dceede; color:#245637; cursor:help;
+  font:700 .78rem/1 system-ui; letter-spacing:0;
+}
+[data-theme="dark"] .tested {background:#304737;color:#afe4b9}
+.acd-name .tested {font-size:1rem}
+[data-theme="dark"] select {color-scheme:dark}
+[data-theme="dark"] select option {background:#242420;color:#eee9de}
+@supports (appearance:base-select) {
+  [data-theme="dark"] select, [data-theme="dark"] select::picker(select) {appearance:base-select}
+  [data-theme="dark"] select::picker-icon {display:none}
+  [data-theme="dark"] select::picker(select) {
+    background:#242420; color:#eee9de; border:1px solid #575347;
+    border-radius:10px; padding:5px; margin-block:5px; min-width:11rem;
+    max-height:48dvh; box-shadow:0 10px 32px #0006; font:inherit;
+  }
+  [data-theme="dark"] select option {padding:.55rem .75rem;border-radius:6px;cursor:pointer}
+  [data-theme="dark"] select option:checked {background:#45352a;color:#ffb27c}
+  [data-theme="dark"] select option:is(:hover,:focus-visible) {background:#393931;color:white}
+}
+@media(max-width:600px),(max-height:520px) {
+  dialog.acd {width:96vw;height:96dvh;border-radius:10px}
+  .acd-header {max-height:46dvh;overflow:auto}
+}
+
+@media (min-width: 1600px) {
+  dialog.acd {font-size: clamp(1.0625rem, 1vw, 1.25rem); --ad-side: 3rem}
+  .acd .acd-tab {font-size: 1.05rem}
+}
+
+.card-language {display:inline-flex;align-items:center;gap:5px}
+.card-language img {display:block;object-fit:cover;border-radius:2px;outline:1px solid #8885}
+
+.author-links {display:flex;flex-wrap:wrap;gap:4px;margin-top:.75rem}
+.person .author-links {margin:0 1rem;padding:.4rem 0;border-top:1px solid color-mix(in srgb,currentColor 15%,transparent)}
+.author-links a {position:relative;z-index:2;display:grid;place-items:center;width:36px;height:36px;border-radius:7px}
+.author-links a:is(:hover,:focus-visible) {background:color-mix(in srgb,var(--brand) 15%,transparent)}
+.author-links a:focus-visible {outline:2px solid var(--brand)}
+.author-links a span {width:21px;height:21px;mask:var(--logo) center/contain no-repeat;background:var(--brand)}
+.author-links .service-youtube span {width:24px;height:24px}
+@media (pointer:coarse) {.author-links a {width:42px;height:42px}}
+.service-youtube {--logo:url("assets/services/youtube.svg");--brand:#df1023}
+[data-theme="dark"] .service-youtube {--brand:#ff5056}
+.service-telegram {--logo:url("assets/services/telegram.svg");--brand:#087eaf}
+[data-theme="dark"] .service-telegram {--brand:#49baf0}
+.service-twitch {--logo:url("assets/services/twitch.svg");--brand:#7536d9}
+[data-theme="dark"] .service-twitch {--brand:#b78aff}
+.service-discord {--logo:url("assets/services/discord.svg");--brand:#4855d8}
+[data-theme="dark"] .service-discord {--brand:#8995ff}
+.service-googledocs {--logo:url("assets/services/googledocs.svg");--brand:#2567ce}
+[data-theme="dark"] .service-googledocs {--brand:#74aaff}
+.service-googlesheets {--logo:url("assets/services/googlesheets.svg");--brand:#11824b}
+[data-theme="dark"] .service-googlesheets {--brand:#55cc91}
+.service-mobalytics {--logo:url("assets/services/mobalytics.svg");--brand:#773ac6}
+[data-theme="dark"] .service-mobalytics {--brand:#cb95ff}

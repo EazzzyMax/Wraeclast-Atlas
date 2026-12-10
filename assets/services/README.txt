@@ -1,0 +1,1 @@
+YouTube, Telegram, Twitch, Discord, Google Docs and Google Sheets: Simple Icons, https://github.com/simple-icons/simple-icons (CC0). Mobalytics: custom M monogram.
