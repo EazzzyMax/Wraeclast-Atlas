@@ -1185,6 +1185,13 @@
         "sources": [
           {
             "kind": "resource",
+            "url": "https://t.me/madarapoe/2159",
+            "label": "Релизная версия прокачки",
+            "note": "Перед открытием серверов опубликовал новую версию гайда.",
+            "date": "2026-12-12"
+          },
+          {
+            "kind": "resource",
             "label": "Релизный эфир · 1.0",
             "url": "https://www.twitch.tv/videos/2955751403",
             "date": "2026-12-12",
@@ -1379,7 +1386,8 @@
         "change": "update",
         "checkedAt": "2026-12-12",
         "urls": [
-          "https://www.twitch.tv/videos/2955751403"
+          "https://www.twitch.tv/videos/2955751403",
+          "https://t.me/madarapoe/2159"
         ]
       },
       "audience": {
@@ -4733,6 +4741,13 @@
         "sources": [
           {
             "kind": "resource",
+            "url": "https://clips.twitch.tv/BravePopularGooseUncleNox-IxS7HU7aRjACpGN4",
+            "label": "Клип из второго акта",
+            "note": "В Lost City видна вращающаяся атака. В другом кадре автор уже в Jungle Ruins.",
+            "date": "2026-12-12"
+          },
+          {
+            "kind": "resource",
             "label": "Релизный эфир · 1.0",
             "url": "https://www.youtube.com/watch?v=ff7aNh0x_ts",
             "date": "2026-12-12",
@@ -4931,7 +4946,8 @@
         "change": "update",
         "checkedAt": "2026-12-12",
         "urls": [
-          "https://www.youtube.com/watch?v=ff7aNh0x_ts"
+          "https://www.youtube.com/watch?v=ff7aNh0x_ts",
+          "https://clips.twitch.tv/BravePopularGooseUncleNox-IxS7HU7aRjACpGN4"
         ]
       },
       "audience": {
@@ -10243,6 +10259,15 @@
         "sources": [
           {
             "kind": "resource",
+            "url": "https://maxroll.gg/poe2/planner/16aayo07",
+            "label": "Планер по актам",
+            "note": "Комплект для перехода в конце акта I. В актах II–III указаны Ice Shot, Snipe и Barrage.",
+            "date": "2026-12-12",
+            "starterId": "ed-ice-shot-unassigned",
+            "starterLabel": "Планер по актам"
+          },
+          {
+            "kind": "resource",
             "label": "Релизный эфир · 1.0",
             "url": "https://www.youtube.com/watch?v=LP9U8k71NYw",
             "date": "2026-12-12",
@@ -10491,7 +10516,8 @@
         "change": "update",
         "checkedAt": "2026-12-12",
         "urls": [
-          "https://www.youtube.com/watch?v=LP9U8k71NYw"
+          "https://www.youtube.com/watch?v=LP9U8k71NYw",
+          "https://maxroll.gg/poe2/planner/16aayo07"
         ]
       },
       "audience": {
@@ -16487,6 +16513,15 @@
         "sources": [
           {
             "kind": "resource",
+            "url": "https://clips.twitch.tv/StrangeSwissCatUncleNox-u3F9z1OzrCGQ5HxP",
+            "label": "Клип из второго акта",
+            "note": "Бой с мечом в Buried Shrines, зона 25 уровня.",
+            "date": "2026-12-12",
+            "starterId": "bleed-cyclone-master",
+            "starterLabel": "Клип из второго акта"
+          },
+          {
+            "kind": "resource",
             "label": "Релизный эфир · 1.0",
             "url": "https://www.youtube.com/watch?v=ntrQyKTqzbA",
             "date": "2026-12-12",
@@ -16704,7 +16739,8 @@
         "checkedAt": "2026-12-12",
         "urls": [
           "https://www.youtube.com/watch?v=ntrQyKTqzbA",
-          "https://www.twitch.tv/videos/2955523084"
+          "https://www.twitch.tv/videos/2955523084",
+          "https://clips.twitch.tv/StrangeSwissCatUncleNox-u3F9z1OzrCGQ5HxP"
         ]
       }
     },
