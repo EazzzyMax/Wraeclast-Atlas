@@ -240,7 +240,7 @@
         drawAuthorList(group, side);
         const openCatalog = byArch ? options.showArchetype : options.showClass;
         if (typeof openCatalog === 'function') {
-          side.append(button('op-catalog-link', 'Показать в каталоге', () => openCatalog(key, role)));
+          side.append(button('op-catalog-link', byArch ? 'Все мнения в каталоге' : 'Личные старты в каталоге', () => openCatalog(key)));
         }
       }
 

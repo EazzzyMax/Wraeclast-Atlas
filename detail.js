@@ -21,7 +21,7 @@
   window.addEventListener('resize', fitNames);
   document.fonts.addEventListener('loadingdone', fitNames);
 
-  const sites = {zizaran:'zizaran.com', kondyss:'kondyss.pl', yukidnk:'yukidnk.github.io',
+  const sites = {neversink:'filterblade.xyz', zizaran:'zizaran.com', kondyss:'kondyss.pl', yukidnk:'yukidnk.github.io',
     ghazzytv:'ghazzytv.com', p4wnyhof:'p4wnyhof.com', asmodeusclips:'asmology.com'};
   function siteIcon(id) {
     const img = el('img', 'site-favicon');
@@ -51,11 +51,11 @@
     const links = new Map([['YouTube', 'https://www.youtube.com/' + handle]]);
     const login = twitchLogin(original);
     if (login) links.set('Twitch','https://www.twitch.tv/'+login);
-    const titles = {website:'Личный сайт', filters:'Фильтры GGG', ninja:'poe.ninja · профиль'};
+    const titles = {website:id==='neversink'?'FilterBlade':'Личный сайт', filters:'Фильтры GGG', ninja:'poe.ninja · профиль'};
     const sheets = {
       madarapoe: /все лиги/, fubgun: /PoE2/, jungroan: /Jungroan Builds/,
       ruetoo: /PoE 2/, goratha: /общая таблица/, mas0ny11: /расчёты билдов/,
-      jaytx: /обновлённая таблица/
+      jaytx: /обновлённая таблица/, alohaa: /1\.0 Martial Artist Wyvern/
     };
     for (const entry of [...original.sources, ...original.prior_research_links, ...original.profile_and_evidence_pages]) {
       const url = safeUrl(entry.url || entry);
@@ -71,6 +71,11 @@
       }
       if (full && host === 'reddit.com' && ['user','u'].includes(parts[0]) && parts[1])
         links.set('Reddit', 'https://www.reddit.com/user/' + parts[1] + '/');
+      if (full && host === 'reddit.com' && parts[0] === 'r' && entry.shortcut === 'community') {
+        links.set('Reddit', url.href);
+        titles.Reddit = 'Reddit · r/' + parts[1];
+      }
+      if (host === 't.me' && entry.shortcut === 'telegram') links.set('Telegram',url.href);
       if (host === 't.me' && /^\w{5,}$/.test(channel || '') && !links.has('Telegram'))
         links.set('Telegram', 'https://t.me/' + channel);
 
@@ -81,8 +86,14 @@
         links.set(entry.label + ' (архив)', url.href);
       if (host === 'mobalytics.gg' && parts[0] === 'profile' && parts[1])
         links.set('Mobalytics', 'https://mobalytics.gg/profile/' + parts[1]);
+      if (host === 'mobalytics.gg' && entry.shortcut === 'mobalytics')
+        links.set('Mobalytics', url.href);
+      if (host === 'docs.google.com' && parts[0] === 'spreadsheets' && entry.shortcut === 'sheets') {
+        links.set('Таблица', url.href);
+        titles.googlesheets = entry.label;
+      }
       if (host === 'docs.google.com' && parts[0] === 'spreadsheets' && sheets[id]?.test(entry.label))
-        links.set(id === 'jaytx' ? 'Таблица прокачки' : 'Таблица билдов', url.href);
+        links.set(['jaytx','alohaa'].includes(id) ? 'Таблица прокачки' : 'Таблица билдов', url.href);
     }
     for (const source of original.sources) {
       if (!['filters','ninja'].includes(source.shortcut) || !safeUrl(source.url)) continue;
@@ -98,7 +109,7 @@
         label.startsWith('Google Docs') ? 'googledocs' : label.toLowerCase();
       const a = anchor('', href, 'service-' + service);
       a.style.order = order.indexOf(service);
-      a.title = service === 'googlesheets' ? 'Google Таблицы · ' + label : (titles[service] || label);
+      a.title = titles[service] || (service === 'googlesheets' ? 'Google Таблицы · ' + label : label);
       a.setAttribute('aria-label', name + ' · ' + a.title);
       const icon = el('span');
       icon.setAttribute('aria-hidden', 'true');
@@ -175,6 +186,19 @@
     b.addEventListener('click', action);
     return b;
   }
+  function modeBadges({modes}) {
+    return (modes?.hc ? '<span class="mode-badge mode-hc" title="Hardcore">HC</span>' : '') +
+      (modes?.ssf ? '<span class="mode-badge mode-ssf" title="Solo Self-Found">SSF</span>' : '');
+  }
+  function modeInfo({modes = {}}) {
+    const row = el('div', 'acd-mode-info');
+    const defaults = [modes.hc == null && 'SC', modes.ssf == null && 'Trade'].filter(Boolean);
+    row.append(el('strong', '', (modes.hc ? 'HC' : 'SC') + ' ' + (modes.ssf ? 'SSF' : 'Trade')));
+    if (defaults.length) row.append(el('span', '', defaults.length === 2 ? 'По умолчанию, подтверждения нет' : defaults[0] + ' по умолчанию'));
+    if (modes.url) row.append(anchor('Источник', modes.url, 'acd-pick-source'));
+    if (modes.note) row.append(el('p', '', modes.note));
+    return row;
+  }
   function section(label) {
     const box = el('section', 'acd-section');
     box.append(el('h3', 'acd-heading', label));
@@ -215,9 +239,11 @@
     const c = state.creator, o = c.original || {};
     const frag = document.createDocumentFragment();
     if (c.summary) frag.append(el('p', 'acd-lead', c.summary));
+    frag.append(modeInfo(c));
     if (c.review) {
-      const update = section('По сравнению с 9 декабря');
+      const update = section(c.review.heading || 'По сравнению с 9 декабря');
       update.append(el('p', '', c.review.before));
+      if (c.review.heading && c.review.urls.length) update.append(el('strong', '', 'Новые источники'));
       if (c.review.after !== c.summary) update.append(el('p', '', c.review.after));
       for (const url of c.review.urls) {
         const item = o.sources.find(s => s.url === url);
@@ -449,6 +475,7 @@
     const title = el('h2', 'acd-name', creator.name); title.id = 'acd-name'; bio.append(title);
     const meta = el('div', 'acd-authormeta');
     if (labels.languages[creator.lang]) meta.append(el('span', '', labels.languages[creator.lang]));
+    meta.insertAdjacentHTML('beforeend', modeBadges(creator));
     bio.append(meta); intro.append(avatar, bio);
     title.insertAdjacentHTML('beforeend', liveBadge(twitchLogin(creator.original)));
     head.append(bar, intro, authorLinks(creator, true));
@@ -495,5 +522,5 @@
     if (state.dialog.open) state.dialog.close();
     cleanup(state);
   }
-  window.AuthorDetail = { twitchLogin, streamStatus, updateTwitch, open, close, authorLinks, liveBadge, fitNames };
+  window.AuthorDetail = { twitchLogin, streamStatus, updateTwitch, open, close, authorLinks, liveBadge, modeBadges, fitNames };
 })();

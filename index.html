@@ -4,9 +4,9 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#090d11">
 <script src="theme.js?v=shadow1"></script>
 <title>Атлас стартеров — Path of Exile 2</title><meta name="description" content="Кого выбирают авторы к старту Path of Exile 2: классы, сборки, плейтесты и первоисточники.">
-<link rel="icon" href="brand.svg?v=cool1" type="image/svg+xml"><link rel="stylesheet" href="assets/fonts/fonts.css"><link rel="stylesheet" href="atlas.css?v=20261211-wide"><link rel="stylesheet" href="detail.css"><link rel="stylesheet" href="opinions.css">
-<script defer src="detail.js?v=badge5"></script><script defer src="opinions.js"></script><link rel="stylesheet" href="starters.css"><script defer src="starters.js"></script><script defer src="atlas.js?v=badge5"></script>
-<link rel="stylesheet" href="theme.css?v=badge5">
+<link rel="icon" href="brand.svg?v=cool1" type="image/svg+xml"><link rel="stylesheet" href="assets/fonts/fonts.css"><link rel="stylesheet" href="atlas.css?v=alpha10"><link rel="stylesheet" href="detail.css"><link rel="stylesheet" href="opinions.css">
+<script defer src="detail.js?v=modes1"></script><script defer src="opinions.js?v=starts2"></script><link rel="stylesheet" href="starters.css"><script defer src="starters.js"></script><script defer src="atlas.js?v=roster111"></script>
+<link rel="stylesheet" href="theme.css?v=modes1">
 </head>
 <body>
 <a class="skip" href="#workspace">К каталогу</a>
@@ -30,12 +30,13 @@
 <div id="filter-scrim" class="filter-scrim" hidden></div>
 <aside class="filters" id="filters" aria-label="Фильтры каталога">
 <div class="filters-head"><span class="caps"><span data-icon="sliders"></span>Фильтры</span><button type="button" class="reset" id="reset">Сбросить</button><button type="button" class="icon-btn filter-close" id="close-filters" aria-label="Закрыть фильтры"><span data-icon="x"></span></button></div>
-<div class="filter-fields">
-
-<fieldset><legend>Twitch</legend><label class="check"><input type="checkbox" id="live"><span>Сейчас в эфире</span><small id="live-count">…</small></label><small id="live-health" role="status"></small></fieldset>
-<fieldset><legend>Участие в плейтесте</legend><label class="check"><input type="checkbox" id="play"><span>Плейтест 1.0</span></label></fieldset>
-<div id="select-filters"></div>
-</div><button class="filter-apply" id="apply-filters" type="button">Показать авторов</button>
+<div class="filter-flags">
+<label class="check"><input type="checkbox" id="live"><span>Сейчас в эфире</span><small id="live-count">…</small></label><small id="live-health" role="status"></small>
+<label class="check"><input type="checkbox" id="play"><span>Плейтест 1.0</span></label>
+<div class="mode-options" id="mode-options"></div>
+</div>
+<div class="filter-fields" id="filter-groups"></div>
+<button class="filter-apply" id="apply-filters" type="button">Показать авторов</button>
 </aside>
 <div class="results">
 <div class="quick-filters" id="quick" aria-label="Быстрый выбор"></div>

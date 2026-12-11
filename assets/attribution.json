@@ -185,5 +185,395 @@
     "page": "https://www.terra.com.br/gameon/plataformas-e-consoles/path-of-exile-2-tera-a-aguardada-versao-10-em-dezembro,6c87a3a5a16a5c68a48d85d0646a530cc78kjw7i.html",
     "image": "https://p2.trrsf.com/image/fget/cf/1548/0/images.terra.com/2026/08/25/poe2-duelista-skmtrhxyfinl.jpg",
     "press_release": "https://prtimes.jp/main/html/rd/p/000000003.000188965.html"
+  },
+  "filter-portraits/abyssal-lich.webp": {
+    "artist": "Grinding Gear Games",
+    "page": "https://poe.ninja/poe2/builds",
+    "image": "https://assets.poe.ninja/poe2/classes/abyssal-lich.webp"
+  },
+  "filter-portraits/acolyte-of-chayula.webp": {
+    "artist": "Grinding Gear Games",
+    "page": "https://poe.ninja/poe2/builds",
+    "image": "https://assets.poe.ninja/poe2/classes/acolyte-of-chayula.webp"
+  },
+  "filter-portraits/amazon.webp": {
+    "artist": "Grinding Gear Games",
+    "page": "https://poe.ninja/poe2/builds",
+    "image": "https://assets.poe.ninja/poe2/classes/amazon.webp"
+  },
+  "filter-portraits/assassin.webp": {
+    "artist": "Grinding Gear Games",
+    "page": "https://poe2db.tw/us/Assassin",
+    "image": "https://web.poecdn.com/public/news/2026-12-08/Assassin_Tree_Part1.png"
+  },
+  "filter-portraits/blood-mage.webp": {
+    "artist": "Grinding Gear Games",
+    "page": "https://poe.ninja/poe2/builds",
+    "image": "https://assets.poe.ninja/poe2/classes/blood-mage.webp"
+  },
+  "filter-portraits/deadeye.webp": {
+    "artist": "Grinding Gear Games",
+    "page": "https://poe.ninja/poe2/builds",
+    "image": "https://assets.poe.ninja/poe2/classes/deadeye.webp"
+  },
+  "filter-portraits/disciple-of-varashta.webp": {
+    "artist": "Grinding Gear Games",
+    "page": "https://poe.ninja/poe2/builds",
+    "image": "https://assets.poe.ninja/poe2/classes/disciple-of-varashta.webp"
+  },
+  "filter-portraits/gemling-legionnaire.webp": {
+    "artist": "Grinding Gear Games",
+    "page": "https://poe.ninja/poe2/builds",
+    "image": "https://assets.poe.ninja/poe2/classes/gemling-legionnaire.webp"
+  },
+  "filter-portraits/infernalist.webp": {
+    "artist": "Grinding Gear Games",
+    "page": "https://poe.ninja/poe2/builds",
+    "image": "https://assets.poe.ninja/poe2/classes/infernalist.webp"
+  },
+  "filter-portraits/infiltrator.webp": {
+    "artist": "Grinding Gear Games",
+    "page": "https://poe2db.tw/us/Infiltrator",
+    "image": "https://web.poecdn.com/public/news/2026-12-08/Infiltrator_Part1.png"
+  },
+  "filter-portraits/knight.webp": {
+    "artist": "Grinding Gear Games",
+    "page": "https://poe2db.tw/us/Knight",
+    "image": "https://web.poecdn.com/public/news/2026-12-08/Knight2.png"
+  },
+  "filter-portraits/lich.webp": {
+    "artist": "Grinding Gear Games",
+    "page": "https://poe.ninja/poe2/builds",
+    "image": "https://assets.poe.ninja/poe2/classes/lich.webp"
+  },
+  "filter-portraits/master-at-arms.webp": {
+    "artist": "Grinding Gear Games",
+    "page": "https://poe2db.tw/us/Master_at_Arms",
+    "image": "https://web.poecdn.com/public/news/2026-12-10/Master4.png"
+  },
+  "filter-portraits/oracle.webp": {
+    "artist": "Grinding Gear Games",
+    "page": "https://poe.ninja/poe2/builds",
+    "image": "https://assets.poe.ninja/poe2/classes/oracle.webp"
+  },
+  "filter-portraits/pathfinder.webp": {
+    "artist": "Grinding Gear Games",
+    "page": "https://poe.ninja/poe2/builds",
+    "image": "https://assets.poe.ninja/poe2/classes/pathfinder.webp"
+  },
+  "filter-portraits/ritualist.webp": {
+    "artist": "Grinding Gear Games",
+    "page": "https://poe.ninja/poe2/builds",
+    "image": "https://assets.poe.ninja/poe2/classes/ritualist.webp"
+  },
+  "filter-portraits/shaman.webp": {
+    "artist": "Grinding Gear Games",
+    "page": "https://poe.ninja/poe2/builds",
+    "image": "https://assets.poe.ninja/poe2/classes/shaman.webp"
+  },
+  "filter-portraits/smith-of-kitava.webp": {
+    "artist": "Grinding Gear Games",
+    "page": "https://poe.ninja/poe2/builds",
+    "image": "https://assets.poe.ninja/poe2/classes/smith-of-kitava.webp"
+  },
+  "filter-portraits/spirit-walker.webp": {
+    "artist": "Grinding Gear Games",
+    "page": "https://poe.ninja/poe2/builds",
+    "image": "https://assets.poe.ninja/poe2/classes/spirit-walker.webp"
+  },
+  "filter-portraits/stormweaver.webp": {
+    "artist": "Grinding Gear Games",
+    "page": "https://poe.ninja/poe2/builds",
+    "image": "https://assets.poe.ninja/poe2/classes/stormweaver.webp"
+  },
+  "filter-portraits/tactician.webp": {
+    "artist": "Grinding Gear Games",
+    "page": "https://poe.ninja/poe2/builds",
+    "image": "https://assets.poe.ninja/poe2/classes/tactician.webp"
+  },
+  "filter-portraits/titan.webp": {
+    "artist": "Grinding Gear Games",
+    "page": "https://poe.ninja/poe2/builds",
+    "image": "https://assets.poe.ninja/poe2/classes/titan.webp"
+  },
+  "filter-portraits/warbringer.webp": {
+    "artist": "Grinding Gear Games",
+    "page": "https://poe.ninja/poe2/builds",
+    "image": "https://assets.poe.ninja/poe2/classes/warbringer.webp"
+  },
+  "filter-portraits/druid.webp": {
+    "artist": "Grinding Gear Games",
+    "page": "https://poe.ninja/poe2/builds",
+    "image": "https://assets.poe.ninja/poe2/classes/druid.webp"
+  },
+  "filter-portraits/huntress.webp": {
+    "artist": "Grinding Gear Games",
+    "page": "https://poe.ninja/poe2/builds",
+    "image": "https://assets.poe.ninja/poe2/classes/huntress.webp"
+  },
+  "filter-portraits/mercenary.webp": {
+    "artist": "Grinding Gear Games",
+    "page": "https://poe.ninja/poe2/builds",
+    "image": "https://assets.poe.ninja/poe2/classes/mercenary.webp"
+  },
+  "filter-portraits/monk.webp": {
+    "artist": "Grinding Gear Games",
+    "page": "https://poe.ninja/poe2/builds",
+    "image": "https://assets.poe.ninja/poe2/classes/monk.webp"
+  },
+  "filter-portraits/ranger.webp": {
+    "artist": "Grinding Gear Games",
+    "page": "https://poe.ninja/poe2/builds",
+    "image": "https://assets.poe.ninja/poe2/classes/ranger.webp"
+  },
+  "filter-portraits/sorceress.webp": {
+    "artist": "Grinding Gear Games",
+    "page": "https://poe.ninja/poe2/builds",
+    "image": "https://assets.poe.ninja/poe2/classes/sorceress.webp"
+  },
+  "filter-portraits/warrior.webp": {
+    "artist": "Grinding Gear Games",
+    "page": "https://poe.ninja/poe2/builds",
+    "image": "https://assets.poe.ninja/poe2/classes/warrior.webp"
+  },
+  "filter-portraits/witch.webp": {
+    "artist": "Grinding Gear Games",
+    "page": "https://poe.ninja/poe2/builds",
+    "image": "https://assets.poe.ninja/poe2/classes/witch.webp"
+  },
+  "filter-portraits/duelist.webp": {
+    "artist": "Grinding Gear Games",
+    "page": "https://poe2db.tw/us/Duelist",
+    "image": "https://cdn.poe2db.tw/image/Art/2DArt/BaseClassIllustrations/DuelistBaseIllustration.webp"
+  },
+  "filter-portraits/shadow.webp": {
+    "artist": "Grinding Gear Games",
+    "page": "https://poe2db.tw/us/Shadow",
+    "image": "https://cdn.poe2db.tw/image/Art/2DArt/BaseClassIllustrations/ShadowBaseIllustration.webp"
+  },
+  "avatars/kingkongor.webp": {
+    "artist": "KingKongor",
+    "page": "https://www.youtube.com/@KingKongor",
+    "image": "https://yt3.googleusercontent.com/GfLZJwuyWsFJqeWN8HbTt0oqFyvUgcY6eR8Fp4Bdi3sV9FMV_r1YwhkBgJQoPR6vWJjgRvte2A=s240-c-k-c0x00ffffff-no-rj"
+  },
+  "avatars/alohaa-ll.webp": {
+    "artist": "Alohaa",
+    "page": "https://www.youtube.com/@Alohaa-ll",
+    "image": "https://yt3.googleusercontent.com/x-ohotCw58mg_GGP0rpHJgd52Ce-Twz-nZjUcVQ9c7JUDZUp_-axQNsjSsUuLXETFln2iyWNPjg=s240-c-k-c0x00ffffff-no-rj"
+  },
+  "filter-portraits/martial-artist.webp": {
+    "artist": "Grinding Gear Games",
+    "page": "https://poe.ninja/poe2/builds",
+    "image": "https://assets.poe.ninja/poe2/classes/martial-artist.webp"
+  },
+  "avatars/guythatdies.webp": {
+    "artist": "GuyThatDies",
+    "page": "https://www.twitch.tv/guythatdies",
+    "image": "https://static-cdn.jtvnw.net/jtv_user_pictures/71971219-1db1-4439-a9a2-4aec248cc6a3-profile_image-600x600.png"
+  },
+  "avatars/carndarak.webp": {
+    "artist": "cArn_",
+    "page": "https://www.twitch.tv/carn_",
+    "image": "https://static-cdn.jtvnw.net/jtv_user_pictures/bf85e509-0efc-42d0-b4a4-7c9ccb961430-profile_image-600x600.png"
+  },
+  "avatars/angormus.webp": {
+    "artist": "Angormus",
+    "page": "https://www.twitch.tv/angormus",
+    "image": "https://static-cdn.jtvnw.net/jtv_user_pictures/c5fee919-c5ce-4daf-9dbc-f333caa5e194-profile_image-600x600.png"
+  },
+  "avatars/steelmage.webp": {
+    "artist": "Steelmage",
+    "page": "https://www.twitch.tv/steelmage",
+    "image": "https://static-cdn.jtvnw.net/jtv_user_pictures/2a5df0da-86ea-4d5b-986f-e722c553405f-profile_image-600x600.png"
+  },
+  "avatars/ben_poe.webp": {
+    "artist": "Ben_",
+    "page": "https://www.twitch.tv/ben_",
+    "image": "https://static-cdn.jtvnw.net/jtv_user_pictures/86091aae-865f-431e-8c1a-203f53211ba6-profile_image-600x600.jpg"
+  },
+  "avatars/imexile3332.webp": {
+    "artist": "imexile",
+    "page": "https://www.twitch.tv/imexile",
+    "image": "https://static-cdn.jtvnw.net/jtv_user_pictures/de3bea90-7170-4088-9eaf-3d0b2406c412-profile_image-600x600.jpg"
+  },
+  "avatars/dslily.webp": {
+    "artist": "ds_lily",
+    "page": "https://www.twitch.tv/ds_lily",
+    "image": "https://static-cdn.jtvnw.net/jtv_user_pictures/29163d46-1877-4938-a666-b6fdc4ebe260-profile_image-600x600.png"
+  },
+  "avatars/moxsy.webp": {
+    "artist": "Moxsy",
+    "page": "https://www.twitch.tv/moxsy",
+    "image": "https://static-cdn.jtvnw.net/jtv_user_pictures/997276bf-9273-4c7c-a477-177b2b34b6cb-profile_image-600x600.png"
+  },
+  "avatars/pohxkappa.webp": {
+    "artist": "Pohx",
+    "page": "https://www.twitch.tv/pohx",
+    "image": "https://static-cdn.jtvnw.net/jtv_user_pictures/10a32062-7974-4ebb-91f2-9453c0a4ba99-profile_image-600x600.png"
+  },
+  "avatars/nugiyen.webp": {
+    "artist": "nugiyen",
+    "page": "https://www.twitch.tv/nugiyen",
+    "image": "https://static-cdn.jtvnw.net/jtv_user_pictures/b2348c31-983d-4fcb-b7ec-d7a32acac251-profile_image-600x600.png"
+  },
+  "avatars/alkaizersenpai.webp": {
+    "artist": "Alkaizer",
+    "page": "https://www.twitch.tv/alkaizerx",
+    "image": "https://static-cdn.jtvnw.net/jtv_user_pictures/a9115fe1-cdfb-4ccc-b000-bfd882d5c191-profile_image-600x600.png"
+  },
+  "avatars/787.webp": {
+    "artist": "787prada",
+    "page": "https://www.twitch.tv/787prada",
+    "image": "https://static-cdn.jtvnw.net/jtv_user_pictures/66bc9c1a-82f9-4698-a3ed-3a8dcf2ff26d-profile_image-600x600.png"
+  },
+  "avatars/mannipoe.webp": {
+    "artist": "Manni2",
+    "page": "https://www.twitch.tv/manni2",
+    "image": "https://static-cdn.jtvnw.net/jtv_user_pictures/49f4581c-4a5b-414d-8559-56887f9c56c0-profile_image-600x600.png"
+  },
+  "avatars/ziggydgaming.webp": {
+    "artist": "ZiggyD",
+    "page": "https://www.twitch.tv/ziggydlive",
+    "image": "https://static-cdn.jtvnw.net/jtv_user_pictures/ziggydlive-profile_image-7c551aab8c3233e6-600x600.jpeg"
+  },
+  "avatars/xthefarmerx_poe2.webp": {
+    "artist": "XTheFarmerX",
+    "page": "https://www.twitch.tv/xthefarmerx",
+    "image": "https://static-cdn.jtvnw.net/jtv_user_pictures/f76e7267-87f9-476e-839a-759dc4d346b1-profile_image-600x600.png"
+  },
+  "avatars/wudijo.webp": {
+    "artist": "wudijo",
+    "page": "https://www.twitch.tv/wudijo",
+    "image": "https://static-cdn.jtvnw.net/jtv_user_pictures/12dff549-033e-4571-92c3-043af0ccf4c3-profile_image-600x600.png"
+  },
+  "avatars/raxxanterax.webp": {
+    "artist": "Raxxanterax",
+    "page": "https://www.twitch.tv/raxxanterax",
+    "image": "https://static-cdn.jtvnw.net/jtv_user_pictures/4e2e8391-8ba0-48cf-b1a8-310425507d55-profile_image-600x600.png"
+  },
+  "avatars/lolcohol.webp": {
+    "artist": "Lolcohol",
+    "page": "https://www.twitch.tv/lolcohol",
+    "image": "https://static-cdn.jtvnw.net/jtv_user_pictures/f3280678-df92-4d0a-b9fc-ebbdfa1f5aad-profile_image-600x600.png"
+  },
+  "avatars/tatiantel2.webp": {
+    "artist": "Tatiantel2",
+    "page": "https://www.twitch.tv/tatiantel2",
+    "image": "https://static-cdn.jtvnw.net/jtv_user_pictures/6ed3fb04-3b26-4041-ba80-b81908095c43-profile_image-600x600.png"
+  },
+  "avatars/peuget2.webp": {
+    "artist": "Peuget2",
+    "page": "https://www.twitch.tv/peuget2",
+    "image": "https://static-cdn.jtvnw.net/jtv_user_pictures/bfe9bfc4-a465-4602-ab26-d147104658e7-profile_image-600x600.png"
+  },
+  "avatars/lexyu.webp": {
+    "artist": "Lexyu",
+    "page": "https://www.twitch.tv/lexyu",
+    "image": "https://static-cdn.jtvnw.net/jtv_user_pictures/8dda96f9-c489-47cf-ad4f-32f277fbdf47-profile_image-600x600.png"
+  },
+  "avatars/milkybk_.webp": {
+    "artist": "MilkyBK",
+    "page": "https://www.twitch.tv/milkybk_",
+    "image": "https://static-cdn.jtvnw.net/jtv_user_pictures/c712d923-6765-4772-83a9-46c761525c3b-profile_image-600x600.png"
+  },
+  "avatars/redvilespoe.webp": {
+    "artist": "Redviles",
+    "page": "https://www.twitch.tv/redviles",
+    "image": "https://static-cdn.jtvnw.net/jtv_user_pictures/78f7e961-106f-4d23-8cb8-12c80e3daba6-profile_image-600x600.png"
+  },
+  "avatars/tytykiller.webp": {
+    "artist": "Tytykiller",
+    "page": "https://www.twitch.tv/tytykiller",
+    "image": "https://static-cdn.jtvnw.net/jtv_user_pictures/01589346-7788-43e0-903a-23fb2ecdb7c5-profile_image-600x600.png"
+  },
+  "avatars/dsfarblarwaggle.webp": {
+    "artist": "Waggle",
+    "page": "https://www.twitch.tv/waggle",
+    "image": "https://static-cdn.jtvnw.net/jtv_user_pictures/d24e25bb-afee-4ce9-8ebe-a43ba4a46553-profile_image-600x600.png"
+  },
+  "avatars/quin69tv.webp": {
+    "artist": "Quin69",
+    "page": "https://www.twitch.tv/quin69",
+    "image": "https://static-cdn.jtvnw.net/jtv_user_pictures/2f5addde-fd0d-4a10-82a9-ea91ebb17f8d-profile_image-600x600.png"
+  },
+  "avatars/empyriangaming.webp": {
+    "artist": "EmpyreanGaming",
+    "page": "https://www.twitch.tv/empyriangaming",
+    "image": "https://static-cdn.jtvnw.net/jtv_user_pictures/8a029c3d-93ab-4e43-8ea9-743ad9dad1a4-profile_image-600x600.png"
+  },
+  "avatars/talkativetri.webp": {
+    "artist": "Talkative Tri",
+    "page": "https://www.twitch.tv/talkativetri",
+    "image": "https://static-cdn.jtvnw.net/jtv_user_pictures/b3c3ee30-456c-4e91-b740-b2d4a957927a-profile_image-600x600.png"
+  },
+  "avatars/beltonpoe.webp": {
+    "artist": "Belton",
+    "page": "https://www.twitch.tv/beltonpoe",
+    "image": "https://static-cdn.jtvnw.net/jtv_user_pictures/305665bc-9edd-4955-ab30-8d8f099a25e9-profile_image-600x600.png"
+  },
+  "avatars/neversink.webp": {
+    "artist": "NeverSink",
+    "page": "https://www.twitch.tv/neversink",
+    "image": "https://static-cdn.jtvnw.net/jtv_user_pictures/neversink-profile_image-10dfb153a2d7862d-600x600.jpeg"
+  },
+  "avatars/kripparrian.webp": {
+    "artist": "Kripparrian",
+    "page": "https://www.twitch.tv/nl_kripp",
+    "image": "https://static-cdn.jtvnw.net/jtv_user_pictures/401068e0-820a-4d9f-9e7c-1e5563398458-profile_image-600x600.png"
+  },
+  "avatars/rob2628.webp": {
+    "artist": "Rob2628",
+    "page": "https://www.twitch.tv/rob2628",
+    "image": "https://static-cdn.jtvnw.net/jtv_user_pictures/d5f96899-40fe-4ec1-b566-e7cefea872c1-profile_image-600x600.png"
+  },
+  "avatars/holyfkingshit.webp": {
+    "artist": "emiracles",
+    "page": "https://www.twitch.tv/emiracles",
+    "image": "https://static-cdn.jtvnw.net/jtv_user_pictures/2d1a9232-410a-4f93-8971-2428cf92991a-profile_image-600x600.jpeg"
+  },
+  "avatars/cutedog_.webp": {
+    "artist": "CuteDog_",
+    "page": "https://www.twitch.tv/cutedog_",
+    "image": "https://static-cdn.jtvnw.net/jtv_user_pictures/c9717332-4df2-4ffd-b067-8a476269b2c3-profile_image-600x600.png"
+  },
+  "avatars/raizqt.webp": {
+    "artist": "RaizQT",
+    "page": "https://www.twitch.tv/raizqt",
+    "image": "https://static-cdn.jtvnw.net/jtv_user_pictures/91686c9e-1d94-41b1-8c39-94c693718afc-profile_image-600x600.png"
+  },
+  "avatars/exmagistr.webp": {
+    "artist": "EXMAGISTR",
+    "page": "https://www.twitch.tv/exmagistr",
+    "image": "https://static-cdn.jtvnw.net/jtv_user_pictures/5c467a9a-324a-4a0e-b088-77c0692d6898-profile_image-600x600.png"
+  },
+  "avatars/goodboy_tvv.webp": {
+    "artist": "GoodBoy TV",
+    "page": "https://www.twitch.tv/goodboy_tv",
+    "image": "https://static-cdn.jtvnw.net/jtv_user_pictures/7337921c-1be0-4d4c-b5d8-b7575291bde3-profile_image-300x300.png"
+  },
+  "avatars/forsalive.webp": {
+    "artist": "Forsalive",
+    "page": "https://www.twitch.tv/forsalive",
+    "image": "https://static-cdn.jtvnw.net/jtv_user_pictures/8d39588c-6b9f-404f-8b6b-bd69fa0b6da2-profile_image-600x600.png"
+  },
+  "avatars/shlyapagornostaya.webp": {
+    "artist": "BlindErmine",
+    "page": "https://www.twitch.tv/blindermine",
+    "image": "https://static-cdn.jtvnw.net/jtv_user_pictures/87dae830-64d3-433e-af94-be37199e4945-profile_image-600x600.png"
+  },
+  "avatars/meshamaan.webp": {
+    "artist": "MeShaMaaN",
+    "page": "https://www.twitch.tv/meshamaan",
+    "image": "https://static-cdn.jtvnw.net/jtv_user_pictures/eeeb3502-9b95-4106-97f5-2a59a77fa25f-profile_image-600x600.png"
+  },
+  "avatars/garypoe.webp": {
+    "artist": "Gary",
+    "page": "https://www.twitch.tv/gary_poetter",
+    "image": "https://static-cdn.jtvnw.net/jtv_user_pictures/e6735983-614f-4d85-9281-d5363b2eb1f5-profile_image-600x600.png"
+  },
+  "avatars/qordes.webp": {
+    "artist": "Qordes",
+    "page": "https://www.twitch.tv/qordes",
+    "image": "https://static-cdn.jtvnw.net/jtv_user_pictures/cafe7a7f-29aa-4677-a7a1-511a5363b3d3-profile_image-600x600.png"
   }
 }

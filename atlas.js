@@ -12,30 +12,43 @@
  const flagFiles={ru:'ru',en:'gb',pl:'pl',de:'de',ja:'jp',zh:'cn',ko:'kr'};
  const langCodes={ru:'RU',en:'EN',pl:'PL',de:'DE',ja:'JA',zh:'ZH',ko:'KO'};
  const roles={start:'Личный старт',lean:'Склоняется',recommend:'Советует',test:'Тестировал',endgame:'Поздний эндгейм',theory:'Теория',doubt:'Сомневается'};
- const fields={cls:'Класс',spec:'Восхождение',role:'Позиция автора'};
+ const modes={
+  difficulty:{label:'Сложность',flag:'hc',options:{sc:'SC',hc:'HC'}},
+  economy:{label:'Торговля',flag:'ssf',options:{trade:'Trade',ssf:'SSF'}}
+ };
+ const fields={cls:'Класс',spec:'Восхождение'};
  const preferred=['skladic','fubgun','zizaran','poebota','dr3adful','madarapoe','jungroan','mistercop','kondyss','lowepe'];
- const nicks={talamoana:'таламоана тала моана таламоан тала моан таламоана2 talamoana2 talamoan mrshock3d',ckaiba9:'скайба скаиба скарабей скарабеевы мысли скарабьи мысли scarab9 ckaiba9 skaiba skyba',magefist:'магeфист магефист мейджфист мейдж фист',mathilification:'матил матхил',jorgenpoe:'йорген джорген',aer0:'аэро аэрo',unclejay69:'анклджей анкл джей',forefinger404:'форфингер',asmodeusclips:'асмодеус',poebota:'поебота пое бота батон',fubgun:'фубган фубгун фабган фабгун',jungroan:'джангроан жангроан джангроуан',skladic:'складик',mistercop:'мистер коп мистеркоп коп',kingpinuwu:'кингпин',ronarray:'ронаррей',mordarim:'мордарим',zizaran:'зизаран зиз',madarapoe:'мадара',spicysushi:'спайси суши спайсисуши',ruetoo:'руету руэто руиту',cardiff:'кардифф кардиф',coldvision:'колдвижн колдвизион',dr3adful:'дредфул дредфулл dreadful',lowepe:'ловепе',kondyss:'кондис кондыс'};
+ const nicks={alohaa:'алоха алохаа aloha alohaatwitch alohaatft ll566847#3765 монах виверна',kingkongor:'кингконгор кинг конгор конгор king kongor kongor KingKongor#1831',talamoana:'таламоана тала моана таламоан тала моан таламоана2 talamoana2 talamoan mrshock3d',ckaiba9:'скайба скаиба скарабей скарабеевы мысли скарабьи мысли scarab9 ckaiba9 skaiba skyba',magefist:'магeфист магефист мейджфист мейдж фист',mathilification:'матил матхил',jorgenpoe:'йорген джорген',aer0:'аэро аэрo',unclejay69:'анклджей анкл джей',forefinger404:'форфингер',asmodeusclips:'асмодеус',poebota:'поебота пое бота батон',fubgun:'фубган фубгун фабган фабгун',jungroan:'джангроан жангроан джангроуан',skladic:'складик',mistercop:'мистер коп мистеркоп коп',kingpinuwu:'кингпин',ronarray:'ронаррей',mordarim:'мордарим',zizaran:'зизаран зиз',madarapoe:'мадара',spicysushi:'спайси суши спайсисуши',ruetoo:'руету руэто руиту',cardiff:'кардифф кардиф',coldvision:'колдвижн колдвизион',dr3adful:'дредфул дредфулл dreadful',lowepe:'ловепе',kondyss:'кондис кондыс'};
  const terms={Duelist:'дуалист дуэлянт дуэлист дуелист',Shadow:'шадоу',Ranger:'рейнджер охотница с луком',Huntress:'huntress охотница амазонка',Knight:'рыцарь',Infiltrator:'инфильтратор',Assassin:'ассасин',Deadeye:'снайпер',Witch:'ведьма',Druid:'друид',Warrior:'вар воин',Mercenary:'наемник',Monk:'монах',Sorceress:'сорка',Ловушки:'траппер трапер трапы ловушки ловушками trap trapper traps',Мечи:'мечник мечами sword swords','Миньоны':'миньонщик приспешники summoner minions',Cyclone:'циклон вихрь',Тотемы:'тотемщик totems'};
- const stateDefault={tab:'catalog',build:'',buildClass:'',buildSpec:'',buildQ:'',buildSort:'',act1:false,ownStart:false,ownTest:false,q:'',cls:'',spec:'',arch:'',role:'',live:false,play:false,fav:false,sort:'default',group:'none',mapMode:'start',mapClass:'',mapAxis:'class'};
+ const stateDefault={tab:'catalog',build:'',buildClass:'',buildSpec:'',buildQ:'',buildSort:'',act1:false,ownStart:false,ownTest:false,q:'',cls:[],spec:[],arch:'',live:false,play:false,difficulty:'',economy:'',fav:false,sort:'default',group:'none',mapMode:'start',mapClass:'',mapAxis:'class'};
  const empty=()=>({...stateDefault});
  const escape=s=>String(s??'').replace(/[&<>"']/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
  const norm=s=>String(s??'').toLowerCase().replaceAll('ё','е').normalize('NFKC');
  const nameClass=cls=>classes[cls]||cls;
- const pct=w=>w==null?'—':Number(w).toFixed(2).replace('.',',');
  const plural=(n,a,b,c)=>n%10===1&&n%100!==11?a:n%10>=2&&n%10<=4&&(n%100<10||n%100>=20)?b:c;
  let state=empty(),creators=[],archs=[],specs=[],saved=new Set(),openId='',ready=false,navFocus=null,searchTimer,filterOpener=null;
  const favoriteKey='wraeclast-atlas:favorites.v1';
- try{const list=JSON.parse(localStorage.getItem(favoriteKey)||'[]');if(Array.isArray(list))saved=new Set(list.filter(x=>typeof x==='string'))}catch{}
+ function loadFavorites(){
+  try{
+   const list=JSON.parse(localStorage.getItem(favoriteKey)||'[]');
+   if(Array.isArray(list))saved=new Set(creators.filter(c=>list.includes(c.id)).map(c=>c.id));
+  }catch{}
+ }
  function readURL(){
   const params=new URLSearchParams(location.search),s=empty();
-  for(const k of ['q','cls','spec','role','sort','group','mapMode','mapClass','mapAxis','tab','build','buildClass','buildSpec','buildQ','buildSort'])if(params.has(k))s[k]=params.get(k);
+  for(const k of ['q','sort','group','mapMode','mapClass','mapAxis','tab','build','buildClass','buildSpec','buildQ','buildSort'])if(params.has(k))s[k]=params.get(k);
   for(const k of ['live','play','fav','act1','ownStart','ownTest'])s[k]=params.get(k)==='1';
+  for(const [key,mode] of Object.entries(modes)){
+   const v=params.get(key);
+   if(Object.hasOwn(mode.options,v))s[key]=v;
+  }
   if(!['catalog','map','starters'].includes(s.tab))s.tab='catalog';
-  if(!Object.hasOwn(classes,s.cls))s.cls='';
-  if(!Object.hasOwn(roles,s.role))s.role='';
+  for(const key of Object.keys(fields)){
+   const valid=new Set(filterOptions(key).map(([value])=>value));
+   s[key]=[...new Set(params.getAll(key))].filter(value=>valid.has(value));
+  }
   if(!Object.hasOwn(roles,s.mapMode))s.mapMode='start';
   if(!['class','arch'].includes(s.mapAxis))s.mapAxis='class';
-  if(!specs.includes(s.spec))s.spec='';
   s.arch=params.get('direction')||'';
   if(!archs.includes(s.arch))s.arch='';
   if(!['default','alpha','sources'].includes(s.sort))s.sort='default';
@@ -47,21 +60,31 @@
   for(const [k,v] of Object.entries(state)){
    const buildField=k.startsWith('build')||['act1','ownStart','ownTest'].includes(k);
    if(state.tab==='starters'&&k!=='tab'&&!buildField||state.tab!=='starters'&&buildField)continue;
+   if(Array.isArray(v)){for(const value of v)u.searchParams.append(k,value);continue}
    if(v!==stateDefault[k]&&v!=='')u.searchParams.set(k==='arch'?'direction':k,typeof v==='boolean'?'1':v);
   }
   if(author)u.searchParams.set('author',author);
   if(location.href!==u.href)history[method]({atlas:true},'',u);
  }
- function matchesPick(p){return (!state.cls||p.classId===state.cls)&&(!state.spec||p.spec===state.spec)&&(!state.arch||p.archetypes.includes(state.arch))&&(!state.role||p.role===state.role)}
+ const filteringStarts=()=>state.cls.length>0||state.spec.length>0;
+ function matchesPick(p){
+  return (!filteringStarts()||p.role==='start') &&
+   (!state.cls.length||state.cls.includes(p.classId)) &&
+   (!state.spec.length||state.spec.includes(p.spec)) &&
+   (!state.arch||p.archetypes.includes(state.arch));
+ }
  function searchText(c){
-  const words=[c.name,c.handle,c.original.topic,nicks[c.id]||'',c.summary,c.original.prior_notes.replace(/https?:\/\/[^)\s]+/g,''),...c.original.sources.flatMap(s=>[s.label,s.note]),languages[c.lang],...c.picks.flatMap(p=>[p.classId,nameClass(p.classId),p.spec,p.build,roles[p.role],...p.archetypes,...[p.classId,p.spec,...p.archetypes].map(a=>terms[a]||'')])];
+  const words=[c.name,c.handle,c.aliases,c.original.topic,nicks[c.id]||'',c.summary,c.original.prior_notes.replace(/https?:\/\/[^)\s]+/g,''),...c.original.sources.flatMap(s=>[s.label,s.note]),languages[c.lang],...c.picks.flatMap(p=>[p.classId,nameClass(p.classId),p.spec,p.build,roles[p.role],...p.archetypes,...[p.classId,p.spec,...p.archetypes].map(a=>terms[a]||'')])];
   return norm(words.join(' '));
  }
  function isMatch(c){
+  for(const [key,{flag}] of Object.entries(modes)){
+   if(state[key] && (state[key]===flag)!==(c.modes?.[flag]===true))return false;
+  }
   if(state.fav&&!saved.has(c.id))return false;
   if(state.live && window.AuthorDetail.streamStatus.get(c.twitch)!==true)return false;
   if(state.play&&c.original.prerelease_hands_on_poe2_1_0.status!=='yes')return false;
-  if((state.cls||state.spec||state.arch||state.role)&&!c.picks.some(matchesPick))return false;
+  if((filteringStarts()||state.arch)&&!c.picks.some(matchesPick))return false;
   return !state.q.trim()||norm(state.q).trim().split(/\s+/).every(t=>c.searchable.includes(t));
  }
  function rank(c){const n=preferred.indexOf(c.id);return n<0?preferred.length+c.order:n}
@@ -74,28 +97,48 @@
   });
  }
  function quickActive(k,v){
-  if(!k)return !state.cls&&!state.spec&&!state.arch;
+  if(!k)return !state.cls.length&&!state.spec.length&&!state.arch;
+  if(k==='cls')return state.cls.includes(v);
   return state[k]===v;
  }
  const quick=[['','','Все направления','grid'],['cls','Duelist','Duelist','duelist'],['cls','Shadow','Shadow','shadow'],['arch','Ловушки','Ловушки','trap'],['arch','Миньоны','Миньоны','skull']];
  function renderQuick(){
   $('quick').innerHTML=quick.map(([key,v,label,img])=>'<button type="button" class="qf" data-action="quick" data-key="'+key+'" data-val="'+escape(v)+'" aria-pressed="'+quickActive(key,v)+'">'+(['duelist','shadow'].includes(img)?'<img alt="" src="assets/classes/'+img+'.webp">':ico(img))+escape(label)+'</button>').join('');
  }
- function options(config){
-  return config.map(([v,l])=>'<option value="'+escape(v)+'">'+escape(l)+'</option>').join('');
+ function filterOptions(key){
+  if(key==='spec')return specs.map(s=>[s,s]);
+  return Object.entries(classes);
  }
  function controls(){
-  const f={cls:[['','Все классы'],...Object.entries(classes)],spec:[['','Любое восхождение'],...specs.map(s=>[s,s])],role:[['','Любая позиция'],...Object.entries(roles)]};
-  $('select-filters').innerHTML=Object.entries(f).map(([k,op])=>'<label class="filter-select">'+fields[k]+'<select id="field-'+k+'" data-field="'+k+'">'+options(op)+'</select></label>').join('');
+  $('mode-options').innerHTML=Object.entries(modes).map(([key,{label,options}])=>
+   '<div role="group" aria-label="'+label+'">'+Object.entries(options).map(([value,name])=>
+    '<button type="button" data-action="mode" data-key="'+key+'" data-val="'+value+'">'+name+'</button>'
+   ).join('')+'</div>'
+  ).join('');
+  $('filter-groups').innerHTML=Object.entries(fields).map(([key,title])=>{
+   const rows=filterOptions(key).map(([value,label])=>{
+    const file=value.toLowerCase().replaceAll(' ','-');
+    const portrait='<img class="filter-portrait" alt="" src="assets/filter-portraits/'+escape(file)+'.webp?v=alpha10">';
+    return '<label class="check"><input type="checkbox" data-field="'+key+'" value="'+escape(value)+'">'+portrait+'<span>'+escape(label)+'</span></label>';
+   });
+   return '<fieldset><legend>'+title+'</legend>'+rows.join('')+'</fieldset>';
+  }).join('');
+ }
+ function toggleChoice(key,value){
+  const selected=state[key];
+  state[key]=selected.includes(value)?selected.filter(v=>v!==value):[...selected,value];
  }
  function syncControls(){
   $('q').value=state.q;$('sort').value=state.sort;$('group').value=state.group;
+  for(const button of $('mode-options').querySelectorAll('button'))button.setAttribute('aria-pressed',state[button.dataset.key]===button.dataset.val);
   for(const k of ['live','play'])$(k).checked=state[k];
-  Object.keys(fields).forEach(k=>$('field-'+k).value=state[k]);
+  for(const input of $('filter-groups').querySelectorAll('input'))input.checked=state[input.dataset.field].includes(input.value);
   renderQuick();
  }
  const tokens=()=>[
-  ...(state.cls?[['cls','',nameClass(state.cls)]]:[]),...(state.spec?[['spec','',state.spec]]:[]),...(state.arch?[['arch','',state.arch]]:[]),...(state.role?[['role','',roles[state.role]]]:[]),...(state.trust?[['','Вес от '+pct(state.trust)]]:[]),
+  ...Object.keys(modes).filter(k=>state[k]).map(k=>[k,'',modes[k].options[state[k]]]),
+  ...state.cls.map(v=>['cls',v,nameClass(v)]),
+  ...state.spec.map(v=>['spec',v,v]),...(state.arch?[['arch','',state.arch]]:[]),
   ...['live','play','fav'].filter(k=>state[k]).map(k=>[k,'',{live:'Сейчас в эфире',play:'Плейтест 1.0',fav:'Избранное'}[k]]),...(state.q?[['q','','Поиск: '+state.q]]:[])
  ];
  function paintActive(){const tags=tokens();$('active-filters').innerHTML=tags.map(([k,v,l])=>'<button type="button" class="filter-tag" data-action="remove" data-key="'+k+'" data-val="'+escape(v)+'" aria-label="Убрать фильтр '+escape(l)+'">'+escape(l)+ico('x')+'</button>').join('');$('reset').disabled=!tags.length; }
@@ -107,7 +150,10 @@
  function card(c,groupKey){
   const ctx=c.picks.filter(matchesPick);
   const pick=(state.group==='class'?ctx.find(p=>nameClass(p.classId)===groupKey):state.group==='spec'?ctx.find(p=>p.spec===groupKey):state.group==='role'?ctx.find(p=>roles[p.role]===groupKey):null)||ctx[0];
-  const starts=(state.group==='spec'?ctx.filter(p=>p.spec===pick?.spec):c.picks).filter(p=>p.role==='start');
+  const starts=ctx.filter(p=>p.role==='start' &&
+   (state.group!=='spec'||p.spec===pick?.spec) &&
+   (state.group!=='class'||p.classId===pick?.classId) &&
+   (state.group!=='role'||p.role===pick?.role));
   const startLine=starts.map(p=>[nameClass(p.classId),p.spec,p.startLabel??p.build].filter(Boolean).map(escape).join(' → ')).filter(Boolean);
   const startHTML=startLine.length?'<div class="start-route"><small>Личный старт</small><strong>'+startLine.join('<br>')+'</strong></div>':'';
   const alternatives=ctx.filter(p=>p.role==='lean' && p.classId);
@@ -115,7 +161,7 @@
   const who=multiLean?[...new Set(alternatives.map(p=>nameClass(p.classId)))].join(' / '):state.group==='spec'&&pick?.spec?[pick.classId,pick.spec,pick.build].filter(Boolean).join(' → '):pick?nameClass(pick.classId)||pick.archetypes[0]||pick.build:'';
   const status=multiLean?'Рассматривает':pick?roles[pick.role]:'Личный старт не подтверждён';
   const bookmarked=saved.has(c.id);
-  return '<article class="person" data-person="'+c.id+'"><div class="card-body"><div class="identity"><div class="avatar" aria-hidden="true">'+escape(c.name.slice(0,1))+'<img alt="" loading="lazy" width="46" height="46" src="assets/avatars/'+encodeURIComponent(c.handle.slice(1).toLowerCase())+'.webp"></div><div class="namebox"><div class="name-line"><button class="author-name" type="button" data-action="open" data-id="'+c.id+'" aria-label="Открыть профиль '+escape(c.name)+'">'+escape(c.name)+'</button>'+window.AuthorDetail.liveBadge(c.twitch)+'</div><div class="meta"><span class="card-language" title="'+languages[c.lang]+'"><img src="assets/flags/'+flagFiles[c.lang]+'.svg" width="18" height="13" alt="">'+langCodes[c.lang]+'</span></div></div><button class="fav-btn" type="button" data-action="fav" data-id="'+c.id+'" aria-pressed="'+bookmarked+'" aria-label="'+(bookmarked?'Убрать из избранного':'В избранное')+' — '+escape(c.name)+'">'+ico('bookmark')+'</button></div>'+startHTML+(pick?.role==='start'?'':'<div class="card-pick">'+(who?'<span class="class-label" data-class="'+escape(pick.classId)+'">'+escape(who)+'</span>':'')+'<span class="role-label">'+escape(status)+'</span></div>')+'<p class="card-summary">'+escape(c.summary)+'</p></div>'+window.AuthorDetail.authorLinks(c).outerHTML+'</article>';
+  return '<article class="person" data-person="'+c.id+'"><div class="card-body"><div class="identity"><div class="avatar" aria-hidden="true">'+escape(c.name.slice(0,1))+'<img alt="" loading="lazy" width="46" height="46" src="assets/avatars/'+encodeURIComponent(c.handle.slice(1).toLowerCase())+'.webp"></div><div class="namebox"><div class="name-line"><button class="author-name" type="button" data-action="open" data-id="'+c.id+'" aria-label="Открыть профиль '+escape(c.name)+'">'+escape(c.name)+'</button>'+window.AuthorDetail.liveBadge(c.twitch)+'</div><div class="meta"><span class="card-language" title="'+languages[c.lang]+'"><img src="assets/flags/'+flagFiles[c.lang]+'.svg" width="18" height="13" alt="">'+langCodes[c.lang]+'</span>'+window.AuthorDetail.modeBadges(c)+'</div></div><button class="fav-btn" type="button" data-action="fav" data-id="'+c.id+'" aria-pressed="'+bookmarked+'" aria-label="'+(bookmarked?'Убрать из избранного':'В избранное')+' — '+escape(c.name)+'">'+ico('bookmark')+'</button></div>'+startHTML+(pick?.role==='start'?'':'<div class="card-pick">'+(who?'<span class="class-label" data-class="'+escape(pick.classId)+'">'+escape(who)+'</span>':'')+'<span class="role-label">'+escape(status)+'</span></div>')+'<p class="card-summary">'+escape(c.summary)+'</p></div>'+window.AuthorDetail.authorLinks(c).outerHTML+'</article>';
  }
  function groupRows(list){
   const buckets=new Map();
@@ -135,6 +181,9 @@
   if(!n && state.live && !window.AuthorDetail.streamStatus.size){
    $('cards').innerHTML='<div class="empty"><h3>'+(checkedAt?'Статусы Twitch недоступны':'Проверяем эфиры Twitch…')+'</h3></div>';return;
   }
+  if(!n && filteringStarts() && !state.fav && !state.q && !state.live && !state.play && !state.arch && !state.difficulty && !state.economy){
+   $('cards').innerHTML='<div class="empty"><h3>Личных стартов пока нет</h3><p>Попробуй другой класс или восхождение.</p><button type="button" data-action="reset">Показать всех авторов</button></div>';return;
+  }
   if(!n){$('cards').innerHTML='<div class="empty"><h3>'+(state.fav&&!saved.size?'В избранном пока пусто':'Совпадений пока нет')+'</h3><p>'+(state.fav&&!saved.size?'Нажми на закладку в карточке автора.':'Попробуй убрать один из фильтров или изменить запрос.')+'</p><button type="button" data-action="reset">Показать всех авторов</button></div>';return}
   const grid=(ls,key)=>'<div class="cardgrid">'+ls.map(c=>card(c,key)).join('')+'</div>';
   $('cards').innerHTML=state.group==='none'?grid(list,''):groupRows(list).map(([k,ls])=>'<h3 class="group-title">'+escape(k)+' <small>'+ls.length+'</small></h3>'+grid(ls,k)).join('');
@@ -153,8 +202,8 @@
  function renderMap(){
   window.Opinions?.render($('map'),creators,{mode:state.mapMode,axis:state.mapAxis,classId:state.mapClass,
    onClassChange:key=>{state.mapClass=key;writeURL()},onAxisChange:axis=>{state.mapAxis=axis;state.mapClass='';writeURL()},
-   showArchetype:(arch,role)=>{state={...empty(),arch,role};commit('pushState');$('workspace').scrollIntoView({block:'start'})},
-   openAuthor,showClass:(cls,role)=>{state={...empty(),cls,role};commit('pushState');$('workspace').scrollIntoView({block:'start'})},
+   showArchetype:arch=>{state={...empty(),arch};commit('pushState');$('workspace').scrollIntoView({block:'start'})},
+   openAuthor,showClass:cls=>{state={...empty(),cls:[cls]};commit('pushState');$('workspace').scrollIntoView({block:'start'})},
    onModeChange:role=>{state.mapMode=role;state.mapClass='';writeURL()}});
  }
  function render(){
@@ -185,18 +234,28 @@
  $('sort').onchange=e=>{state.sort=e.target.value;commit()};$('group').onchange=e=>{state.group=e.target.value;commit()};
  $('filters').onchange=e=>{const el=e.target;
   if(el.id==='play'||el.id==='live')state[el.id]=el.checked;
-  else if(el.dataset.field)state[el.dataset.field]=el.value;else return;commit();
+  else if(el.dataset.field)toggleChoice(el.dataset.field,el.value);
+  else return;
+  commit();
  };
  $('catalog').addEventListener('click',e=>{
   const b=e.target.closest('[data-action]');if(!b)return;const {action,key,val,id}=b.dataset;
+  if(action==='mode'){state[key]=state[key]===val?'':val;commit()}
   if(action==='open')openAuthor(id);
   if(action==='fav'){favorite(id);document.querySelector('.fav-btn[data-id="'+id+'"]')?.focus({preventScroll:true})}
   if(action==='reset')clearFilters();
   if(action==='quick'){
-   const active=key&&state[key]===val;state.cls='';state.spec='';state.arch='';if(key&&!active)state[key]=val;commit();
+   if(key==='cls')toggleChoice(key,val);
+   else if(key==='arch')state.arch=state.arch===val?'':val;
+   else{state.cls=[];state.spec=[];state.arch=''}
+   commit();
    document.querySelector('.qf[data-key="'+key+'"][data-val="'+val+'"]')?.focus({preventScroll:true});
   }
-  if(action==='remove'){state[key]=stateDefault[key];commit()}
+  if(action==='remove'){
+   if(Array.isArray(state[key]))state[key]=state[key].filter(v=>v!==val);
+   else state[key]=stateDefault[key];
+   commit();
+  }
  });
  document.addEventListener('error',e=>{if(e.target instanceof HTMLImageElement&&e.target.closest('.avatar'))e.target.hidden=true},true);
  document.addEventListener('keydown',e=>{
@@ -211,7 +270,7 @@
  });
  matchMedia('(min-width:1900px)').addEventListener('change',()=>{if($('filters').classList.contains('is-open'))showFilters(false)});
  window.addEventListener('popstate',()=>{if(!ready)return;const wanted=new URLSearchParams(location.search).get('author');if(openId!==wanted&&openId){openId='';window.AuthorDetail?.close()}readURL();render();if(wanted&&!openId)openAuthor(wanted,false)});
- window.addEventListener('storage',e=>{if(e.key===favoriteKey){try{saved=new Set(JSON.parse(e.newValue||'[]'));render()}catch{}}});
+ window.addEventListener('storage',e=>{if(e.key===favoriteKey){loadFavorites();render()}});
  let checking=false,checkedAt=0;
  async function refreshStreams(){
   if(checking || document.hidden || Date.now()-checkedAt<55000)return;
@@ -247,8 +306,8 @@
  }
  async function init(){
   try{
-   const r=await fetch('data.json');if(!r.ok)throw Error('data');const data=await r.json();
-   creators=data.creators;specs=[...new Set(creators.flatMap(c=>c.picks.map(p=>p.spec)).filter(Boolean))].sort();archs=[...new Set(creators.flatMap(c=>c.picks.flatMap(p=>p.archetypes)))].sort((a,b)=>a.localeCompare(b,'ru'));
+   const r=await fetch('data.json',{cache:'no-cache'});if(!r.ok)throw Error('data');const data=await r.json();
+   creators=data.creators;loadFavorites();specs=[...new Set(creators.flatMap(c=>c.picks.map(p=>p.spec)).filter(Boolean))].sort();archs=[...new Set(creators.flatMap(c=>c.picks.flatMap(p=>p.archetypes)))].sort((a,b)=>a.localeCompare(b,'ru'));
    creators.forEach((c,i)=>{c.order=i;c.twitch=window.AuthorDetail.twitchLogin(c.original);c.searchable=searchText(c)});
    window.Starters.init($('starters'),data.starters||[],creators,classes,(patch,method='replaceState')=>{
     Object.assign(state,patch);writeURL(method);
