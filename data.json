@@ -1641,7 +1641,9 @@
             "url": "https://mobalytics.gg/poe-2/builds/chaos-trapper-chayula-league-starter",
             "kind": "resource",
             "note": "Авторский планер из описания видео.",
-            "date": "2026-12-10"
+            "date": "2026-12-10",
+            "starterId": "chaos-null-trap-chayula",
+            "starterLabel": "Mobalytics"
           },
           {
             "kind": "resource",
@@ -1655,7 +1657,9 @@
             "url": "https://docs.google.com/spreadsheets/d/1o3uL2g8RRsWDDqOEw75SYDr2vZ9MEa81L19dcyf3dKA/edit?usp=sharing",
             "label": "Расчёты Cluster Trap",
             "note": "Авторская таблица из описания видео. Расчёты не заменяют тест на релизном клиенте.",
-            "date": "2026-12-09"
+            "date": "2026-12-09",
+            "starterId": "chaos-null-trap-chayula",
+            "starterLabel": "Расчёты Cluster Trap"
           },
           {
             "label": "YouTube",
@@ -2462,7 +2466,9 @@
             "url": "https://www.youtube.com/post/UgkxWor-Xhrm5QijvrE2BS_69OoQIZdmIlvr",
             "kind": "resource",
             "note": "В посте подтвердил личный старт на Blade Plunge Knight и обновление пассивок после раскрытия дерева.",
-            "date": "2026-12-11"
+            "date": "2026-12-11",
+            "starterId": "blade-plunge-squire-knight",
+            "starterLabel": "Дерево Knight"
           },
           {
             "label": "Разбор новых пассивных узлов · 0:00",
@@ -3014,7 +3020,9 @@
             "link_check": {
               "status": 200,
               "result": "responded"
-            }
+            },
+            "starterId": "cyclone-knight",
+            "starterLabel": "Первый акт"
           },
           {
             "url": "https://pobarchives.com/builds/poe2?author=FGKorbyn21",
@@ -3142,7 +3150,9 @@
             "url": "https://www.youtube.com/watch?v=LL9x5SGiI28&t=147s",
             "kind": "resource",
             "note": "Manifold Master → Determination. Вариант зачистки в 4:15, связка Forge of the Molten One и Heat Mirage на босса в 4:48–5:52.",
-            "date": "2026-12-11"
+            "date": "2026-12-11",
+            "starterId": "cyclone-duelist",
+            "starterLabel": "YouTube-гайд"
           },
           {
             "label": "Отдельный гайд Monk → Martial Artist",
@@ -3163,7 +3173,9 @@
             "url": "https://www.youtube.com/watch?v=CQiyOw4rl50&t=909s",
             "label": "Master at Arms · приоритет узлов",
             "note": "Обсуждает Manifold Master и выбор между уроном и защитой.",
-            "date": "2026-12-10"
+            "date": "2026-12-10",
+            "starterId": "cyclone-duelist",
+            "starterLabel": "Восхождение"
           },
           {
             "kind": "resource",
@@ -3350,14 +3362,18 @@
             "url": "https://www.youtube.com/watch?v=XUIGGkWFEbI&t=23s",
             "kind": "resource",
             "note": "Blood of the Arena с 0:39, связка Cyclone и Herald of Blood с 1:32, мастерства в 2:23, ранний маршрут в 3:20.",
-            "date": "2026-12-11"
+            "date": "2026-12-11",
+            "starterId": "bleed-perforate-master",
+            "starterLabel": "YouTube-гайд"
           },
           {
             "label": "Планер Explosive Bleed Master at Arms",
             "url": "https://mobalytics.gg/poe-2/profile/p4wnyhof/builds/1-0-explosive-bleed-master-at-arms-duelist",
             "kind": "resource",
             "note": "Планер автора по актам из описания видео.",
-            "date": "2026-12-11"
+            "date": "2026-12-11",
+            "starterId": "bleed-perforate-master",
+            "starterLabel": "Mobalytics"
           },
           {
             "kind": "resource",
@@ -3378,7 +3394,9 @@
             "url": "https://www.youtube.com/post/Ugkx_U2v47jXhN-mvk67cVLXDS9J9ebjmzu0",
             "label": "Итог выбора после стрима",
             "note": "В посте сообщил о решении и показал выбор в пользу Master at Arms.",
-            "date": "2026-12-10"
+            "date": "2026-12-10",
+            "starterId": "bleed-perforate-master",
+            "starterLabel": "Выбор восхождения"
           },
           {
             "kind": "resource",
@@ -4001,14 +4019,18 @@
             "url": "https://www.youtube.com/watch?v=CaReor1ZkJw&t=11s",
             "kind": "resource",
             "note": "Показаны Earthrend + Blade Plunge и Cyclone, оба могут перейти на Oro’s Sacrifice.",
-            "date": "2026-12-10"
+            "date": "2026-12-10",
+            "starterId": "earthrend-infernal-step-duelist",
+            "starterLabel": "YouTube-гайд"
           },
           {
             "label": "Infernal Step и Oro’s Sacrifice · 0:10",
             "url": "https://www.youtube.com/watch?v=FQxO0dBoyDI&t=10s",
             "kind": "resource",
             "note": "Отдельный разбор личного плана эндгейма. Пока теория.",
-            "date": "2026-12-11"
+            "date": "2026-12-11",
+            "starterId": "earthrend-infernal-step-duelist",
+            "starterLabel": "Эндгейм"
           },
           {
             "label": "Личный план Ulfhednar · 10 декабря",
@@ -5015,7 +5037,9 @@
             "url": "https://mobalytics.gg/poe-2/profile/cool-flower-gu3cqg/builds/2f5a6b13-ac71-45fe-a8e5-1fb22c321893",
             "label": "Предварительный планер Infernalist",
             "note": "Ссылка из описания ролика. 10 декабря автор сообщил о готовности черновика, содержание отдельно не проверено.",
-            "date": "2026-12-10"
+            "date": "2026-12-10",
+            "starterId": "minions-infernalist",
+            "starterLabel": "Mobalytics"
           },
           {
             "kind": "resource",
@@ -5791,7 +5815,9 @@
             "url": "https://www.youtube.com/watch?v=YftMmwmGYfM&t=163s",
             "label": "Lowepe · пересмотр старта после показа Master at Arms",
             "note": "С 2:43 объясняет, почему теперь наиболее вероятен Bleed Cyclone. Решение предварительное.",
-            "date": "2026-12-10"
+            "date": "2026-12-10",
+            "starterId": "bleed-cyclone-master",
+            "starterLabel": "Выбор восхождения"
           },
           {
             "kind": "resource",
@@ -6333,7 +6359,9 @@
             "url": "https://maxroll.gg/poe2/planner/fd9tzg07",
             "label": "Планер Palsteron на Maxroll",
             "note": "Ссылка из описания видео. Автор назвал версию на момент публикации предварительной. Содержимое планера не проверено.",
-            "date": "2026-12-10"
+            "date": "2026-12-10",
+            "starterId": "concussive-trap-infiltrator",
+            "starterLabel": "Maxroll"
           },
           {
             "url": "https://www.youtube.com/@Palsteron",
@@ -9705,14 +9733,18 @@
             "url": "https://www.youtube.com/watch?v=31E6j1S2s0c&t=48s",
             "note": "Видео с ротацией и возможным физическим переходом. Личный старт подтверждает в 9:39.",
             "date": "2026-12-11",
-            "kind": "resource"
+            "kind": "resource",
+            "starterId": "ed-ice-shot-unassigned",
+            "starterLabel": "YouTube-гайд"
           },
           {
             "label": "Maxroll · Bow Master at Arms",
             "url": "https://maxroll.gg/poe2/planner/16aayo07",
             "note": "Письменный план автора, будет актуализировать по ходу лиги.",
             "date": "2026-12-11",
-            "kind": "resource"
+            "kind": "resource",
+            "starterId": "ed-ice-shot-unassigned",
+            "starterLabel": "Maxroll"
           },
           {
             "kind": "resource",
@@ -10866,7 +10898,9 @@
             "url": "https://mobalytics.gg/poe-2/profile/carnarius/builds/the-behemoth-aftershock-armour-stacking-titan",
             "note": "План после баффов булав с отдельными секциями до и после 21-го уровня.",
             "date": "2026-12-11",
-            "kind": "resource"
+            "kind": "resource",
+            "starterId": "behemoth-shield-wall",
+            "starterLabel": "Mobalytics"
           },
           {
             "kind": "resource",
@@ -11980,7 +12014,9 @@
             "url": "https://mobalytics.gg/poe-2/profile/jorgen/builds/1-0-strength-stacking-squire-knight",
             "note": "Письменный гайд автора к своему старту.",
             "date": "2026-12-10",
-            "kind": "resource"
+            "kind": "resource",
+            "starterId": "strength-squire-knight",
+            "starterLabel": "Mobalytics"
           },
           {
             "label": "Ещё пять возможных стартов 1.0",
@@ -12606,7 +12642,9 @@
             "url": "https://maxroll.gg/poe2/planner/8gd6fh08",
             "note": "Планер автора с экипировкой и последовательностью камней.",
             "date": "2026-12-10",
-            "kind": "resource"
+            "kind": "resource",
+            "starterId": "freezing-trap-infiltrator",
+            "starterLabel": "Maxroll"
           },
           {
             "kind": "resource",
@@ -14287,7 +14325,9 @@
             "url": "https://www.youtube.com/watch?v=ijMdMExko8g&t=483s",
             "label": "Прокачка Knight · 8:03",
             "note": "Собственный план через кровотечение и Cyclone, Vaal Standard и Squire.",
-            "date": "2026-12-10"
+            "date": "2026-12-10",
+            "starterId": "bleed-cyclone-knight",
+            "starterLabel": "YouTube-гайд"
           },
           {
             "url": "https://www.youtube.com/channel/UCMMNW1SNXPyYKfK123N0snQ",
@@ -15865,7 +15905,9 @@
             "url": "https://www.youtube.com/watch?v=jcmYoN_eQek&t=38s",
             "note": "Оставляет Oil Barrage, меняет пассивы и рассматривает опции зачистки.",
             "date": "2026-12-11",
-            "kind": "resource"
+            "kind": "resource",
+            "starterId": "oil-barrage-wyvern-martial-artist",
+            "starterLabel": "Обновление билда"
           },
           {
             "label": "Прокачка Wyvern в первом акте",
@@ -16133,14 +16175,18 @@
             "url": "https://mobalytics.gg/poe-2/guides/campaign-martial-weapon-crafting",
             "note": "Как обновлять оружие в ходе кампании.",
             "kind": "resource",
-            "provenance": "https://www.youtube.com/watch?v=99jS_qMPkX8"
+            "provenance": "https://www.youtube.com/watch?v=99jS_qMPkX8",
+            "starterId": "daggers-viper-blade-assassin",
+            "starterLabel": "Крафт в актах"
           },
           {
             "label": "Mobalytics · план эндгейма 1.0",
             "url": "https://mobalytics.gg/poe-2/profile/guythatdies/guides/endgame-1-0-plan",
             "note": "Авторский план выхода на карты.",
             "kind": "resource",
-            "provenance": "https://www.youtube.com/watch?v=L1HG98dTQ3M"
+            "provenance": "https://www.youtube.com/watch?v=L1HG98dTQ3M",
+            "starterId": "daggers-viper-blade-assassin",
+            "starterLabel": "Выход на карты"
           },
           {
             "label": "Mobalytics · награды кампании",
@@ -17038,7 +17084,9 @@
             "url": "https://www.youtube.com/watch?v=UJwkrZMG4VM&t=350s",
             "note": "С 5:50 комментирует новые кадры Viper’s Bite и Cobra Lash.",
             "date": "2026-12-10",
-            "kind": "resource"
+            "kind": "resource",
+            "starterId": "cobra-lash-eclipse-chayula",
+            "starterLabel": "Cobra Lash"
           },
           {
             "label": "YouTube · Moxsy",
@@ -17334,14 +17382,18 @@
             "url": "https://www.youtube.com/watch?v=fBECVNI5Pkc",
             "note": "Обзор открытых пассивок, их преимуществ и ограничений.",
             "kind": "resource",
-            "date": "2026-12-07"
+            "date": "2026-12-07",
+            "starterId": "impale-extraction-infiltrator",
+            "starterLabel": "Infiltrator"
           },
           {
             "label": "Как работает Impale",
             "url": "https://www.youtube.com/watch?v=dEnAAZcv0ic",
             "note": "Разбор урона и взаимодействий пронзания.",
             "kind": "resource",
-            "date": "2026-12-10"
+            "date": "2026-12-10",
+            "starterId": "impale-extraction-infiltrator",
+            "starterLabel": "Механика Impale"
           },
           {
             "label": "Подкаст перед релизом 1.0",
@@ -18293,7 +18345,9 @@
             "url": "https://mobalytics.gg/poe-2/builds/plant-druid-oracle-endgame-guide",
             "note": "Письменный гайд автора по растениям.",
             "kind": "resource",
-            "provenance": "https://www.youtube.com/watch?v=EZ46yGnARew&t=58s"
+            "provenance": "https://www.youtube.com/watch?v=EZ46yGnARew&t=58s",
+            "starterId": "plants-oracle",
+            "starterLabel": "Mobalytics · эндгейм"
           },
           {
             "label": "Кампания · акты 1–4",
@@ -20493,7 +20547,9 @@
             "url": "https://t.me/exmpeka/2177",
             "kind": "resource",
             "note": "Рассчитывает, что Heralds помогут с зачисткой.",
-            "date": "2026-12-11"
+            "date": "2026-12-11",
+            "starterId": "dagger-cluster-infiltrator",
+            "starterLabel": "Ловушки и Heralds"
           },
           {
             "label": "YouTube · EXMAGISTR",
@@ -20692,14 +20748,18 @@
             "note": "Обновляемая таблица из описания гайда.",
             "kind": "resource",
             "provenance": "https://www.youtube.com/watch?v=aFig9dp00fM&t=4127s",
-            "shortcut": "sheets"
+            "shortcut": "sheets",
+            "starterId": "ed-contagion-lich",
+            "starterLabel": "Таблица"
           },
           {
             "label": "PoB · Lich",
             "url": "https://pobb.in/F6iCqmXo3DAn",
             "note": "Сборка автора из описания стартового гайда.",
             "kind": "resource",
-            "provenance": "https://www.youtube.com/watch?v=aFig9dp00fM&t=4127s"
+            "provenance": "https://www.youtube.com/watch?v=aFig9dp00fM&t=4127s",
+            "starterId": "ed-contagion-lich",
+            "starterLabel": "PoB"
           },
           {
             "label": "PoE 1 · старт в 3.30",
@@ -20830,7 +20890,9 @@
             "url": "https://maxroll.gg/poe2/planner/wpdkbc08",
             "note": "Планер прокачки из описания видео.",
             "kind": "resource",
-            "provenance": "https://www.youtube.com/watch?v=wNGcViCVK_M"
+            "provenance": "https://www.youtube.com/watch?v=wNGcViCVK_M",
+            "starterId": "minions-infernalist",
+            "starterLabel": "Maxroll"
           },
           {
             "label": "Изменения миньонов в 1.0",

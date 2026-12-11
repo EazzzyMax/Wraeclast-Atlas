@@ -311,7 +311,7 @@
    creators.forEach((c,i)=>{c.order=i;c.twitch=window.AuthorDetail.twitchLogin(c.original);c.searchable=searchText(c)});
    window.Starters.init($('starters'),data.starters||[],creators,classes,(patch,method='replaceState')=>{
     Object.assign(state,patch);writeURL(method);
-   });
+   },openAuthor);
    controls();readURL();ready=true;render();refreshStreams();setInterval(refreshStreams,60000);document.addEventListener("visibilitychange",refreshStreams);const id=new URLSearchParams(location.search).get('author');if(id)openAuthor(id,false);
   }catch(e){$('cards').innerHTML='<div class="empty"><h3>Справочник не загрузился</h3><p>Попробуй обновить страницу.</p><button type="button" id="again">Обновить</button></div>';$('again').onclick=()=>location.reload()}
  }

@@ -334,25 +334,13 @@
     top.classList.add('acd-source-link');
     box.append(top);
     if (s.note) box.append(el('p', '', s.note));
-    const meta = el('div', 'acd-source-meta');
-    meta.append(el('span', '', hostname(s.url)));
-    if (s.date) meta.append(el('span', '', s.date));
-    const check = s.link_check || {};
-    if (labels.checks[check.result]) {
-      const status = el('span', 'acd-status', labels.checks[check.result]);
-      if (['restricted', 'not_verified', 'not_found', 'login'].includes(check.result)) status.classList.add('acd-warning');
-      const details = [check.status ? 'HTTP ' + check.status : '', check.invite_name].filter(Boolean).join(' · ');
-      if (details) status.title = details;
-      meta.append(status);
-    }
-    if (safeUrl(s.provenance) && s.provenance !== s.url) meta.append(sourceLink('Откуда ссылка', s.provenance));
-    box.append(meta);
+    if (s.date && s.kind === 'resource') box.append(el('time', 'acd-source-meta', s.date));
     return box;
   }
   function renderList(state, container) {
     const q = fold(state.query).trim();
     const all = state.creator.original?.sources || [];
-    const rows = all.filter(s => fold([s.label, s.note, s.url, labels.checks[s.link_check?.result]].join(' ')).includes(q));
+    const rows = all.filter(s => fold([s.label, s.note, s.url, s.date].join(' ')).includes(q));
     container.replaceChildren();
     if (q) {
       const tally = el('p', 'acd-count', 'Найдено ' + rows.length + ' из ' + all.length);
@@ -522,5 +510,5 @@
     if (state.dialog.open) state.dialog.close();
     cleanup(state);
   }
-  window.AuthorDetail = { twitchLogin, streamStatus, updateTwitch, open, close, authorLinks, liveBadge, modeBadges, fitNames };
+  window.AuthorDetail = { twitchLogin, streamStatus, updateTwitch, open, close, authorLinks, sourceLink, liveBadge, modeBadges, fitNames };
 })();

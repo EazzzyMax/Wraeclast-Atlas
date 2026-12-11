@@ -314,7 +314,7 @@ label.check { cursor: pointer; }
 [data-theme] .sb-route, [data-theme] .start-route {border-left-color:var(--gold)}
 [data-theme] .sb-identity img, [data-theme] .filter-fields fieldset {border-color:var(--faint)}
 [data-theme=dark] .filters {border-color:var(--faint)}
-[data-theme=dark] .acd-warning, [data-theme=dark] .sb-caution {color:#f6bd69}
+[data-theme=dark] .acd-warning {color:#f6bd69}
 [data-theme=dark] .op-class-count {color:#83d2ff}
 
 [data-theme=light] :is(.op-axes,.op-side,.searchbox kbd,.acd-role,.acd-neutral,.card-pick .class-label) {
