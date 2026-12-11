@@ -1149,7 +1149,7 @@
       "handle": "@madarapoe",
       "lang": "ru",
       "weight": 0.5,
-      "summary": "На релизном эфире стартовал дуэлистом. В кадре маршрут Apex of Filth в акте III. Основное умение не установлено.",
+      "summary": "На панели в конце акта II видны Bloodied Blade 8, Charged Slash 10, Shred 10 и Intimidate 8. Позднее в кадре маршрут Apex of Filth в акте III.",
       "picks": [
         {
           "role": "start",
@@ -1381,7 +1381,7 @@
       ],
       "review": {
         "before": "Начнёт за Duelist без готового плана. В обзоре выделил Cyclone и урон Worldcutter по боссам. Своё восхождение и основное умение пока не назвал.",
-        "after": "На релизном эфире стартовал дуэлистом. В кадре маршрут Apex of Filth в акте III. Основное умение не установлено.",
+        "after": "На панели в конце акта II видны Bloodied Blade 8, Charged Slash 10, Shred 10 и Intimidate 8. Позднее в кадре маршрут Apex of Filth в акте III.",
         "heading": "До релизного эфира",
         "change": "update",
         "checkedAt": "2026-12-12",
