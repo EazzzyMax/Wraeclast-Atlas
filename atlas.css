@@ -68,3 +68,9 @@ footer{border-top:1px solid var(--faint);margin-top:45px;color:#686356;font-size
 #review-list b{font-size:13px;font-weight:500}
 #review-list a{display:inline-block;font-size:13px;margin:4px 16px 0 0;max-width:100%;text-underline-offset:3px}
 @media(max-width:590px){#update-count{display:block;margin:4px 0 0 16px}.review-controls select{width:100%}#review-query{flex:1}}
+
+#filter-groups .check{column-gap:6px;isolation:isolate}
+#filter-groups .check::before{content:"";position:absolute;inset:0 0 0 auto;width:var(--share,0%);background:rgb(141 174 209 / 13%);border-radius:0 4px 4px 0;pointer-events:none;z-index:-1}
+#filter-groups .check small{color:rgb(157 206 242 / 68%);font-variant-numeric:tabular-nums;flex:none;padding-right:2px}
+[data-theme=light] #filter-groups .check small{color:rgb(31 85 125 / 78%)}
+#filter-groups .check span{font-size:.81rem;line-height:1.15}

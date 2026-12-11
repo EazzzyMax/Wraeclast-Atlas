@@ -257,7 +257,13 @@
           "https://mobalytics.gg/poe-2/profile/pretty-shield-vzvt2g/builds/9e058f01-9ad8-4620-a640-b62982a22472"
         ],
         "checkedAt": "2026-12-10"
-      }
+      },
+      "audience": {
+        "youtube": 57600,
+        "twitch": 162418,
+        "telegram": 42955
+      },
+      "poeMain": true
     },
     {
       "id": "skladic",
@@ -499,7 +505,13 @@
           "https://www.youtube.com/watch?v=erE2JZmeJiw"
         ],
         "heading": "До обновления 11 декабря"
-      }
+      },
+      "audience": {
+        "youtube": 42900,
+        "twitch": 29499,
+        "telegram": 11535
+      },
+      "poeMain": true
     },
     {
       "id": "cardiff",
@@ -701,7 +713,13 @@
           "https://www.youtube.com/watch?v=sWD82t_6FOw"
         ],
         "checkedAt": "2026-12-10"
-      }
+      },
+      "audience": {
+        "youtube": 42500,
+        "twitch": 28184,
+        "telegram": 1930
+      },
+      "poeMain": true
     },
     {
       "id": "coldvision",
@@ -855,6 +873,11 @@
           "https://t.me/ucolda/327"
         ],
         "checkedAt": "2026-12-10"
+      },
+      "audience": {
+        "youtube": 11700,
+        "twitch": 3187,
+        "telegram": 550
       }
     },
     {
@@ -1066,7 +1089,13 @@
           "https://t.me/mistercoptg/5862"
         ],
         "heading": "До обновления 11 декабря"
-      }
+      },
+      "audience": {
+        "youtube": 41200,
+        "twitch": 80849,
+        "telegram": 11904
+      },
+      "poeMain": true
     },
     {
       "id": "madarapoe",
@@ -1297,7 +1326,13 @@
           "https://www.youtube.com/watch?v=ZwNA4dvYHuM&t=57s"
         ],
         "heading": "До обновления 11 декабря"
-      }
+      },
+      "audience": {
+        "youtube": 18200,
+        "twitch": 108410,
+        "telegram": 14605
+      },
+      "poeMain": true
     },
     {
       "id": "fubgun",
@@ -1560,7 +1595,12 @@
           "https://www.youtube.com/watch?v=OBQQ1RGUwNs&t=630s"
         ],
         "heading": "До обновления 11 декабря"
-      }
+      },
+      "audience": {
+        "youtube": 190000,
+        "twitch": 357671
+      },
+      "poeMain": true
     },
     {
       "id": "jungroan",
@@ -1643,7 +1683,8 @@
             "note": "Авторский планер из описания видео.",
             "date": "2026-12-10",
             "starterId": "chaos-null-trap-chayula",
-            "starterLabel": "Mobalytics"
+            "starterLabel": "Mobalytics",
+            "materialTitle": "[1.0] Chaos Trapper Chayula League Starter - PoE 2 Monk Build Guide"
           },
           {
             "kind": "resource",
@@ -1659,7 +1700,8 @@
             "note": "Авторская таблица из описания видео. Расчёты не заменяют тест на релизном клиенте.",
             "date": "2026-12-09",
             "starterId": "chaos-null-trap-chayula",
-            "starterLabel": "Расчёты Cluster Trap"
+            "starterLabel": "Расчёты Cluster Trap",
+            "materialTitle": "Early Game Cluster Trap Math"
           },
           {
             "label": "YouTube",
@@ -1901,7 +1943,12 @@
           "https://mobalytics.gg/poe-2/builds/chaos-trapper-chayula-league-starter"
         ],
         "heading": "До обновления 11 декабря"
-      }
+      },
+      "audience": {
+        "youtube": 111000,
+        "twitch": 185194
+      },
+      "poeMain": true
     },
     {
       "id": "spicysushi",
@@ -2152,7 +2199,12 @@
           "https://www.youtube.com/watch?v=SPuZssjszYI&t=7s"
         ],
         "checkedAt": "2026-12-10"
-      }
+      },
+      "audience": {
+        "youtube": 66100,
+        "twitch": 115496
+      },
+      "poeMain": true
     },
     {
       "id": "ruetoo",
@@ -2393,7 +2445,12 @@
           "https://mobalytics.gg/poe-2/builds/ruetoo-tactician-mirage"
         ],
         "heading": "До обновления 11 декабря"
-      }
+      },
+      "audience": {
+        "youtube": 52700,
+        "twitch": 128409
+      },
+      "poeMain": true
     },
     {
       "id": "dr3adful",
@@ -2468,7 +2525,8 @@
             "note": "В посте подтвердил личный старт на Blade Plunge Knight и обновление пассивок после раскрытия дерева.",
             "date": "2026-12-11",
             "starterId": "blade-plunge-squire-knight",
-            "starterLabel": "Дерево Knight"
+            "starterLabel": "Дерево Knight",
+            "materialTitle": "I have updated the passive tree for my build that I am league starting, Blade Plunge Knight. Here is a link to that here : https://youtu.be/qD9jjOnf6E0 Omg t..."
           },
           {
             "label": "Разбор новых пассивных узлов · 0:00",
@@ -2620,7 +2678,12 @@
           "https://www.youtube.com/watch?v=CPrg0SHJquY"
         ],
         "heading": "До обновления 11 декабря"
-      }
+      },
+      "audience": {
+        "youtube": 43000,
+        "twitch": 12972
+      },
+      "poeMain": true
     },
     {
       "id": "mordarim",
@@ -2853,6 +2916,10 @@
           "https://www.youtube.com/watch?v=qoDRJFL-ONI&t=18s"
         ],
         "heading": "До обновления 11 декабря"
+      },
+      "audience": {
+        "youtube": 19700,
+        "twitch": 184
       }
     },
     {
@@ -3022,7 +3089,8 @@
               "result": "responded"
             },
             "starterId": "cyclone-knight",
-            "starterLabel": "Первый акт"
+            "starterLabel": "Первый акт",
+            "materialTitle": "The Ultimate Act 1 Guide - In Depth Act 1 Breakdown - Path of Exile 2"
           },
           {
             "url": "https://pobarchives.com/builds/poe2?author=FGKorbyn21",
@@ -3107,7 +3175,12 @@
           "https://www.youtube.com/watch?v=2urg7XT3Lsc&t=146s"
         ],
         "heading": "До обновления 11 декабря"
-      }
+      },
+      "audience": {
+        "youtube": 25300,
+        "twitch": 10559
+      },
+      "poeMain": true
     },
     {
       "id": "ronarray",
@@ -3152,7 +3225,8 @@
             "note": "Manifold Master → Determination. Вариант зачистки в 4:15, связка Forge of the Molten One и Heat Mirage на босса в 4:48–5:52.",
             "date": "2026-12-11",
             "starterId": "cyclone-duelist",
-            "starterLabel": "YouTube-гайд"
+            "starterLabel": "YouTube-гайд",
+            "materialTitle": "[PoE 2] My 1.0 STARTER! - Cyclone Master at Arms Duelist Build for Path of Exile 2"
           },
           {
             "label": "Отдельный гайд Monk → Martial Artist",
@@ -3175,7 +3249,8 @@
             "note": "Обсуждает Manifold Master и выбор между уроном и защитой.",
             "date": "2026-12-10",
             "starterId": "cyclone-duelist",
-            "starterLabel": "Восхождение"
+            "starterLabel": "Восхождение",
+            "materialTitle": "[PoE 2] Master at Arms LOOKS TOO STRONG! - Duelist Deep Dive for Path of Exile 2"
           },
           {
             "kind": "resource",
@@ -3296,7 +3371,12 @@
           "https://www.youtube.com/watch?v=3EF6S_7RzdE"
         ],
         "heading": "До обновления 11 декабря"
-      }
+      },
+      "audience": {
+        "youtube": 74700,
+        "twitch": 34538
+      },
+      "poeMain": true
     },
     {
       "id": "p4wnyhof",
@@ -3364,7 +3444,8 @@
             "note": "Blood of the Arena с 0:39, связка Cyclone и Herald of Blood с 1:32, мастерства в 2:23, ранний маршрут в 3:20.",
             "date": "2026-12-11",
             "starterId": "bleed-perforate-master",
-            "starterLabel": "YouTube-гайд"
+            "starterLabel": "YouTube-гайд",
+            "materialTitle": "My 2 Button Master at Arms Duelist League Starter - PoE 2 1.0"
           },
           {
             "label": "Планер Explosive Bleed Master at Arms",
@@ -3373,7 +3454,8 @@
             "note": "Планер автора по актам из описания видео.",
             "date": "2026-12-11",
             "starterId": "bleed-perforate-master",
-            "starterLabel": "Mobalytics"
+            "starterLabel": "Mobalytics",
+            "materialTitle": "Explosive Bleed Master at Arms Duelist 1.0"
           },
           {
             "kind": "resource",
@@ -3396,7 +3478,8 @@
             "note": "В посте сообщил о решении и показал выбор в пользу Master at Arms.",
             "date": "2026-12-10",
             "starterId": "bleed-perforate-master",
-            "starterLabel": "Выбор восхождения"
+            "starterLabel": "Выбор восхождения",
+            "materialTitle": "Its settled - We got baited by the new hot ascendancy! POE 2 1.0 Release Streams begins 2 hours before the servers open (6pm cet)"
           },
           {
             "kind": "resource",
@@ -3591,6 +3674,10 @@
           "https://mobalytics.gg/poe-2/profile/p4wnyhof/builds/1-0-explosive-bleed-master-at-arms-duelist"
         ],
         "heading": "До обновления 11 декабря"
+      },
+      "audience": {
+        "youtube": 415000,
+        "twitch": 532052
       }
     },
     {
@@ -3921,7 +4008,12 @@
           "https://www.youtube.com/watch?v=xFcqlf_rOdU&t=222s"
         ],
         "heading": "До обновления 11 декабря"
-      }
+      },
+      "audience": {
+        "youtube": 8330,
+        "twitch": 766
+      },
+      "poeMain": true
     },
     {
       "id": "ulfhednar",
@@ -4021,7 +4113,8 @@
             "note": "Показаны Earthrend + Blade Plunge и Cyclone, оба могут перейти на Oro’s Sacrifice.",
             "date": "2026-12-10",
             "starterId": "earthrend-infernal-step-duelist",
-            "starterLabel": "YouTube-гайд"
+            "starterLabel": "YouTube-гайд",
+            "materialTitle": "Master at Arms looks BROKEN – 2 Duelist League Starters (Cyclone + Oro's) | Path of Exile 2"
           },
           {
             "label": "Infernal Step и Oro’s Sacrifice · 0:10",
@@ -4030,7 +4123,8 @@
             "note": "Отдельный разбор личного плана эндгейма. Пока теория.",
             "date": "2026-12-11",
             "starterId": "earthrend-infernal-step-duelist",
-            "starterLabel": "Эндгейм"
+            "starterLabel": "Эндгейм",
+            "materialTitle": "Infernal Step Duelist Is INSANE 🔥 Oro's Sacrifice Endgame Plan (PoE 2 1.0)"
           },
           {
             "label": "Личный план Ulfhednar · 10 декабря",
@@ -4213,7 +4307,12 @@
           "https://www.youtube.com/watch?v=FQxO0dBoyDI&t=10s"
         ],
         "heading": "До обновления 11 декабря"
-      }
+      },
+      "audience": {
+        "youtube": 27800,
+        "twitch": 18947
+      },
+      "poeMain": true
     },
     {
       "id": "poeguy",
@@ -4395,7 +4494,12 @@
           "https://www.youtube.com/watch?v=zbY6RAZJdCY"
         ],
         "checkedAt": "2026-12-10"
-      }
+      },
+      "audience": {
+        "youtube": 50100,
+        "twitch": 21972
+      },
+      "poeMain": true
     },
     {
       "id": "zizaran",
@@ -4657,7 +4761,12 @@
           "https://www.youtube.com/watch?v=WejWMwa9_4E&t=1226s"
         ],
         "heading": "До обновления 11 декабря"
-      }
+      },
+      "audience": {
+        "youtube": 333000,
+        "twitch": 565295
+      },
+      "poeMain": true
     },
     {
       "id": "kevlarpeterson",
@@ -4981,7 +5090,12 @@
           "https://mobalytics.gg/poe-2/builds/viper-strike-contagion-chayula-kevlar-peterson"
         ],
         "checkedAt": "2026-12-10"
-      }
+      },
+      "audience": {
+        "youtube": 5120,
+        "twitch": 937
+      },
+      "poeMain": true
     },
     {
       "id": "nihilusancients",
@@ -5039,7 +5153,8 @@
             "note": "Ссылка из описания ролика. 10 декабря автор сообщил о готовности черновика, содержание отдельно не проверено.",
             "date": "2026-12-10",
             "starterId": "minions-infernalist",
-            "starterLabel": "Mobalytics"
+            "starterLabel": "Mobalytics",
+            "materialTitle": "Infernalist · Bonestorm Demon Magus и Reavers"
           },
           {
             "kind": "resource",
@@ -5173,6 +5288,10 @@
           "https://www.youtube.com/watch?v=ZsjJ2T5FTVY"
         ],
         "heading": "До обновления 11 декабря"
+      },
+      "audience": {
+        "youtube": 806,
+        "twitch": 193
       }
     },
     {
@@ -5287,7 +5406,11 @@
           "https://www.youtube.com/watch?v=o1tv3-ri7GA&t=9s"
         ],
         "checkedAt": "2026-12-10"
-      }
+      },
+      "audience": {
+        "youtube": 440
+      },
+      "poeMain": true
     },
     {
       "id": "darthmicrotransaction",
@@ -5527,7 +5650,12 @@
           "https://www.twitch.tv/darthmicrotransaction/videos"
         ],
         "heading": "До обновления 11 декабря"
-      }
+      },
+      "audience": {
+        "youtube": 388000,
+        "twitch": 347095
+      },
+      "poeMain": true
     },
     {
       "id": "kondyss",
@@ -5753,6 +5881,10 @@
           "https://www.youtube.com/watch?v=n9RZZPf3wYY&t=442s"
         ],
         "checkedAt": "2026-12-10"
+      },
+      "audience": {
+        "youtube": 28000,
+        "twitch": 23374
       }
     },
     {
@@ -5817,7 +5949,8 @@
             "note": "С 2:43 объясняет, почему теперь наиболее вероятен Bleed Cyclone. Решение предварительное.",
             "date": "2026-12-10",
             "starterId": "bleed-cyclone-master",
-            "starterLabel": "Выбор восхождения"
+            "starterLabel": "Выбор восхождения",
+            "materialTitle": "Die beste Community-Liste für PoE 2 Starter Builds!"
           },
           {
             "kind": "resource",
@@ -6041,7 +6174,12 @@
           "https://mobalytics.gg/poe-2/builds/duelist-starter-lowepe"
         ],
         "heading": "До обновления 11 декабря"
-      }
+      },
+      "audience": {
+        "youtube": 27300,
+        "twitch": 22399
+      },
+      "poeMain": true
     },
     {
       "id": "yukidnk",
@@ -6286,7 +6424,12 @@
           "https://www.youtube.com/watch?v=E3wtLRQmA3s&t=47s"
         ],
         "checkedAt": "2026-12-10"
-      }
+      },
+      "audience": {
+        "youtube": 1610,
+        "twitch": 192
+      },
+      "poeMain": true
     },
     {
       "id": "palsteron",
@@ -6361,7 +6504,8 @@
             "note": "Ссылка из описания видео. Автор назвал версию на момент публикации предварительной. Содержимое планера не проверено.",
             "date": "2026-12-10",
             "starterId": "concussive-trap-infiltrator",
-            "starterLabel": "Maxroll"
+            "starterLabel": "Maxroll",
+            "materialTitle": "Palsteron · Concussive Trap и Cluster Trap на Infiltrator"
           },
           {
             "url": "https://www.youtube.com/@Palsteron",
@@ -6551,7 +6695,12 @@
           "https://www.youtube.com/watch?v=qxH1Yp_a9Vw&t=465s"
         ],
         "heading": "До обновления 11 декабря"
-      }
+      },
+      "audience": {
+        "youtube": 114000,
+        "twitch": 90342
+      },
+      "poeMain": true
     },
     {
       "id": "ghazzytv",
@@ -6788,7 +6937,12 @@
           "https://www.youtube.com/watch?v=nQH74wKQ8Xo&t=216s"
         ],
         "heading": "До обновления 11 декабря"
-      }
+      },
+      "audience": {
+        "youtube": 170000,
+        "twitch": 213821
+      },
+      "poeMain": true
     },
     {
       "id": "goratha",
@@ -7059,7 +7213,12 @@
           "https://www.youtube.com/watch?v=yiwegiykosI&t=14s"
         ],
         "heading": "До обновления 11 декабря"
-      }
+      },
+      "audience": {
+        "youtube": 49300,
+        "twitch": 78496
+      },
+      "poeMain": true
     },
     {
       "id": "crouchingtuna",
@@ -7294,7 +7453,12 @@
           "https://www.twitch.tv/crouching_tuna/videos"
         ],
         "heading": "До обновления 11 декабря"
-      }
+      },
+      "audience": {
+        "youtube": 58300,
+        "twitch": 87176
+      },
+      "poeMain": true
     },
     {
       "id": "fearlessdumb0",
@@ -7423,7 +7587,12 @@
         "after": "В свежей выдаче YouTube и профиле Mobalytics подтверждения старта не найдено.",
         "urls": [],
         "checkedAt": "2026-12-10"
-      }
+      },
+      "audience": {
+        "twitch": 7743,
+        "youtube": 32200
+      },
+      "poeMain": true
     },
     {
       "id": "phazeplays",
@@ -7609,7 +7778,12 @@
         "after": "YouTube и Mobalytics не подтверждают собственный старт. На Reddit не удалось прочитать ленту профиля.",
         "urls": [],
         "checkedAt": "2026-12-10"
-      }
+      },
+      "audience": {
+        "youtube": 30100,
+        "twitch": 12292
+      },
+      "poeMain": true
     },
     {
       "id": "lazyexile",
@@ -7823,7 +7997,12 @@
           "https://mobalytics.gg/poe-2/builds/lazy-exile-shadow-eclipse-assassin-league-starter"
         ],
         "checkedAt": "2026-12-10"
-      }
+      },
+      "audience": {
+        "youtube": 42500,
+        "twitch": 7378
+      },
+      "poeMain": true
     },
     {
       "id": "mas0ny11",
@@ -8083,7 +8262,12 @@
           "https://www.youtube.com/post/Ugkx2fmbi7nzI2ihUzc7i1VSIscDaZRHZNaY"
         ],
         "heading": "До обновления 11 декабря"
-      }
+      },
+      "audience": {
+        "youtube": 7850,
+        "twitch": 952
+      },
+      "poeMain": true
     },
     {
       "id": "animeprincess",
@@ -8426,7 +8610,12 @@
           "https://www.youtube.com/post/UgkxSRqqJYyNMaA_u6VX3LTfM290Zp5cfb36"
         ],
         "heading": "До обновления 11 декабря"
-      }
+      },
+      "audience": {
+        "youtube": 42100,
+        "twitch": 22402
+      },
+      "poeMain": true
     },
     {
       "id": "travic",
@@ -8708,7 +8897,12 @@
           "https://mobalytics.gg/poe-2/profile/travic/builds/cold-shadow-assassin-league-starter-theorycraft-blade-of-night-bloodstalker-plan-poe2"
         ],
         "heading": "До обновления 11 декабря"
-      }
+      },
+      "audience": {
+        "youtube": 31700,
+        "twitch": 30417
+      },
+      "poeMain": true
     },
     {
       "id": "ventrua",
@@ -8876,7 +9070,12 @@
           "https://www.youtube.com/watch?v=PX8i0bx2jB4&t=541s"
         ],
         "checkedAt": "2026-12-10"
-      }
+      },
+      "audience": {
+        "youtube": 16800,
+        "twitch": 44676
+      },
+      "poeMain": true
     },
     {
       "id": "scorpiusofficial",
@@ -9115,7 +9314,12 @@
           "https://mobalytics.gg/poe-2/profile/scorpius/builds/ultimate-shadow-league-starter-guide"
         ],
         "checkedAt": "2026-12-10"
-      }
+      },
+      "audience": {
+        "youtube": 27700,
+        "twitch": 7789
+      },
+      "poeMain": true
     },
     {
       "id": "skadooshpoe",
@@ -9342,7 +9546,12 @@
           "https://mobalytics.gg/poe-2/builds/skadoosh-decompose-pathfinder"
         ],
         "checkedAt": "2026-12-10"
-      }
+      },
+      "audience": {
+        "youtube": 5160,
+        "twitch": 2404
+      },
+      "poeMain": true
     },
     {
       "id": "kalltorak",
@@ -9679,7 +9888,12 @@
           "https://mobalytics.gg/poe-2/builds/radiant-grief-righteous-fire-ritualist"
         ],
         "checkedAt": "2026-12-10"
-      }
+      },
+      "audience": {
+        "youtube": 28200,
+        "twitch": 6287
+      },
+      "poeMain": true
     },
     {
       "id": "jaytx",
@@ -9735,7 +9949,8 @@
             "date": "2026-12-11",
             "kind": "resource",
             "starterId": "ed-ice-shot-unassigned",
-            "starterLabel": "YouTube-гайд"
+            "starterLabel": "YouTube-гайд",
+            "materialTitle": "[PoE 2 1.0] I can't believe this class is real... // Bow Master-At-Arms Leaguestarter Guide"
           },
           {
             "label": "Maxroll · Bow Master at Arms",
@@ -9744,7 +9959,8 @@
             "date": "2026-12-11",
             "kind": "resource",
             "starterId": "ed-ice-shot-unassigned",
-            "starterLabel": "Maxroll"
+            "starterLabel": "Maxroll",
+            "materialTitle": "JayTX's Bow Master-At-Arms Leaguestarter Planner for Path of Exile 2"
           },
           {
             "kind": "resource",
@@ -9968,7 +10184,12 @@
           "https://maxroll.gg/poe2/planner/16aayo07"
         ],
         "heading": "До обновления 11 декабря"
-      }
+      },
+      "audience": {
+        "youtube": 10500,
+        "twitch": 4685
+      },
+      "poeMain": true
     },
     {
       "id": "captainlance9",
@@ -10223,7 +10444,12 @@
           "https://www.youtube.com/watch?v=cNLK7pp0rLU&t=95s"
         ],
         "heading": "До обновления 11 декабря"
-      }
+      },
+      "audience": {
+        "youtube": 96600,
+        "twitch": 114387
+      },
+      "poeMain": true
     },
     {
       "id": "deadr4bb1t",
@@ -10631,7 +10857,12 @@
           "https://www.youtube.com/watch?v=rIZjU9h0OKo&t=86s"
         ],
         "checkedAt": "2026-12-10"
-      }
+      },
+      "audience": {
+        "youtube": 46700,
+        "twitch": 36558
+      },
+      "poeMain": true
     },
     {
       "id": "connerconverse",
@@ -10818,7 +11049,12 @@
           "https://www.youtube.com/watch?v=eAyUedPTVOA&t=11s"
         ],
         "checkedAt": "2026-12-10"
-      }
+      },
+      "audience": {
+        "youtube": 46900,
+        "twitch": 55049
+      },
+      "poeMain": true
     },
     {
       "id": "carnariusv2",
@@ -10900,7 +11136,8 @@
             "date": "2026-12-11",
             "kind": "resource",
             "starterId": "behemoth-shield-wall",
-            "starterLabel": "Mobalytics"
+            "starterLabel": "Mobalytics",
+            "materialTitle": "Behemoth - Aftershock/Armour Stacking Titan - PoE 2 Warrior Build Guide"
           },
           {
             "kind": "resource",
@@ -11106,7 +11343,12 @@
           "https://mobalytics.gg/poe-2/profile/carnarius/builds/the-behemoth-aftershock-armour-stacking-titan"
         ],
         "heading": "До обновления 11 декабря"
-      }
+      },
+      "audience": {
+        "youtube": 46300,
+        "twitch": 20951
+      },
+      "poeMain": true
     },
     {
       "id": "cyclondefinitiv",
@@ -11286,14 +11528,15 @@
           },
           {
             "url": "https://mobalytics.gg/poe-2/builds/definitiv-guide-to-varashta-sorceress-the-perfect-allrounder",
-            "label": "Mobalytics · Varashta, три бюджета, 0.5.5",
-            "note": "Гайд от 16 сентября. Вариант SC Trade: Kelari’s Deception на боссах, Ruzhan’s Trap или Navira’s Fracturing на зачистке. В поздней версии использует ES и Chaos Inoculation.",
+            "label": "Mobalytics · Varashta 1.0 с первого уровня",
+            "note": "Прокачка с первого уровня по маршруту testsser с изменениями CyclonDefinitiv. Разобраны изменения 1.0 и переход к эндгейму.",
             "kind": "resource",
             "provenance": "https://www.youtube.com/watch?v=7oH8KUeO-n4",
             "link_check": {
               "status": 403,
               "result": "restricted"
-            }
+            },
+            "date": "2026-12-09"
           },
           {
             "url": "https://www.youtube.com/watch?v=VucjmdqbJw4",
@@ -11417,7 +11660,12 @@
           "https://mobalytics.gg/poe-2/profile/cyclon-definitiv/builds/1-0-cyclon-s-definitiv-guide-to-cyclone"
         ],
         "checkedAt": "2026-12-10"
-      }
+      },
+      "audience": {
+        "twitch": 2068,
+        "youtube": 10700
+      },
+      "poeMain": true
     },
     {
       "id": "mathilification",
@@ -11689,7 +11937,12 @@
           "https://www.youtube.com/watch?v=WejWMwa9_4E&t=961s"
         ],
         "heading": "До обновления 11 декабря"
-      }
+      },
+      "audience": {
+        "youtube": 189000,
+        "twitch": 402968
+      },
+      "poeMain": true
     },
     {
       "id": "magefist",
@@ -11929,7 +12182,12 @@
           "https://www.youtube.com/watch?v=WbTXpgfKH9w&t=177s"
         ],
         "checkedAt": "2026-12-10"
-      }
+      },
+      "audience": {
+        "youtube": 98900,
+        "twitch": 26857
+      },
+      "poeMain": true
     },
     {
       "id": "jorgenpoe",
@@ -12016,7 +12274,8 @@
             "date": "2026-12-10",
             "kind": "resource",
             "starterId": "strength-squire-knight",
-            "starterLabel": "Mobalytics"
+            "starterLabel": "Mobalytics",
+            "materialTitle": "[1.0] Strength Stacking Squire Knight - PoE 2 Duelist Build Guide"
           },
           {
             "label": "Ещё пять возможных стартов 1.0",
@@ -12317,7 +12576,12 @@
           "https://www.youtube.com/watch?v=TjeoBN5a6Hw&t=41s"
         ],
         "heading": "До обновления 11 декабря"
-      }
+      },
+      "audience": {
+        "youtube": 46800,
+        "twitch": 10690
+      },
+      "poeMain": true
     },
     {
       "id": "asmodeusclips",
@@ -12580,7 +12844,12 @@
         "after": "Нового заявления о старте не найдено.",
         "urls": [],
         "checkedAt": "2026-12-10"
-      }
+      },
+      "audience": {
+        "youtube": 58800,
+        "twitch": 6972
+      },
+      "poeMain": true
     },
     {
       "id": "aer0",
@@ -12644,7 +12913,8 @@
             "date": "2026-12-10",
             "kind": "resource",
             "starterId": "freezing-trap-infiltrator",
-            "starterLabel": "Maxroll"
+            "starterLabel": "Maxroll",
+            "materialTitle": "Freezing Trap Infiltrator Planner for Path of Exile 2"
           },
           {
             "kind": "resource",
@@ -12857,7 +13127,12 @@
           "https://maxroll.gg/poe2/planner/8gd6fh08"
         ],
         "heading": "До обновления 11 декабря"
-      }
+      },
+      "audience": {
+        "youtube": 26600,
+        "twitch": 24881
+      },
+      "poeMain": true
     },
     {
       "id": "forefinger404",
@@ -13091,7 +13366,12 @@
           "https://www.youtube.com/watch?v=eKtXYVlujt4&t=94s"
         ],
         "checkedAt": "2026-12-10"
-      }
+      },
+      "audience": {
+        "youtube": 3330,
+        "twitch": 117
+      },
+      "poeMain": true
     },
     {
       "id": "unclejay69",
@@ -13315,7 +13595,12 @@
           "https://www.youtube.com/watch?v=ru2JO-jsdEg&t=460s"
         ],
         "heading": "До обновления 11 декабря"
-      }
+      },
+      "audience": {
+        "youtube": 9500,
+        "twitch": 601
+      },
+      "poeMain": true
     },
     {
       "id": "kebu",
@@ -13414,7 +13699,11 @@
         "after": "На YouTube последнее профильное видео — конкурс необычных билдов. В Bilibili свежую ленту подтвердить не удалось.",
         "urls": [],
         "checkedAt": "2026-12-10"
-      }
+      },
+      "audience": {
+        "youtube": 4230
+      },
+      "poeMain": true
     },
     {
       "id": "testsser",
@@ -13542,7 +13831,11 @@
         "after": "Доступны материалы о прокачке до 1.0. Нового личного выбора на YouTube не обнаружено.",
         "urls": [],
         "checkedAt": "2026-12-10"
-      }
+      },
+      "audience": {
+        "youtube": 300
+      },
+      "poeMain": true
     },
     {
       "id": "thymorph",
@@ -13634,7 +13927,11 @@
         "after": "Доступен репортаж с плейтеста. Свежие публикации Bilibili проверить полностью не удалось.",
         "urls": [],
         "checkedAt": "2026-12-10"
-      }
+      },
+      "audience": {
+        "bilibili": 15228
+      },
+      "poeMain": true
     },
     {
       "id": "pangpangding",
@@ -13725,7 +14022,11 @@
         "after": "Есть материалы о гонке на ExileCon. Подтверждение стартера в доступных источниках не найдено, лента Bilibili недоступна.",
         "urls": [],
         "checkedAt": "2026-12-10"
-      }
+      },
+      "audience": {
+        "bilibili": 76638
+      },
+      "poeMain": true
     },
     {
       "id": "duzuive",
@@ -13794,6 +14095,9 @@
         "after": "Найден старый материал о крафте. Свежая лента Bilibili недоступна, выбор 1.0 остаётся открытым.",
         "urls": [],
         "checkedAt": "2026-12-10"
+      },
+      "audience": {
+        "bilibili": 102179
       }
     },
     {
@@ -13924,7 +14228,12 @@
           "https://www.youtube.com/watch?v=demHf6l8SXo&t=98s"
         ],
         "checkedAt": "2026-12-10"
-      }
+      },
+      "audience": {
+        "twitch": 44291,
+        "youtube": 73400
+      },
+      "poeMain": true
     },
     {
       "id": "choonsam",
@@ -14084,7 +14393,11 @@
           "https://www.youtube.com/watch?v=GVdyzpRIA9s&t=133s"
         ],
         "heading": "До обновления 11 декабря"
-      }
+      },
+      "audience": {
+        "youtube": 17100
+      },
+      "poeMain": true
     },
     {
       "id": "daegiligyeoran",
@@ -14238,7 +14551,11 @@
           "https://www.youtube.com/watch?v=txW1jEwESR4"
         ],
         "heading": "До обновления 11 декабря"
-      }
+      },
+      "audience": {
+        "youtube": 9070
+      },
+      "poeMain": true
     },
     {
       "id": "gamerbinu",
@@ -14327,7 +14644,8 @@
             "note": "Собственный план через кровотечение и Cyclone, Vaal Standard и Squire.",
             "date": "2026-12-10",
             "starterId": "bleed-cyclone-knight",
-            "starterLabel": "YouTube-гайд"
+            "starterLabel": "YouTube-гайд",
+            "materialTitle": "듀얼리스트 출혈/회오리바람 스타팅 가이드! 검 관련 기본 기제와 스킬 세팅까지, 1.0이 열리면 보면서 따라해보세요! [패스 오브 엑자일 2]"
           },
           {
             "url": "https://www.youtube.com/channel/UCMMNW1SNXPyYKfK123N0snQ",
@@ -14477,7 +14795,12 @@
           "https://www.youtube.com/watch?v=Dt4hw6u_BeY&t=1159s"
         ],
         "heading": "До обновления 11 декабря"
-      }
+      },
+      "audience": {
+        "youtube": 90700,
+        "twitch": 15484
+      },
+      "poeMain": true
     },
     {
       "id": "germansuplex",
@@ -14656,7 +14979,11 @@
           "https://www.youtube.com/watch?v=9xUdElHDzs0&t=19s"
         ],
         "checkedAt": "2026-12-10"
-      }
+      },
+      "audience": {
+        "youtube": 5610
+      },
+      "poeMain": true
     },
     {
       "id": "agromorph",
@@ -14902,7 +15229,13 @@
           "https://www.youtube.com/watch?v=5fz-sCUNHvo&t=3568s"
         ],
         "checkedAt": "2026-12-10"
-      }
+      },
+      "audience": {
+        "youtube": 10600,
+        "twitch": 54443,
+        "telegram": 15129
+      },
+      "poeMain": true
     },
     {
       "id": "parkr",
@@ -14961,6 +15294,12 @@
               "result": "responded",
               "status": 200
             }
+          },
+          {
+            "label": "Twitch · qParkr",
+            "url": "https://www.twitch.tv/qparkr",
+            "kind": "channel",
+            "date": "2026-12-11"
           },
           {
             "kind": "channel",
@@ -15089,7 +15428,12 @@
         "after": "По последнему разбору выбор прежний.",
         "urls": [],
         "checkedAt": "2026-12-10"
-      }
+      },
+      "audience": {
+        "youtube": 196,
+        "twitch": 4
+      },
+      "poeMain": true
     },
     {
       "id": "ckaiba9",
@@ -15375,7 +15719,13 @@
           "https://t.me/scarab9/804"
         ],
         "heading": "До обновления 11 декабря"
-      }
+      },
+      "audience": {
+        "youtube": 4360,
+        "twitch": 28220,
+        "telegram": 11040
+      },
+      "poeMain": true
     },
     {
       "id": "talamoana",
@@ -15588,7 +15938,13 @@
         "prior_research_links": [],
         "prior_notes": "",
         "limits": ""
-      }
+      },
+      "audience": {
+        "twitch": 5599,
+        "telegram": 5044,
+        "youtube": 7820
+      },
+      "poeMain": true
     },
     {
       "id": "kingkongor",
@@ -15855,7 +16211,12 @@
         "prior_research_links": [],
         "prior_notes": "",
         "limits": ""
-      }
+      },
+      "audience": {
+        "twitch": 146433,
+        "youtube": 11900
+      },
+      "poeMain": true
     },
     {
       "id": "alohaa",
@@ -15907,7 +16268,8 @@
             "date": "2026-12-11",
             "kind": "resource",
             "starterId": "oil-barrage-wyvern-martial-artist",
-            "starterLabel": "Обновление билда"
+            "starterLabel": "Обновление билда",
+            "materialTitle": "They Slaughtered All Crit Nodes in the NEW Skill Tree | Path of Exile 2"
           },
           {
             "label": "Прокачка Wyvern в первом акте",
@@ -16089,7 +16451,12 @@
           "https://www.youtube.com/watch?v=uqS1Abd1wcQ&t=175s"
         ],
         "heading": "До обновления 11 декабря"
-      }
+      },
+      "audience": {
+        "youtube": 10500,
+        "twitch": 8292
+      },
+      "poeMain": true
     },
     {
       "id": "guythatdies",
@@ -16177,7 +16544,8 @@
             "kind": "resource",
             "provenance": "https://www.youtube.com/watch?v=99jS_qMPkX8",
             "starterId": "daggers-viper-blade-assassin",
-            "starterLabel": "Крафт в актах"
+            "starterLabel": "Крафт в актах",
+            "materialTitle": "How To: Campaign Weapon Crafting - PoE 2 Guide"
           },
           {
             "label": "Mobalytics · план эндгейма 1.0",
@@ -16186,7 +16554,8 @@
             "kind": "resource",
             "provenance": "https://www.youtube.com/watch?v=L1HG98dTQ3M",
             "starterId": "daggers-viper-blade-assassin",
-            "starterLabel": "Выход на карты"
+            "starterLabel": "Выход на карты",
+            "materialTitle": "[1.0] GuyThatDies' Endgame Plan - PoE 2 Guide"
           },
           {
             "label": "Mobalytics · награды кампании",
@@ -16240,7 +16609,12 @@
           "https://www.youtube.com/watch?v=ObpEJ2hMW_Q&t=4s"
         ],
         "heading": "До обновления 11 декабря"
-      }
+      },
+      "audience": {
+        "youtube": 32600,
+        "twitch": 23278
+      },
+      "poeMain": true
     },
     {
       "id": "carn_",
@@ -16374,7 +16748,12 @@
           "https://www.youtube.com/watch?v=85pVL3TEXTg&t=1543s"
         ],
         "heading": "До обновления 11 декабря"
-      }
+      },
+      "audience": {
+        "youtube": 20400,
+        "twitch": 103229
+      },
+      "poeMain": true
     },
     {
       "id": "angormus",
@@ -16521,6 +16900,10 @@
         "url": "https://www.twitch.tv/angormus/videos",
         "date": "2026-12-08",
         "note": "В нескольких анонсах подготовки к 1.0 указал HCSSF. Окончательный класс пока не назвал."
+      },
+      "audience": {
+        "youtube": 6840,
+        "twitch": 14882
       }
     },
     {
@@ -16624,7 +17007,12 @@
         "prior_research_links": [],
         "prior_notes": "",
         "limits": ""
-      }
+      },
+      "audience": {
+        "youtube": 50400,
+        "twitch": 190046
+      },
+      "poeMain": true
     },
     {
       "id": "ben_",
@@ -16756,7 +17144,12 @@
           "https://www.youtube.com/watch?v=1JrrJvqxlqM&t=23871s"
         ],
         "heading": "До обновления 11 декабря"
-      }
+      },
+      "audience": {
+        "youtube": 61000,
+        "twitch": 237405
+      },
+      "poeMain": true
     },
     {
       "id": "imexile",
@@ -16883,7 +17276,12 @@
           "https://www.youtube.com/watch?v=SL7TfD2aric&t=6s"
         ],
         "heading": "До обновления 11 декабря"
-      }
+      },
+      "audience": {
+        "youtube": 20700,
+        "twitch": 80157
+      },
+      "poeMain": true
     },
     {
       "id": "ds_lily",
@@ -17030,7 +17428,12 @@
           "https://www.youtube.com/watch?v=d0-iEfY_Vvk"
         ],
         "heading": "До обновления 11 декабря"
-      }
+      },
+      "audience": {
+        "youtube": 91500,
+        "twitch": 213420
+      },
+      "poeMain": true
     },
     {
       "id": "moxsy",
@@ -17086,7 +17489,8 @@
             "date": "2026-12-10",
             "kind": "resource",
             "starterId": "cobra-lash-eclipse-chayula",
-            "starterLabel": "Cobra Lash"
+            "starterLabel": "Cobra Lash",
+            "materialTitle": "ANOTHER PATCH UPDATE!? New Buffs & Nerfs + Full Assassin Ascendancy Reveal! // Path of Exile 2"
           },
           {
             "label": "YouTube · Moxsy",
@@ -17172,6 +17576,10 @@
           "https://www.youtube.com/watch?v=UJwkrZMG4VM&t=350s"
         ],
         "heading": "До обновления 11 декабря"
+      },
+      "audience": {
+        "youtube": 553000,
+        "twitch": 233222
       }
     },
     {
@@ -17289,7 +17697,12 @@
         "prior_research_links": [],
         "prior_notes": "",
         "limits": ""
-      }
+      },
+      "audience": {
+        "youtube": 148000,
+        "twitch": 215659
+      },
+      "poeMain": true
     },
     {
       "id": "nugiyen",
@@ -17384,7 +17797,8 @@
             "kind": "resource",
             "date": "2026-12-07",
             "starterId": "impale-extraction-infiltrator",
-            "starterLabel": "Infiltrator"
+            "starterLabel": "Infiltrator",
+            "materialTitle": "PoE2 Infiltrator First Look: You Can’t Go Wrong With This Build!"
           },
           {
             "label": "Как работает Impale",
@@ -17393,7 +17807,8 @@
             "kind": "resource",
             "date": "2026-12-10",
             "starterId": "impale-extraction-infiltrator",
-            "starterLabel": "Механика Impale"
+            "starterLabel": "Механика Impale",
+            "materialTitle": "IMPALE EXPLAINED! DON’T MISS OUT ON DAMAGE!"
           },
           {
             "label": "Подкаст перед релизом 1.0",
@@ -17415,7 +17830,12 @@
           "https://www.youtube.com/watch?v=lBystGzx2oE&t=7s"
         ],
         "heading": "До обновления 11 декабря"
-      }
+      },
+      "audience": {
+        "youtube": 19200,
+        "twitch": 159247
+      },
+      "poeMain": true
     },
     {
       "id": "alkaizerx",
@@ -17556,7 +17976,12 @@
           "https://www.youtube.com/watch?v=K77U5hBcprY&t=545s"
         ],
         "heading": "До обновления 11 декабря"
-      }
+      },
+      "audience": {
+        "youtube": 73800,
+        "twitch": 275442
+      },
+      "poeMain": true
     },
     {
       "id": "787prada",
@@ -17659,6 +18084,10 @@
         "prior_research_links": [],
         "prior_notes": "",
         "limits": ""
+      },
+      "audience": {
+        "youtube": 34300,
+        "twitch": 24180
       }
     },
     {
@@ -17748,7 +18177,11 @@
         "note": "В заголовке эфира 9 декабря указаны Infiltrator с ловушками и режим SC SSF.",
         "hc": false,
         "ssf": true
-      }
+      },
+      "audience": {
+        "twitch": 35117
+      },
+      "poeMain": true
     },
     {
       "id": "ziggydlive",
@@ -17890,7 +18323,12 @@
           "https://www.twitch.tv/ziggydlive/videos"
         ],
         "heading": "До обновления 11 декабря"
-      }
+      },
+      "audience": {
+        "youtube": 242000,
+        "twitch": 180031
+      },
+      "poeMain": true
     },
     {
       "id": "xthefarmerx",
@@ -18061,7 +18499,12 @@
           "https://www.youtube.com/watch?v=4sRaR9XNGqc&t=6s"
         ],
         "heading": "До обновления 11 декабря"
-      }
+      },
+      "audience": {
+        "youtube": 90700,
+        "twitch": 59636
+      },
+      "poeMain": true
     },
     {
       "id": "wudijo",
@@ -18245,6 +18688,10 @@
           "https://www.youtube.com/watch?v=1rPdjhTEvkA&t=593s"
         ],
         "heading": "До обновления 11 декабря"
+      },
+      "audience": {
+        "youtube": 243000,
+        "twitch": 438782
       }
     },
     {
@@ -18347,7 +18794,8 @@
             "kind": "resource",
             "provenance": "https://www.youtube.com/watch?v=EZ46yGnARew&t=58s",
             "starterId": "plants-oracle",
-            "starterLabel": "Mobalytics · эндгейм"
+            "starterLabel": "Mobalytics · эндгейм",
+            "materialTitle": "Raxx's 0.5.5 Plant Oracle Druid Endgame Build Guide - PoE 2 Druid Build Guide"
           },
           {
             "label": "Кампания · акты 1–4",
@@ -18379,6 +18827,10 @@
         "prior_research_links": [],
         "prior_notes": "",
         "limits": ""
+      },
+      "audience": {
+        "youtube": 427000,
+        "twitch": 392222
       }
     },
     {
@@ -18505,7 +18957,12 @@
         "prior_research_links": [],
         "prior_notes": "",
         "limits": ""
-      }
+      },
+      "audience": {
+        "youtube": 74600,
+        "twitch": 24114
+      },
+      "poeMain": true
     },
     {
       "id": "tatiantel2",
@@ -18624,7 +19081,12 @@
         "prior_research_links": [],
         "prior_notes": "",
         "limits": ""
-      }
+      },
+      "audience": {
+        "youtube": 15400,
+        "twitch": 21931
+      },
+      "poeMain": true
     },
     {
       "id": "peuget2",
@@ -18743,7 +19205,12 @@
           "https://www.youtube.com/watch?v=uYGGUzalHEc&t=461s"
         ],
         "heading": "До обновления 11 декабря"
-      }
+      },
+      "audience": {
+        "youtube": 26400,
+        "twitch": 10393
+      },
+      "poeMain": true
     },
     {
       "id": "lexyu",
@@ -18850,7 +19317,12 @@
         "prior_research_links": [],
         "prior_notes": "",
         "limits": ""
-      }
+      },
+      "audience": {
+        "youtube": 27100,
+        "twitch": 19430
+      },
+      "poeMain": true
     },
     {
       "id": "milkybk_",
@@ -18972,7 +19444,12 @@
         "prior_research_links": [],
         "prior_notes": "",
         "limits": ""
-      }
+      },
+      "audience": {
+        "youtube": 31600,
+        "twitch": 20097
+      },
+      "poeMain": true
     },
     {
       "id": "redviles",
@@ -19103,7 +19580,12 @@
         "prior_research_links": [],
         "prior_notes": "",
         "limits": ""
-      }
+      },
+      "audience": {
+        "youtube": 10200,
+        "twitch": 28723
+      },
+      "poeMain": true
     },
     {
       "id": "tytykiller",
@@ -19207,7 +19689,12 @@
           "https://www.twitch.tv/tytykiller/videos"
         ],
         "heading": "До обновления 11 декабря"
-      }
+      },
+      "audience": {
+        "youtube": 37500,
+        "twitch": 98712
+      },
+      "poeMain": true
     },
     {
       "id": "waggle",
@@ -19324,7 +19811,12 @@
         "prior_research_links": [],
         "prior_notes": "",
         "limits": ""
-      }
+      },
+      "audience": {
+        "youtube": 17700,
+        "twitch": 40059
+      },
+      "poeMain": true
     },
     {
       "id": "quin69",
@@ -19499,6 +19991,10 @@
         "note": "В подкасте с Mathil прямо назвал Hardcore Solo Self-Found.",
         "hc": true,
         "ssf": true
+      },
+      "audience": {
+        "youtube": 95500,
+        "twitch": 951953
       }
     },
     {
@@ -19605,7 +20101,12 @@
         "prior_research_links": [],
         "prior_notes": "",
         "limits": ""
-      }
+      },
+      "audience": {
+        "youtube": 202000,
+        "twitch": 251441
+      },
+      "poeMain": true
     },
     {
       "id": "talkativetri",
@@ -19735,7 +20236,12 @@
           "https://www.youtube.com/watch?v=7LHjhyjkrNQ&t=464s"
         ],
         "heading": "До обновления 11 декабря"
-      }
+      },
+      "audience": {
+        "youtube": 63100,
+        "twitch": 17186
+      },
+      "poeMain": true
     },
     {
       "id": "beltonpoe",
@@ -19816,7 +20322,12 @@
         "prior_research_links": [],
         "prior_notes": "",
         "limits": ""
-      }
+      },
+      "audience": {
+        "youtube": 56300,
+        "twitch": 46690
+      },
+      "poeMain": true
     },
     {
       "id": "neversink",
@@ -19959,7 +20470,12 @@
           "https://www.youtube.com/watch?v=QbKrNe_h_FU&t=48s"
         ],
         "heading": "До обновления 11 декабря"
-      }
+      },
+      "audience": {
+        "youtube": 20800,
+        "twitch": 64386
+      },
+      "poeMain": true
     },
     {
       "id": "nl_kripp",
@@ -20061,6 +20577,10 @@
         "prior_research_links": [],
         "prior_notes": "",
         "limits": ""
+      },
+      "audience": {
+        "youtube": 900000,
+        "twitch": 1514199
       }
     },
     {
@@ -20155,6 +20675,10 @@
         "prior_research_links": [],
         "prior_notes": "",
         "limits": ""
+      },
+      "audience": {
+        "youtube": 269000,
+        "twitch": 330407
       }
     },
     {
@@ -20241,7 +20765,12 @@
         "prior_research_links": [],
         "prior_notes": "",
         "limits": ""
-      }
+      },
+      "audience": {
+        "twitch": 15415,
+        "youtube": 19700
+      },
+      "poeMain": true
     },
     {
       "id": "cutedog_",
@@ -20363,7 +20892,12 @@
           "https://www.youtube.com/watch?v=yO3gWJHGts0&t=521s"
         ],
         "heading": "До обновления 11 декабря"
-      }
+      },
+      "audience": {
+        "youtube": 47900,
+        "twitch": 180606
+      },
+      "poeMain": true
     },
     {
       "id": "raizqt",
@@ -20468,7 +21002,12 @@
         "prior_research_links": [],
         "prior_notes": "",
         "limits": ""
-      }
+      },
+      "audience": {
+        "twitch": 201223,
+        "youtube": 56700
+      },
+      "poeMain": true
     },
     {
       "id": "exmagistr",
@@ -20549,7 +21088,8 @@
             "note": "Рассчитывает, что Heralds помогут с зачисткой.",
             "date": "2026-12-11",
             "starterId": "dagger-cluster-infiltrator",
-            "starterLabel": "Ловушки и Heralds"
+            "starterLabel": "Ловушки и Heralds",
+            "materialTitle": "Ловушки и Heralds"
           },
           {
             "label": "YouTube · EXMAGISTR",
@@ -20656,7 +21196,13 @@
           "https://t.me/exmpeka/2177"
         ],
         "heading": "До обновления 11 декабря"
-      }
+      },
+      "audience": {
+        "youtube": 7020,
+        "twitch": 27317,
+        "telegram": 3019
+      },
+      "poeMain": true
     },
     {
       "id": "goodboy_tv",
@@ -20750,7 +21296,8 @@
             "provenance": "https://www.youtube.com/watch?v=aFig9dp00fM&t=4127s",
             "shortcut": "sheets",
             "starterId": "ed-contagion-lich",
-            "starterLabel": "Таблица"
+            "starterLabel": "Таблица",
+            "materialTitle": "Гайды Хорошего Мальчика"
           },
           {
             "label": "PoB · Lich",
@@ -20759,7 +21306,8 @@
             "kind": "resource",
             "provenance": "https://www.youtube.com/watch?v=aFig9dp00fM&t=4127s",
             "starterId": "ed-contagion-lich",
-            "starterLabel": "PoB"
+            "starterLabel": "PoB",
+            "materialTitle": "Level 95 Hybrid Essence Drain Lich [PoE 2]"
           },
           {
             "label": "PoE 1 · старт в 3.30",
@@ -20805,7 +21353,13 @@
           "https://t.me/GoodBoy_TV/705"
         ],
         "heading": "До обновления 11 декабря"
-      }
+      },
+      "audience": {
+        "youtube": 6710,
+        "twitch": 17152,
+        "telegram": 725
+      },
+      "poeMain": true
     },
     {
       "id": "forsalive",
@@ -20892,7 +21446,8 @@
             "kind": "resource",
             "provenance": "https://www.youtube.com/watch?v=wNGcViCVK_M",
             "starterId": "minions-infernalist",
-            "starterLabel": "Maxroll"
+            "starterLabel": "Maxroll",
+            "materialTitle": "1.0 Infernalist STARTER Planner for Path of Exile 2"
           },
           {
             "label": "Изменения миньонов в 1.0",
@@ -20906,7 +21461,12 @@
         "prior_research_links": [],
         "prior_notes": "",
         "limits": ""
-      }
+      },
+      "audience": {
+        "youtube": 6920,
+        "twitch": 29411
+      },
+      "poeMain": true
     },
     {
       "id": "blindermine",
@@ -21005,6 +21565,11 @@
         "prior_research_links": [],
         "prior_notes": "",
         "limits": ""
+      },
+      "audience": {
+        "youtube": 2780,
+        "twitch": 31109,
+        "telegram": 2989
       }
     },
     {
@@ -21122,7 +21687,13 @@
         "url": "https://www.twitch.tv/meshamaan/videos",
         "date": "2026-12-10",
         "note": "В заголовке подготовки к релизу 1.0 указал «ССФ ХК»."
-      }
+      },
+      "audience": {
+        "youtube": 16500,
+        "twitch": 18637,
+        "telegram": 466
+      },
+      "poeMain": true
     },
     {
       "id": "gary_poetter",
@@ -21220,7 +21791,12 @@
         "prior_research_links": [],
         "prior_notes": "",
         "limits": ""
-      }
+      },
+      "audience": {
+        "twitch": 10689,
+        "youtube": 28000
+      },
+      "poeMain": true
     },
     {
       "id": "qordes",
@@ -21324,7 +21900,13 @@
         "prior_research_links": [],
         "prior_notes": "",
         "limits": ""
-      }
+      },
+      "audience": {
+        "youtube": 58000,
+        "twitch": 4772,
+        "telegram": 3240
+      },
+      "poeMain": true
     }
   ],
   "game": "Path of Exile 2",
@@ -21373,7 +21955,8 @@
           "text": "Выбрал Knight первым восхождением для Cyclone + Worldcutter, затем меняется на Master at Arms.",
           "date": "2026-12-10",
           "patch": "1.0",
-          "author": "fgkorbyn21"
+          "author": "fgkorbyn21",
+          "materialTitle": "Master at Arms is INSANE - League Start Plans Update - Duelist - Path of Exile 2"
         },
         {
           "author": "fgkorbyn21",
@@ -21383,7 +21966,8 @@
           "stage": "acts",
           "fromAct1": false,
           "patch": "1.0",
-          "date": "2026-12-07"
+          "date": "2026-12-07",
+          "materialTitle": "PoE 2 - Cyclone Duelist League Starter - 1.0 League Starter - Path of Exile 2"
         },
         {
           "author": "fgkorbyn21",
@@ -21393,7 +21977,8 @@
           "stage": "acts",
           "fromAct1": true,
           "patch": "1.0",
-          "date": "2026-12-09"
+          "date": "2026-12-09",
+          "materialTitle": "[1.0] Cyclone + Worldcutter Duelist League Starter - Full Guide + Breakdown - WiP - PoE 2 Duelist Build Guide"
         },
         {
           "author": "fgkorbyn21",
@@ -21403,7 +21988,8 @@
           "stage": "acts",
           "fromAct1": false,
           "patch": "1.0",
-          "date": "2026-12-07"
+          "date": "2026-12-07",
+          "materialTitle": "PoE 2 - Cyclone Duelist League Starter - 1.0 League Starter - Path of Exile 2"
         },
         {
           "author": "p4wnyhof",
@@ -21451,7 +22037,8 @@
           "stage": "acts",
           "fromAct1": false,
           "patch": "1.0",
-          "date": "2026-12-10"
+          "date": "2026-12-10",
+          "materialTitle": "IMPORTANT!!!! Would you rather go Knight first for EZ Blood Stance from the Vaal Standard Banner then change Ascendancy at 2nd Ascendancy Trial of Chaos OR g..."
         }
       ],
       "archetype": "cyclone-worldcutter",
@@ -21479,7 +22066,8 @@
           "stage": "acts",
           "fromAct1": false,
           "patch": "1.0",
-          "date": "2026-12-09"
+          "date": "2026-12-09",
+          "materialTitle": "Don't Pick Your PoE 2 1.0 Build Before You See These 7 Things"
         },
         {
           "author": "mordarim",
@@ -21489,7 +22077,8 @@
           "stage": "acts",
           "fromAct1": true,
           "patch": "1.0",
-          "date": "2026-12-07"
+          "date": "2026-12-07",
+          "materialTitle": "Duelist Knight Leveling Build, League Starter - PoE 2 Duelist Build Guide"
         },
         {
           "author": "p4wnyhof",
@@ -21512,7 +22101,8 @@
           "fromAct1": false,
           "patch": "1.0",
           "date": "2026-12-07",
-          "stance": "caution"
+          "stance": "caution",
+          "materialTitle": "Duelist Knight Leveling Build, League Starter - PoE 2 Duelist Build Guide"
         }
       ],
       "archetype": "charged-slash-worldcutter",
@@ -21540,7 +22130,8 @@
           "stage": "acts",
           "fromAct1": false,
           "patch": "1.0",
-          "date": "2026-12-04"
+          "date": "2026-12-04",
+          "materialTitle": "I Accidentally Destroyed Act 5 With Blade Plunge Knight In PoE 2"
         },
         {
           "author": "kondyss",
@@ -21550,7 +22141,8 @@
           "stage": "acts",
           "fromAct1": false,
           "patch": "1.0",
-          "date": "2026-11-25"
+          "date": "2026-11-25",
+          "materialTitle": "PoE 2 Duelist ZBUFFOWANY! Testy przed premierą 1.0"
         },
         {
           "author": "p4wnyhof",
@@ -21572,7 +22164,8 @@
           "stage": "acts",
           "fromAct1": false,
           "patch": "1.0",
-          "date": "2026-12-09"
+          "date": "2026-12-09",
+          "materialTitle": "Stumped For A Build? Try This Blade Plunge Knight League Starter For PoE 2"
         },
         {
           "author": "dr3adful",
@@ -21582,7 +22175,8 @@
           "stage": "acts",
           "fromAct1": true,
           "patch": "1.0",
-          "date": "2026-12-09"
+          "date": "2026-12-09",
+          "materialTitle": "Stumped For A Build? Try This Blade Plunge Knight League Starter For PoE 2"
         },
         {
           "author": "dr3adful",
@@ -21592,7 +22186,8 @@
           "stage": "acts",
           "fromAct1": false,
           "patch": "1.0",
-          "date": "2026-12-09"
+          "date": "2026-12-09",
+          "materialTitle": "Blade Plunge Knight Build Guide Planner for Path of Exile 2"
         }
       ]
     },
@@ -21618,7 +22213,8 @@
           "text": "Jorgen назвал Strength Stacking Squire Knight своим стартом. В 3:38 разбирает прокачку через Earthshatter, Forge Hammer и Infernal Cry.",
           "date": "2026-12-10",
           "patch": "1.0",
-          "author": "jorgenpoe"
+          "author": "jorgenpoe",
+          "materialTitle": "Strength Stacking SQUIRE Knight! My league Starter Plans for Path of Exile 2 | 1.0"
         },
         {
           "author": "jorgenpoe",
@@ -21640,7 +22236,8 @@
           "stage": "unknown",
           "fromAct1": false,
           "patch": "1.0",
-          "date": "2026-12-05"
+          "date": "2026-12-05",
+          "materialTitle": "Strength Stacking Squire Could Be INSANE! in Path of Exile 2 | Knight Build Ideas | The Path to 1.0"
         },
         {
           "author": "jorgenpoe",
@@ -21650,7 +22247,8 @@
           "stage": "unknown",
           "fromAct1": false,
           "patch": "1.0",
-          "date": "2026-12-05"
+          "date": "2026-12-05",
+          "materialTitle": "Strength Stacking Squire Could Be INSANE! in Path of Exile 2 | Knight Build Ideas | The Path to 1.0"
         }
       ]
     },
@@ -21677,7 +22275,8 @@
           "stage": "acts",
           "fromAct1": false,
           "patch": "1.0",
-          "date": "2026-12-04"
+          "date": "2026-12-04",
+          "materialTitle": "[PoE 2] My 1.0 Plans! Cyclone + WC DUELIST Build - Sword League Starter for Path of Exile 2"
         },
         {
           "author": "kondyss",
@@ -21689,7 +22288,8 @@
           "patch": "1.0",
           "scope": "Навык Cyclone",
           "date": "2026-11-25",
-          "related": true
+          "related": true,
+          "materialTitle": "PoE 2 Duelist ZBUFFOWANY! Testy przed premierą 1.0"
         },
         {
           "author": "skladic",
@@ -21737,7 +22337,8 @@
           "stage": "acts",
           "fromAct1": false,
           "patch": "1.0",
-          "date": "2026-12-10"
+          "date": "2026-12-10",
+          "materialTitle": "[1.0] Trinity Cyclone / Worldcutter - Master At Arms Duelist Build - League Starter to Endgame - PoE 2 Duelist Build Guide"
         },
         {
           "author": "ronarray",
@@ -21747,7 +22348,8 @@
           "stage": "acts",
           "fromAct1": true,
           "patch": "1.0",
-          "date": "2026-12-10"
+          "date": "2026-12-10",
+          "materialTitle": "[1.0] Trinity Cyclone / Worldcutter - Master At Arms Duelist Build - League Starter to Endgame - PoE 2 Duelist Build Guide"
         }
       ],
       "archetype": "cyclone-worldcutter",
@@ -21775,7 +22377,8 @@
           "patch": "1.0",
           "stage": "acts",
           "date": "2026-12-10",
-          "fromAct1": false
+          "fromAct1": false,
+          "materialTitle": "[1.0] Bleed Cyclone Duelist Starter Build | Leveling & Endgame (GERMAN) - PoE 2 Duelist Build Guide"
         },
         {
           "author": "lowepe",
@@ -21785,7 +22388,8 @@
           "patch": "1.0",
           "stage": "acts",
           "date": "2026-12-09",
-          "fromAct1": true
+          "fromAct1": true,
+          "materialTitle": "Mein Starter Build für PoE 2 1.0: Cyclone Duelist Plan"
         },
         {
           "author": "lowepe",
@@ -21795,7 +22399,8 @@
           "patch": "1.0",
           "stage": "acts",
           "date": "2026-12-10",
-          "fromAct1": false
+          "fromAct1": false,
+          "materialTitle": "Die beste Community-Liste für PoE 2 Starter Builds!"
         },
         {
           "author": "p4wnyhof",
@@ -21819,7 +22424,8 @@
           "patch": "1.0",
           "scope": "Навык Worldcutter",
           "date": "2026-11-25",
-          "related": true
+          "related": true,
+          "materialTitle": "PoE 2 Duelist ZBUFFOWANY! Testy przed premierą 1.0"
         }
       ],
       "archetype": "charged-slash-worldcutter",
@@ -21848,7 +22454,8 @@
           "stage": "acts",
           "fromAct1": false,
           "patch": "1.0",
-          "date": "2026-12-10"
+          "date": "2026-12-10",
+          "materialTitle": "[1.0] Ulf's GIGA DUELIST League Starter - PoE 2 Duelist Build Guide"
         },
         {
           "author": "ulfhednar",
@@ -21858,7 +22465,8 @@
           "stage": "acts",
           "fromAct1": true,
           "patch": "1.0",
-          "date": "2026-12-10"
+          "date": "2026-12-10",
+          "materialTitle": "[1.0] Ulf's GIGA DUELIST League Starter - PoE 2 Duelist Build Guide"
         }
       ]
     },
@@ -21884,7 +22492,8 @@
           "stage": "acts",
           "fromAct1": false,
           "patch": "1.0",
-          "date": "2026-12-05"
+          "date": "2026-12-05",
+          "materialTitle": "How I'd Probably Level Bleed In PoE 2 1.0"
         },
         {
           "author": "dr3adful",
@@ -21894,7 +22503,8 @@
           "stage": "acts",
           "fromAct1": false,
           "patch": "1.0",
-          "date": "2026-12-04"
+          "date": "2026-12-04",
+          "materialTitle": "I Played Bleed Duelist With A White Weapon...And It Still Did Damage"
         },
         {
           "author": "kondyss",
@@ -21904,7 +22514,8 @@
           "stage": "acts",
           "fromAct1": false,
           "patch": "1.0",
-          "date": "2026-11-25"
+          "date": "2026-11-25",
+          "materialTitle": "PoE 2 Duelist ZBUFFOWANY! Testy przed premierą 1.0"
         },
         {
           "author": "p4wnyhof",
@@ -21944,7 +22555,8 @@
           "stage": "acts",
           "fromAct1": false,
           "patch": "1.0",
-          "date": "2026-12-07"
+          "date": "2026-12-07",
+          "materialTitle": "Shadow trap leveling is looking insane - Path of Exile 2"
         },
         {
           "author": "fubgun",
@@ -21954,7 +22566,8 @@
           "stage": "acts",
           "fromAct1": true,
           "patch": "1.0",
-          "date": "2026-12-08"
+          "date": "2026-12-08",
+          "materialTitle": "[1.0] Shadow leveling Guide by Fubgun - PoE 2 Shadow Build Guide"
         },
         {
           "author": "fubgun",
@@ -21964,7 +22577,8 @@
           "stage": "acts",
           "fromAct1": true,
           "patch": "1.0",
-          "date": "2026-12-07"
+          "date": "2026-12-07",
+          "materialTitle": "Shadow trap leveling is looking insane - Path of Exile 2"
         },
         {
           "author": "fubgun",
@@ -21974,7 +22588,8 @@
           "stage": "acts",
           "fromAct1": true,
           "patch": "1.0",
-          "date": "2026-12-09"
+          "date": "2026-12-09",
+          "materialTitle": "Shadow is Broken, My League Start Plans for 1.0 - Path of Exile 2"
         },
         {
           "author": "fubgun",
@@ -21984,7 +22599,8 @@
           "stage": "maps",
           "fromAct1": false,
           "patch": "1.0",
-          "date": "2026-12-09"
+          "date": "2026-12-09",
+          "materialTitle": "Shadow is Broken, My League Start Plans for 1.0 - Path of Exile 2"
         },
         {
           "author": "jungroan",
@@ -22007,7 +22623,8 @@
           "patch": "1.0",
           "stage": "acts",
           "date": "2026-12-10",
-          "fromAct1": false
+          "fromAct1": false,
+          "materialTitle": "My PoE 2 Shadow Leaguestart Plans for Patch 1.0 | Path of Exile 2"
         },
         {
           "author": "palsteron",
@@ -22017,7 +22634,8 @@
           "patch": "1.0",
           "stage": "acts",
           "date": "2026-12-10",
-          "fromAct1": true
+          "fromAct1": true,
+          "materialTitle": "My PoE 2 Shadow Leaguestart Plans for Patch 1.0 | Path of Exile 2"
         },
         {
           "author": "ventrua",
@@ -22027,7 +22645,8 @@
           "patch": "1.0",
           "stage": "acts",
           "date": "2026-12-09",
-          "fromAct1": false
+          "fromAct1": false,
+          "materialTitle": "My Plans for PoE2 1.0 Launch!"
         },
         {
           "author": "ventrua",
@@ -22037,7 +22656,8 @@
           "patch": "1.0",
           "stage": "acts",
           "date": "2026-12-09",
-          "fromAct1": true
+          "fromAct1": true,
+          "materialTitle": "My Plans for PoE2 1.0 Launch!"
         },
         {
           "author": "poebota",
@@ -22047,7 +22667,8 @@
           "stage": "acts",
           "fromAct1": false,
           "patch": "1.0",
-          "date": "2026-12-10"
+          "date": "2026-12-10",
+          "materialTitle": "Батон · объявил старт"
         },
         {
           "author": "poebota",
@@ -22057,7 +22678,8 @@
           "stage": "acts",
           "fromAct1": false,
           "patch": "1.0",
-          "date": "2026-12-10"
+          "date": "2026-12-10",
+          "materialTitle": "Мои планы на старт лиги Path of exile 2 1.0 - СТАРТУЮ НА ТРАПАХ"
         },
         {
           "author": "poebota",
@@ -22067,7 +22689,8 @@
           "stage": "acts",
           "fromAct1": true,
           "patch": "1.0",
-          "date": "2026-12-10"
+          "date": "2026-12-10",
+          "materialTitle": "Infiltrator · прокачка с Freezing Trap и Concussive Trap"
         }
       ]
     },
@@ -22092,7 +22715,8 @@
           "text": "aer0 показал собственный маршрут от пляжа и называет Freezing Trap Infiltrator личным стартером. В 9:37 уточняет переход на тройку ловушек.",
           "date": "2026-12-10",
           "patch": "1.0",
-          "author": "aer0"
+          "author": "aer0",
+          "materialTitle": "Freezing Trap Infiltrator Will Carry Your PoE2 1.0 League Start"
         },
         {
           "kind": "opinion",
@@ -22102,7 +22726,8 @@
           "text": "Лично стартует ловушками и склоняется к Infiltrator. Обсуждает Freezing Trap и способы наложения Impale. План предварительный.",
           "date": "2026-12-10",
           "patch": "1.0",
-          "author": "goratha"
+          "author": "goratha",
+          "materialTitle": "Goratha's PoE2 1.0 League Start Plans - Infiltrator Shadow Traps & Impale Combos"
         },
         {
           "author": "aer0",
@@ -22112,7 +22737,8 @@
           "stage": "acts",
           "fromAct1": false,
           "patch": "1.0",
-          "date": "2026-12-09"
+          "date": "2026-12-09",
+          "materialTitle": "GGG Hid HUGE Changes in the 1.0 Bug Fixes | Path of Exile 2"
         },
         {
           "author": "aer0",
@@ -22122,7 +22748,8 @@
           "stage": "unknown",
           "fromAct1": false,
           "patch": "1.0",
-          "date": "2026-12-05"
+          "date": "2026-12-05",
+          "materialTitle": "New PoE2 Trap Tech: One Button Endgame and Autobomber Leveling?"
         },
         {
           "author": "aer0",
@@ -22132,7 +22759,8 @@
           "stage": "acts",
           "fromAct1": false,
           "patch": "1.0",
-          "date": "2026-12-05"
+          "date": "2026-12-05",
+          "materialTitle": "New PoE2 Trap Tech: One Button Endgame and Autobomber Leveling?"
         },
         {
           "author": "aer0",
@@ -22142,7 +22770,8 @@
           "stage": "maps",
           "fromAct1": false,
           "patch": "1.0",
-          "date": "2026-12-05"
+          "date": "2026-12-05",
+          "materialTitle": "New PoE2 Trap Tech: One Button Endgame and Autobomber Leveling?"
         },
         {
           "author": "aer0",
@@ -22178,7 +22807,8 @@
           "stage": "unknown",
           "fromAct1": false,
           "patch": "1.0",
-          "date": "2026-12-07"
+          "date": "2026-12-07",
+          "materialTitle": "[POE2 1.0] Impale Trap. Theory-Crafting My Starter Build"
         },
         {
           "author": "kingpinuwu",
@@ -22188,7 +22818,8 @@
           "stage": "unknown",
           "fromAct1": false,
           "patch": "1.0",
-          "date": "2026-12-07"
+          "date": "2026-12-07",
+          "materialTitle": "[POE2 1.0] Impale Trap. Theory-Crafting My Starter Build"
         },
         {
           "author": "kingpinuwu",
@@ -22199,7 +22830,8 @@
           "fromAct1": false,
           "patch": "1.0",
           "date": "2026-12-07",
-          "stance": "caution"
+          "stance": "caution",
+          "materialTitle": "[POE2 1.0] Impale Trap. Theory-Crafting My Starter Build"
         }
       ],
       "archetype": "shrapnel-impale",
@@ -22227,7 +22859,8 @@
           "text": "Travic выбрал Shadow, холодный Assassin с Blade of Night и Bloodstalker рассматривает как основной план. В предрелизном видео прямо указывает, что маршрут пока теоретический.",
           "date": "2026-12-11",
           "patch": "1.0",
-          "author": "travic"
+          "author": "travic",
+          "materialTitle": "Cold Shadow Assassin League Starter TheoryCraft | Blade of Night + Bloodstalker Plan | PoE2"
         },
         {
           "author": "lazyexile",
@@ -22237,7 +22870,8 @@
           "patch": "1.0",
           "stage": "acts",
           "date": "2026-12-10",
-          "fromAct1": false
+          "fromAct1": false,
+          "materialTitle": "[PoE 2] Updated 1.0 Shades Perma Eclipse Assassin Build Guide - Dual Daggers League Starter"
         },
         {
           "author": "lazyexile",
@@ -22247,7 +22881,8 @@
           "patch": "1.0",
           "stage": "acts",
           "date": "2026-12-10",
-          "fromAct1": true
+          "fromAct1": true,
+          "materialTitle": "[PoE 2] Updated 1.0 Shades Perma Eclipse Assassin Build Guide - Dual Daggers League Starter"
         },
         {
           "author": "lazyexile",
@@ -22256,7 +22891,8 @@
           "url": "https://mobalytics.gg/poe-2/builds/lazy-exile-shadow-eclipse-assassin-league-starter",
           "stage": "acts",
           "fromAct1": true,
-          "patch": "1.0"
+          "patch": "1.0",
+          "materialTitle": "[1.0] Shadow Eclipse Assassin League Starter - PoE 2 Shadow Build Guide"
         },
         {
           "author": "lazyexile",
@@ -22265,7 +22901,8 @@
           "url": "https://www.youtube.com/watch?v=z4gVkM42IRA",
           "stage": "unknown",
           "fromAct1": false,
-          "patch": "1.0"
+          "patch": "1.0",
+          "materialTitle": "[PoE 2] Why I’m Starting Shadow with Eclipse Assassin in 1.0"
         }
       ]
     },
@@ -22291,7 +22928,8 @@
           "patch": "1.0",
           "stage": "acts",
           "date": "2026-12-10",
-          "fromAct1": false
+          "fromAct1": false,
+          "materialTitle": "14 Best POTENTIAL League Starter Builds for PoE 2 1.0!"
         },
         {
           "author": "scorpiusofficial",
@@ -22301,7 +22939,8 @@
           "patch": "1.0",
           "stage": "acts",
           "date": "2026-12-10",
-          "fromAct1": true
+          "fromAct1": true,
+          "materialTitle": "[1.0] Ultimate Shadow Assassin League Starter - PoE 2 Shadow Build Guide"
         },
         {
           "author": "spicysushi",
@@ -22352,7 +22991,8 @@
           "stage": "acts",
           "fromAct1": false,
           "patch": "1.0",
-          "date": "2026-12-09"
+          "date": "2026-12-09",
+          "materialTitle": "Path of Exile 2 dropped New Shadow Assassin.. Why I'm 100% Playing this"
         },
         {
           "author": "jungroan",
@@ -22376,7 +23016,8 @@
           "fromAct1": false,
           "patch": "1.0",
           "date": "2026-12-09",
-          "stance": "caution"
+          "stance": "caution",
+          "materialTitle": "Path of Exile 2 dropped New Shadow Assassin.. Why I'm 100% Playing this"
         }
       ]
     },
@@ -22402,7 +23043,8 @@
           "stage": "acts",
           "fromAct1": false,
           "patch": "1.0",
-          "date": "2026-12-10"
+          "date": "2026-12-10",
+          "materialTitle": "PoE 2: Acolyte of Chayula Daggers League Starter | Broken Endgame Herald of Chayula Interaction?"
         },
         {
           "author": "forefinger404",
@@ -22412,7 +23054,8 @@
           "stage": "acts",
           "fromAct1": true,
           "patch": "1.0",
-          "date": "2026-12-10"
+          "date": "2026-12-10",
+          "materialTitle": "PoE 2: Acolyte of Chayula Daggers League Starter | Broken Endgame Herald of Chayula Interaction?"
         },
         {
           "author": "forefinger404",
@@ -22422,7 +23065,8 @@
           "stage": "maps",
           "fromAct1": false,
           "patch": "1.0",
-          "date": "2026-12-10"
+          "date": "2026-12-10",
+          "materialTitle": "PoE 2: Acolyte of Chayula Daggers League Starter | Broken Endgame Herald of Chayula Interaction?"
         },
         {
           "author": "forefinger404",
@@ -22432,7 +23076,8 @@
           "stage": "acts",
           "fromAct1": false,
           "patch": "1.0",
-          "date": "2026-12-03"
+          "date": "2026-12-03",
+          "materialTitle": "Path of Exile 2: Why I’m Starting Daggers in 1.0"
         },
         {
           "author": "forefinger404",
@@ -22442,7 +23087,8 @@
           "stage": "acts",
           "fromAct1": true,
           "patch": "1.0",
-          "date": "2026-12-05"
+          "date": "2026-12-05",
+          "materialTitle": "Path of Exile 2: Daggers Look Broken in Act 1 (Skills & Rotation)"
         },
         {
           "author": "forefinger404",
@@ -22452,7 +23098,8 @@
           "stage": "acts",
           "fromAct1": false,
           "patch": "1.0",
-          "date": "2026-12-03"
+          "date": "2026-12-03",
+          "materialTitle": "Path of Exile 2: Why I’m Starting Daggers in 1.0"
         }
       ]
     },
@@ -22476,7 +23123,8 @@
           "text": "UncleJay назвал Repulsion Autobomber билдом своего стартового персонажа и готовит новый планер. Сам автобомбер включается после получения Brutus’ Lead Sprinkler.",
           "date": "2026-12-11",
           "patch": "1.0",
-          "author": "unclejay69"
+          "author": "unclejay69",
+          "materialTitle": "TIME LOST JEWEL WILL BE DOMINATING THE META - New Updated Passive Skill tree patch 1.0 on POE2DB"
         },
         {
           "author": "unclejay69",
@@ -22486,7 +23134,8 @@
           "stage": "acts",
           "fromAct1": false,
           "patch": "1.0",
-          "date": "2026-12-10"
+          "date": "2026-12-10",
+          "materialTitle": "MASTER AT ARM - You need MASTER DEGREE for this class... More texts than a D4 patch notes in 1 class"
         },
         {
           "author": "unclejay69",
@@ -22496,7 +23145,8 @@
           "stage": "maps",
           "fromAct1": false,
           "patch": "1.0",
-          "date": "2026-12-08"
+          "date": "2026-12-08",
+          "materialTitle": "ZERO BUTTON LEAGUE STARTER - Shadow Infiltrator Repulsion Autobomber - Full Release patch 1.0 Viable"
         },
         {
           "author": "unclejay69",
@@ -22506,7 +23156,8 @@
           "stage": "unknown",
           "fromAct1": false,
           "patch": "1.0",
-          "date": "2026-12-08"
+          "date": "2026-12-08",
+          "materialTitle": "ZERO BUTTON LEAGUE STARTER - Shadow Infiltrator Repulsion Autobomber - Full Release patch 1.0 Viable"
         },
         {
           "author": "unclejay69",
@@ -22545,7 +23196,8 @@
           "text": "Разбирает прогрессию Ice Shot + Snipe по 6 актам.",
           "date": "2026-12-10",
           "patch": "1.0",
-          "author": "fubgun"
+          "author": "fubgun",
+          "materialTitle": "Ice Shot Deadeye Survived 1.0, Updated League Starter Guide - Path of Exile 2"
         },
         {
           "author": "fubgun",
@@ -22554,7 +23206,8 @@
           "url": "https://mobalytics.gg/poe-2/builds/ice-shot-deadeye-leveling-guide",
           "stage": "acts",
           "fromAct1": true,
-          "patch": "1.0"
+          "patch": "1.0",
+          "materialTitle": "Ice Shot · Прокачка от уровня 1 до 60+, камни и порядок покупки оружия."
         },
         {
           "author": "fubgun",
@@ -22563,7 +23216,8 @@
           "url": "https://mobalytics.gg/poe-2/builds/ice-shot-deadeye",
           "stage": "maps",
           "fromAct1": false,
-          "patch": "1.0"
+          "patch": "1.0",
+          "materialTitle": "Ice Shot · Экипировка на разных бюджетах и урон Snipe по боссам."
         },
         {
           "author": "thedivineledger",
@@ -22573,7 +23227,8 @@
           "stage": "unknown",
           "fromAct1": false,
           "patch": "1.0",
-          "scope": "Прогноз после патчноутов по десяти стартерам 0.5.5"
+          "scope": "Прогноз после патчноутов по десяти стартерам 0.5.5",
+          "materialTitle": "PoE 2 1.0 League Starters: Top 10 After the Patch Notes"
         },
         {
           "author": "thedivineledger",
@@ -22606,7 +23261,8 @@
           "stage": "acts",
           "fromAct1": false,
           "patch": "1.0",
-          "date": "2026-12-10"
+          "date": "2026-12-10",
+          "materialTitle": "Lightning Arrow Deadeye Got Buffed, Updated 1.0 Leveling & Endgame Guide - Path of Exile 2"
         }
       ],
       "archetype": "ice-shot",
@@ -22637,7 +23293,8 @@
           "patch": "1.0",
           "stage": "acts",
           "date": "2026-12-09",
-          "fromAct1": false
+          "fromAct1": false,
+          "materialTitle": "COMET Stormweaver Goes NUCLEAR! - PoE 2 1.0 League Starter Guide"
         },
         {
           "author": "animeprincess",
@@ -22647,7 +23304,8 @@
           "patch": "1.0",
           "stage": "acts",
           "date": "2026-12-10",
-          "fromAct1": true
+          "fromAct1": true,
+          "materialTitle": "[1.0] SPARK COMET Stormweaver – Complete League Starter Guide (Level 1 to Endgame) - PoE 2 Sorceress Build Guide"
         },
         {
           "author": "animeprincess",
@@ -22657,7 +23315,8 @@
           "patch": "1.0",
           "stage": "maps",
           "date": "2026-12-09",
-          "fromAct1": false
+          "fromAct1": false,
+          "materialTitle": "COMET Stormweaver Goes NUCLEAR! - PoE 2 1.0 League Starter Guide"
         },
         {
           "author": "animeprincess",
@@ -22666,7 +23325,8 @@
           "url": "https://www.youtube.com/watch?v=08EkW9JsQ5w&t=592s",
           "stage": "unknown",
           "fromAct1": false,
-          "patch": "1.0"
+          "patch": "1.0",
+          "materialTitle": "Cast on Crit Is DEAD… Stormweaver Is Back! | PoE 2 1.0"
         },
         {
           "author": "thedivineledger",
@@ -22677,7 +23337,8 @@
           "fromAct1": false,
           "patch": "1.0",
           "scope": "Прогноз после патчноутов по десяти стартерам 0.5.5",
-          "stance": "caution"
+          "stance": "caution",
+          "materialTitle": "PoE 2 1.0 League Starters: Top 10 After the Patch Notes"
         }
       ]
     },
@@ -22702,7 +23363,8 @@
           "url": "https://mobalytics.gg/poe-2/builds/plants-lich-deadrabb1t",
           "stage": "acts",
           "fromAct1": true,
-          "patch": "1.0"
+          "patch": "1.0",
+          "materialTitle": "Entangle + Thrashing Vines · Снаряжение, активные умения и дерево с первого акта до эндгейма."
         },
         {
           "author": "deadr4bb1t",
@@ -22722,7 +23384,8 @@
           "url": "https://www.youtube.com/watch?v=gp1Mw5Gdass&t=611s",
           "stage": "acts",
           "fromAct1": false,
-          "patch": "1.0"
+          "patch": "1.0",
+          "materialTitle": "PoE 2 1.0: Warum Deadrabb1t auf die Witch als League Starter setzt"
         },
         {
           "author": "kalltorak",
@@ -22774,7 +23437,8 @@
           "url": "https://mobalytics.gg/poe-2/builds/chaos-dot-lich-starter-deadrabbit",
           "stage": "acts",
           "fromAct1": true,
-          "patch": "1.0"
+          "patch": "1.0",
+          "materialTitle": "Essence Drain + Contagion · Планер с уровня 1 до эндгейма, бюджетная экипировка и приоритет камней."
         },
         {
           "author": "deadr4bb1t",
@@ -22783,7 +23447,8 @@
           "url": "https://www.youtube.com/watch?v=iEK-9JL8Pfc",
           "stage": "acts",
           "fromAct1": true,
-          "patch": "1.0"
+          "patch": "1.0",
+          "materialTitle": "ED Contagion Act 1 Leveling Guide and Playthrough - POE2 1.0 Preparations"
         },
         {
           "author": "deadr4bb1t",
@@ -22803,7 +23468,8 @@
           "url": "https://www.youtube.com/watch?v=gp1Mw5Gdass&t=611s",
           "stage": "acts",
           "fromAct1": false,
-          "patch": "1.0"
+          "patch": "1.0",
+          "materialTitle": "PoE 2 1.0: Warum Deadrabb1t auf die Witch als League Starter setzt"
         },
         {
           "author": "goodboy_tv",
@@ -22813,7 +23479,8 @@
           "stage": "acts",
           "fromAct1": false,
           "patch": "1.0",
-          "date": "2026-12-09"
+          "date": "2026-12-09",
+          "materialTitle": "Гайд - Похищение Сущности ЛИЧ - Стартер PoE 2"
         },
         {
           "author": "goodboy_tv",
@@ -22823,7 +23490,8 @@
           "stage": "acts",
           "fromAct1": true,
           "patch": "1.0",
-          "date": "2026-12-09"
+          "date": "2026-12-09",
+          "materialTitle": "Гайд - Похищение Сущности ЛИЧ - Стартер PoE 2"
         }
       ],
       "archetype": "ed-contagion",
@@ -22851,7 +23519,8 @@
           "url": "https://mobalytics.gg/poe-2/builds/deadrabbit-spellcaster-druid",
           "stage": "acts",
           "fromAct1": true,
-          "patch": "1.0"
+          "patch": "1.0",
+          "materialTitle": "Entangle + Thrashing Vines · Дерево и умения с первого уровня, включая ротации на зачистке и боссах."
         },
         {
           "author": "thedivineledger",
@@ -22861,7 +23530,8 @@
           "stage": "unknown",
           "fromAct1": false,
           "patch": "1.0",
-          "scope": "Прогноз после патчноутов по десяти стартерам 0.5.5"
+          "scope": "Прогноз после патчноутов по десяти стартерам 0.5.5",
+          "materialTitle": "PoE 2 1.0 League Starters: Top 10 After the Patch Notes"
         },
         {
           "author": "raxxanterax",
@@ -22871,7 +23541,8 @@
           "stage": "acts",
           "fromAct1": false,
           "patch": "1.0",
-          "date": "2026-12-10"
+          "date": "2026-12-10",
+          "materialTitle": "Path of Exile 2 Plant Daddy Oracle Druid Leveling Build Guide"
         },
         {
           "author": "raxxanterax",
@@ -22881,7 +23552,8 @@
           "stage": "acts",
           "fromAct1": true,
           "patch": "1.0",
-          "date": "2026-12-10"
+          "date": "2026-12-10",
+          "materialTitle": "Raxx's 1.0 Plant Oracle Druid Leveling Build Guide - PoE 2 Druid Build Guide"
         }
       ],
       "archetype": "plants",
@@ -22906,7 +23578,8 @@
           "url": "https://www.youtube.com/watch?v=FaZXiQHC7YQ&t=231s",
           "stage": "unknown",
           "fromAct1": false,
-          "patch": "1.0"
+          "patch": "1.0",
+          "materialTitle": "[POE2 1.0] My (Extremely Ethical) Plants Infernalist Build Concept for POE1.0"
         },
         {
           "author": "mas0ny11",
@@ -22915,7 +23588,8 @@
           "url": "https://www.youtube.com/watch?v=FaZXiQHC7YQ&t=1163s",
           "stage": "acts",
           "fromAct1": false,
-          "patch": "1.0"
+          "patch": "1.0",
+          "materialTitle": "[POE2 1.0] My (Extremely Ethical) Plants Infernalist Build Concept for POE1.0"
         },
         {
           "author": "mas0ny11",
@@ -22944,7 +23618,8 @@
           "stage": "unknown",
           "date": "2026-12-10",
           "fromAct1": false,
-          "stance": "caution"
+          "stance": "caution",
+          "materialTitle": "[POE2 1.0] Is Master At Arms bait? (Actually it's kinda Overtuned)"
         },
         {
           "author": "mas0ny11",
@@ -22981,7 +23656,8 @@
           "text": "Называет Infernalist с Demon Magus наиболее вероятным личным стартом. Конкретный набор приспешников открыт.",
           "date": "2026-12-09",
           "patch": "1.0",
-          "author": "ghazzytv"
+          "author": "ghazzytv",
+          "materialTitle": "Here's the Builds I'll be playing in PoE2 1.0"
         },
         {
           "kind": "guide",
@@ -22991,7 +23667,8 @@
           "text": "Автор анонсирует прокачку первого акта и предварительный гайд Bonestorm Demon Magus + Reavers.",
           "date": "2026-12-10",
           "patch": "1.0",
-          "author": "nihilusancients"
+          "author": "nihilusancients",
+          "materialTitle": "Bonestorm Demon Magus / Reaver Infernalist – Build Guide (Almost) Ready! | PoE 2 1.0"
         },
         {
           "author": "nihilusancients",
@@ -23001,7 +23678,8 @@
           "stage": "unknown",
           "fromAct1": false,
           "patch": "1.0",
-          "date": "2026-12-09"
+          "date": "2026-12-09",
+          "materialTitle": "My Demon Magus Minion League Starter | PoE 2 1.0"
         },
         {
           "author": "yukidnk",
@@ -23053,7 +23731,8 @@
           "stage": "acts",
           "fromAct1": true,
           "patch": "1.0",
-          "date": "2026-12-09"
+          "date": "2026-12-09",
+          "materialTitle": "My Demon Magus Minion League Starter | PoE 2 1.0"
         },
         {
           "author": "forsalive",
@@ -23063,7 +23742,8 @@
           "stage": "acts",
           "fromAct1": false,
           "patch": "1.0",
-          "date": "2026-12-10"
+          "date": "2026-12-10",
+          "materialTitle": "POE 2 | СТАРТЕР 1.0 | ВЕДЬМА ИНФЕРНАЛИСТ | ДЕМОН МАГУС | MINION BUILD | 1.0 PATH OF EXILE 2"
         },
         {
           "author": "forsalive",
@@ -23073,7 +23753,8 @@
           "stage": "acts",
           "fromAct1": true,
           "patch": "1.0",
-          "date": "2026-12-10"
+          "date": "2026-12-10",
+          "materialTitle": "POE 2 | СТАРТЕР 1.0 | ВЕДЬМА ИНФЕРНАЛИСТ | ДЕМОН МАГУС | MINION BUILD | 1.0 PATH OF EXILE 2"
         }
       ]
     },
@@ -23099,7 +23780,8 @@
           "stage": "acts",
           "fromAct1": true,
           "patch": "1.0",
-          "date": "2026-12-10"
+          "date": "2026-12-10",
+          "materialTitle": "[1.0] Chayula Poison Daggers - Act One to Maps Build Guide [WIP] - PoE 2 Monk Build Guide"
         },
         {
           "author": "kevlarpeterson",
@@ -23108,7 +23790,8 @@
           "url": "https://www.youtube.com/watch?v=cy-_lNIS_nQ",
           "stage": "unknown",
           "fromAct1": false,
-          "patch": "1.0"
+          "patch": "1.0",
+          "materialTitle": "My 1.0 League Starter - Viper Strike Chayula | PoE 2"
         }
       ]
     },
@@ -23134,7 +23817,8 @@
           "stage": "unknown",
           "fromAct1": false,
           "patch": "1.0",
-          "date": "2026-11-30"
+          "date": "2026-11-30",
+          "materialTitle": "[PoE 2] - 1.0 LEAGUE STARTER/PLANS // My Strongest Build Ever – POEGuy's AWT Shaman"
         },
         {
           "author": "poeguy",
@@ -23144,7 +23828,8 @@
           "stage": "acts",
           "fromAct1": false,
           "patch": "1.0",
-          "date": "2026-12-08"
+          "date": "2026-12-08",
+          "materialTitle": "1.0 PATCH NOTES DISCUSSION - BUILD TWEAKING. POEGUY's AWT SHAMAN BUILD"
         },
         {
           "author": "poeguy",
@@ -23153,7 +23838,8 @@
           "url": "https://www.poe-vault.com/poe2/druid/shaman/rage-totems-build-guide",
           "stage": "maps",
           "fromAct1": false,
-          "patch": "0.5"
+          "patch": "0.5",
+          "materialTitle": "Ancestral Warrior Totem · Прежняя версия для развитого персонажа с дорогими предметами."
         },
         {
           "author": "poeguy",
@@ -23163,7 +23849,8 @@
           "stage": "acts",
           "fromAct1": false,
           "patch": "1.0",
-          "date": "2026-12-09"
+          "date": "2026-12-09",
+          "materialTitle": "MY TOTEM 1.0 LEAGUE STARTER & THE PATCH NOTES // POEGUY'S ANCESTRAL WARRIOR TOTEM SHAMAN BUILD"
         },
         {
           "author": "poeguy",
@@ -23173,7 +23860,8 @@
           "stage": "acts",
           "fromAct1": true,
           "patch": "1.0",
-          "date": "2026-12-09"
+          "date": "2026-12-09",
+          "materialTitle": "Totems Shaman Leveling Build"
         }
       ]
     },
@@ -23198,7 +23886,8 @@
           "stage": "unknown",
           "fromAct1": false,
           "patch": "1.0",
-          "date": "2026-11-30"
+          "date": "2026-11-30",
+          "materialTitle": "[PoE 2] - 1.0 LEAGUE STARTER/PLANS // My Strongest Build Ever – POEGuy's AWT Shaman"
         },
         {
           "author": "poeguy",
@@ -23207,7 +23896,8 @@
           "url": "https://www.poe-vault.com/poe2/warrior/warbringer/totems-build-guide",
           "stage": "unknown",
           "fromAct1": false,
-          "patch": "0.5.5"
+          "patch": "0.5.5",
+          "materialTitle": "Grenade Ballista · Авторский гайд по экипировке и механике гранатных баллист."
         }
       ]
     },
@@ -23231,7 +23921,8 @@
           "url": "https://www.youtube.com/watch?v=asf2iTfidNc&t=492s",
           "stage": "unknown",
           "fromAct1": false,
-          "patch": "1.0"
+          "patch": "1.0",
+          "materialTitle": "Идеи билдов в новой лиге Path of Exile 2"
         },
         {
           "author": "coldvision",
@@ -23240,7 +23931,8 @@
           "url": "https://www.youtube.com/watch?v=asf2iTfidNc&t=846s",
           "stage": "maps",
           "fromAct1": false,
-          "patch": "1.0"
+          "patch": "1.0",
+          "materialTitle": "Идеи билдов в новой лиге Path of Exile 2"
         }
       ]
     },
@@ -23264,7 +23956,8 @@
           "url": "https://www.youtube.com/watch?v=yojx8nv6o28&t=404s",
           "stage": "unknown",
           "fromAct1": false,
-          "patch": "1.0"
+          "patch": "1.0",
+          "materialTitle": "Path of Exile 2's New Items Might Make Smith of Kitava INSANELY Stronk! | The Path to 1.0"
         },
         {
           "author": "jorgenpoe",
@@ -23273,7 +23966,8 @@
           "url": "https://mobalytics.gg/poe-2/profile/jorgen/builds/1-0-theory-build-agnar-blue-flame-smith-of-kitava",
           "stage": "unknown",
           "fromAct1": false,
-          "patch": "1.0"
+          "patch": "1.0",
+          "materialTitle": "Agnar Blue Flame Ignite · Предрелизное дерево и снаряжение для варианта с Agnar."
         }
       ]
     },
@@ -23288,7 +23982,7 @@
         "Kelari"
       ],
       "intro": "На боссах версия CyclonDefinitiv использует Kelari’s Deception, на зачистке — Ruzhan’s Trap или Navira’s Fracturing.",
-      "route": "У автора есть полное тренировочное прохождение с первого уровня в 0.5.5. До восхождения играет временными умениями. К джиннам переходит в записи с 1:33:45.",
+      "route": "С первого уровня автор берёт Frost Bomb и Contagion, с 14-го — Bonestorm. После восхождения переходит на джиннов. Маршрут кампании основан на прохождении testsser.",
       "evidence": [
         {
           "author": "cyclondefinitiv",
@@ -23297,7 +23991,8 @@
           "url": "https://www.youtube.com/watch?v=VucjmdqbJw4&t=1254s",
           "stage": "unknown",
           "fromAct1": false,
-          "patch": "1.0"
+          "patch": "1.0",
+          "materialTitle": "Talking about Patch Notes with @sirgog  | Mind over Meta EP. 39"
         },
         {
           "author": "thedivineledger",
@@ -23307,7 +24002,8 @@
           "stage": "unknown",
           "fromAct1": false,
           "patch": "1.0",
-          "scope": "Предыдущая оценка до исправления"
+          "scope": "Предыдущая оценка до исправления",
+          "materialTitle": "PoE 2 1.0 League Starters: Top 10 After the Patch Notes"
         },
         {
           "author": "cyclondefinitiv",
@@ -23323,11 +24019,13 @@
         {
           "author": "cyclondefinitiv",
           "kind": "guide",
-          "text": "Три бюджета и варианты джиннов для зачистки и боссов.",
+          "text": "Прокачка с первого уровня по маршруту testsser с изменениями CyclonDefinitiv. Разобраны изменения 1.0 и переход к эндгейму.",
           "url": "https://mobalytics.gg/poe-2/builds/definitiv-guide-to-varashta-sorceress-the-perfect-allrounder",
-          "stage": "maps",
-          "fromAct1": false,
-          "patch": "0.5.5"
+          "stage": "acts",
+          "fromAct1": true,
+          "patch": "1.0",
+          "date": "2026-12-09",
+          "materialTitle": "Definitiv Guide to Varashta Sorceress - Nerfed, but still strong!"
         },
         {
           "author": "thedivineledger",
@@ -23338,7 +24036,8 @@
           "fromAct1": false,
           "patch": "1.0",
           "date": "2026-12-09",
-          "stance": "caution"
+          "stance": "caution",
+          "materialTitle": "PoE 2 1.0 League Starters: The 10 Biggest Winners in the Patch Notes"
         }
       ]
     },
@@ -23364,7 +24063,8 @@
           "fromAct1": false,
           "patch": "1.0",
           "scope": "Прогноз после патчноутов по десяти стартерам 0.5.5",
-          "stance": "positive"
+          "stance": "positive",
+          "materialTitle": "PoE 2 1.0 League Starters: Top 10 After the Patch Notes"
         }
       ]
     },
@@ -23388,7 +24088,8 @@
           "url": "https://www.youtube.com/watch?v=5-3XikFEpPw&t=540s",
           "stage": "unknown",
           "fromAct1": false,
-          "patch": "1.0"
+          "patch": "1.0",
+          "materialTitle": "[POE2 1.0] Impale Trap. Theory-Crafting My Starter Build"
         },
         {
           "author": "kingpinuwu",
@@ -23399,7 +24100,8 @@
           "fromAct1": false,
           "patch": "1.0",
           "scope": "Механика ловушек",
-          "related": true
+          "related": true,
+          "materialTitle": "[POE2 1.0] Impale Trap. Theory-Crafting My Starter Build"
         }
       ],
       "archetype": "shrapnel-impale",
@@ -23425,7 +24127,8 @@
           "url": "https://www.youtube.com/watch?v=5-3XikFEpPw&t=540s",
           "stage": "unknown",
           "fromAct1": false,
-          "patch": "1.0"
+          "patch": "1.0",
+          "materialTitle": "[POE2 1.0] Impale Trap. Theory-Crafting My Starter Build"
         },
         {
           "author": "kingpinuwu",
@@ -23436,7 +24139,8 @@
           "fromAct1": false,
           "patch": "1.0",
           "scope": "Механика ловушек",
-          "related": true
+          "related": true,
+          "materialTitle": "[POE2 1.0] Impale Trap. Theory-Crafting My Starter Build"
         }
       ],
       "archetype": "shrapnel-impale",
@@ -23461,7 +24165,8 @@
           "url": "https://www.youtube.com/watch?v=SKiNP3DxpG0&t=383s",
           "stage": "unknown",
           "fromAct1": false,
-          "patch": "1.0"
+          "patch": "1.0",
+          "materialTitle": "[POE2 1.0] Poison Daggers Oracle is Looking REAL good..."
         },
         {
           "author": "mas0ny11",
@@ -23470,7 +24175,8 @@
           "url": "https://www.youtube.com/watch?v=SKiNP3DxpG0&t=600s",
           "stage": "bosses",
           "fromAct1": false,
-          "patch": "1.0"
+          "patch": "1.0",
+          "materialTitle": "[POE2 1.0] Poison Daggers Oracle is Looking REAL good..."
         },
         {
           "author": "mas0ny11",
@@ -23503,7 +24209,8 @@
           "url": "https://www.youtube.com/watch?v=kkLMpSXBp1o&t=310s",
           "stage": "unknown",
           "fromAct1": false,
-          "patch": "1.0"
+          "patch": "1.0",
+          "materialTitle": "Path of Exile 2: Blade Vortex \"Might\" Be Crazy With Herald of Chayula"
         },
         {
           "author": "forefinger404",
@@ -23512,7 +24219,8 @@
           "url": "https://www.youtube.com/watch?v=kkLMpSXBp1o&t=950s",
           "stage": "bosses",
           "fromAct1": false,
-          "patch": "1.0"
+          "patch": "1.0",
+          "materialTitle": "Path of Exile 2: Blade Vortex \"Might\" Be Crazy With Herald of Chayula"
         }
       ]
     },
@@ -23535,7 +24243,8 @@
           "url": "https://www.youtube.com/watch?v=znLgz3neW6Y",
           "stage": "unknown",
           "fromAct1": false,
-          "patch": "1.0"
+          "patch": "1.0",
+          "materialTitle": "ZERO BUTTON LEAGUE STARTER - Shadow Infiltrator Repulsion Autobomber - Full Release patch 1.0 Viable"
         }
       ],
       "archetype": "repulsion",
@@ -23565,7 +24274,8 @@
           "text": "JayTX выпустил собственный гайд для Duelist → Master at Arms с Ice Shot и Snipe. В 9:39 подтверждает развитие этого персонажа с начала лиги. Прежняя таблица содержит маршрут с первого акта.",
           "date": "2026-12-11",
           "patch": "1.0",
-          "author": "jaytx"
+          "author": "jaytx",
+          "materialTitle": "[PoE 2 1.0] I can't believe this class is real... // Bow Master-At-Arms Leaguestarter Guide"
         },
         {
           "author": "jaytx",
@@ -23575,7 +24285,8 @@
           "stage": "acts",
           "fromAct1": false,
           "patch": "1.0",
-          "date": "2026-12-10"
+          "date": "2026-12-10",
+          "materialTitle": "JayTX Builds"
         },
         {
           "author": "jaytx",
@@ -23585,7 +24296,8 @@
           "stage": "acts",
           "fromAct1": true,
           "patch": "1.0",
-          "date": "2026-12-10"
+          "date": "2026-12-10",
+          "materialTitle": "JayTX Builds"
         },
         {
           "author": "jaytx",
@@ -23622,7 +24334,8 @@
           "url": "https://www.youtube.com/watch?v=RfcCW5e7LGQ",
           "stage": "unknown",
           "fromAct1": false,
-          "patch": "1.0"
+          "patch": "1.0",
+          "materialTitle": "GGG Just Made Rapid Shot Great Again | Path of Exile 2"
         }
       ]
     },
@@ -23646,7 +24359,8 @@
           "url": "https://www.youtube.com/watch?v=Jdo9js8IasQ",
           "stage": "unknown",
           "fromAct1": false,
-          "patch": "1.0"
+          "patch": "1.0",
+          "materialTitle": "PoE 2 1.0 - Best League Starter After the Patch Notes"
         }
       ]
     },
@@ -23670,7 +24384,8 @@
           "stage": "unknown",
           "fromAct1": false,
           "patch": "1.0",
-          "scope": "Прогноз после патчноутов по десяти стартерам 0.5.5"
+          "scope": "Прогноз после патчноутов по десяти стартерам 0.5.5",
+          "materialTitle": "PoE 2 1.0 League Starters: Top 10 After the Patch Notes"
         }
       ]
     },
@@ -23695,7 +24410,8 @@
           "fromAct1": false,
           "patch": "1.0",
           "scope": "Прогноз после патчноутов по десяти стартерам 0.5.5",
-          "stance": "caution"
+          "stance": "caution",
+          "materialTitle": "PoE 2 1.0 League Starters: Top 10 After the Patch Notes"
         }
       ],
       "archetype": "twister",
@@ -23721,7 +24437,8 @@
           "stage": "unknown",
           "fromAct1": false,
           "patch": "1.0",
-          "scope": "Прогноз после патчноутов по десяти стартерам 0.5.5"
+          "scope": "Прогноз после патчноутов по десяти стартерам 0.5.5",
+          "materialTitle": "PoE 2 1.0 League Starters: Top 10 After the Patch Notes"
         }
       ]
     },
@@ -23745,7 +24462,8 @@
           "stage": "unknown",
           "fromAct1": false,
           "patch": "1.0",
-          "scope": "Прогноз после патчноутов по десяти стартерам 0.5.5"
+          "scope": "Прогноз после патчноутов по десяти стартерам 0.5.5",
+          "materialTitle": "PoE 2 1.0 League Starters: Top 10 After the Patch Notes"
         }
       ]
     },
@@ -23770,7 +24488,8 @@
           "fromAct1": false,
           "patch": "1.0",
           "scope": "Прогноз после патчноутов по десяти стартерам 0.5.5",
-          "stance": "caution"
+          "stance": "caution",
+          "materialTitle": "PoE 2 1.0 League Starters: Top 10 After the Patch Notes"
         }
       ],
       "archetype": "twister",
@@ -23796,7 +24515,8 @@
           "stage": "acts",
           "fromAct1": false,
           "patch": "1.0",
-          "date": "2026-12-08"
+          "date": "2026-12-08",
+          "materialTitle": "[PoE2 1.0] 아직까지 베일에 쌓인 직업, 마스터앳암즈 대응 듀얼리스트 석궁 스타터가이드"
         },
         {
           "author": "germansuplex",
@@ -23806,7 +24526,8 @@
           "stage": "acts",
           "fromAct1": true,
           "patch": "1.0",
-          "date": "2026-12-10"
+          "date": "2026-12-10",
+          "materialTitle": "[PoE2 1.0] 액트가이드와 듀얼리스트(마스터앳암즈 대비) 석궁 스타터가이드까지 하나로 해결!"
         }
       ]
     },
@@ -23835,7 +24556,8 @@
           "stage": "acts",
           "fromAct1": false,
           "patch": "1.0",
-          "date": "2026-12-08"
+          "date": "2026-12-08",
+          "materialTitle": "1.0 League Starter - Knight BLEED into Falling Thunder - Path of Exile 2"
         },
         {
           "author": "parkr",
@@ -23845,7 +24567,8 @@
           "stage": "acts",
           "fromAct1": false,
           "patch": "1.0",
-          "date": "2026-12-08"
+          "date": "2026-12-08",
+          "materialTitle": "1.0 League Starter - Knight BLEED into Falling Thunder - Path of Exile 2"
         },
         {
           "author": "parkr",
@@ -23855,7 +24578,8 @@
           "stage": "maps",
           "fromAct1": false,
           "patch": "1.0",
-          "date": "2026-12-08"
+          "date": "2026-12-08",
+          "materialTitle": "1.0 League Starter - Knight BLEED into Falling Thunder - Path of Exile 2"
         }
       ]
     },
@@ -23879,7 +24603,8 @@
           "stage": "unknown",
           "fromAct1": false,
           "patch": "1.0",
-          "date": "2026-12-07"
+          "date": "2026-12-07",
+          "materialTitle": "[POE2 1.0] Impale Trap. Theory-Crafting My Starter Build"
         }
       ],
       "archetype": "shrapnel-impale",
@@ -23908,7 +24633,8 @@
           "text": "Разбирает порядок восхождения и мастерство Determination для личного Cyclone + Worldcutter.",
           "date": "2026-12-11",
           "patch": "1.0",
-          "author": "ronarray"
+          "author": "ronarray",
+          "materialTitle": "[PoE 2] My 1.0 STARTER! - Cyclone Master at Arms Duelist Build for Path of Exile 2"
         },
         {
           "kind": "opinion",
@@ -23928,7 +24654,8 @@
           "patch": "1.0",
           "stage": "acts",
           "date": "2026-12-10",
-          "fromAct1": false
+          "fromAct1": false,
+          "materialTitle": "Tym Duelistą ZACZYNAM PoE 2 1.0 - Cyclone Starter na ligę Conquerors of Wraeclast"
         },
         {
           "author": "kondyss",
@@ -23938,7 +24665,8 @@
           "patch": "1.0",
           "stage": "acts",
           "date": "2026-12-10",
-          "fromAct1": true
+          "fromAct1": true,
+          "materialTitle": "Tym Duelistą ZACZYNAM PoE 2 1.0 - Cyclone Starter na ligę Conquerors of Wraeclast"
         },
         {
           "author": "kondyss",
@@ -23948,7 +24676,8 @@
           "patch": "1.0",
           "stage": "acts",
           "date": "2026-12-10",
-          "fromAct1": false
+          "fromAct1": false,
+          "materialTitle": "Tym Duelistą ZACZYNAM PoE 2 1.0 - Cyclone Starter na ligę Conquerors of Wraeclast"
         }
       ],
       "archetype": "cyclone-worldcutter",
@@ -23975,7 +24704,8 @@
           "patch": "1.0",
           "stage": "acts",
           "date": "2026-12-09",
-          "fromAct1": false
+          "fromAct1": false,
+          "materialTitle": "Lightning Spear Amazon - League Start Guide - POE2 1.0"
         },
         {
           "author": "crouchingtuna",
@@ -23985,7 +24715,8 @@
           "patch": "1.0",
           "stage": "unknown",
           "date": "2026-12-09",
-          "fromAct1": false
+          "fromAct1": false,
+          "materialTitle": "Lightning Spear Amazon - League Start Guide - POE2 1.0"
         },
         {
           "author": "crouchingtuna",
@@ -24023,7 +24754,8 @@
           "patch": "1.0",
           "stage": "acts",
           "date": "2026-12-10",
-          "fromAct1": false
+          "fromAct1": false,
+          "materialTitle": "My PoE 2 League Start: Radiant Grief Charm Maxing Ritualist"
         },
         {
           "author": "kalltorak",
@@ -24033,7 +24765,8 @@
           "patch": "1.0",
           "stage": "acts",
           "date": "2026-12-10",
-          "fromAct1": false
+          "fromAct1": false,
+          "materialTitle": "[1.0] Radiant Grief Ritualist - Leveling & End Game - PoE 2 Huntress Build Guide"
         },
         {
           "author": "kalltorak",
@@ -24044,7 +24777,8 @@
           "stage": "acts",
           "date": "2026-12-10",
           "fromAct1": false,
-          "stance": "caution"
+          "stance": "caution",
+          "materialTitle": "My PoE 2 League Start: Radiant Grief Charm Maxing Ritualist"
         }
       ]
     },
@@ -24071,7 +24805,8 @@
           "text": "CaptainLance подтвердил Viper Strike в начале, затем Blade of Night для зачистки и переход на Shadow Assault примерно с пятого уровня.",
           "date": "2026-12-10",
           "patch": "1.0",
-          "author": "captainlance9"
+          "author": "captainlance9",
+          "materialTitle": "Chaos Shade Dagger 1.0 Leaguestart ~ Everything You Need to Know"
         },
         {
           "author": "captainlance9",
@@ -24081,7 +24816,8 @@
           "stage": "acts",
           "fromAct1": false,
           "patch": "1.0",
-          "date": "2026-12-08"
+          "date": "2026-12-08",
+          "materialTitle": "Chayula Chaos Dagger Master of Shades ~ My Leaguestarter Build"
         },
         {
           "author": "captainlance9",
@@ -24091,7 +24827,8 @@
           "stage": "acts",
           "fromAct1": true,
           "patch": "1.0",
-          "date": "2026-12-10"
+          "date": "2026-12-10",
+          "materialTitle": "Chaos Shade Dagger 1.0 Leaguestart ~ Everything You Need to Know"
         },
         {
           "author": "captainlance9",
@@ -24101,7 +24838,8 @@
           "stage": "maps",
           "fromAct1": false,
           "patch": "1.0",
-          "date": "2026-12-10"
+          "date": "2026-12-10",
+          "materialTitle": "[1.0] Chayula Chaos Dagger Master of Shades - PoE 2 Monk Build Guide"
         }
       ]
     },
@@ -24129,7 +24867,8 @@
           "stage": "acts",
           "fromAct1": false,
           "patch": "1.0",
-          "date": "2026-12-10"
+          "date": "2026-12-10",
+          "materialTitle": "My League Starter Plans for 1.0 Launch - ED Contagion Infernalist"
         },
         {
           "author": "deadr4bb1t",
@@ -24140,7 +24879,8 @@
           "fromAct1": false,
           "patch": "1.0",
           "date": "2026-12-10",
-          "stance": "caution"
+          "stance": "caution",
+          "materialTitle": "My League Starter Plans for 1.0 Launch - ED Contagion Infernalist"
         }
       ],
       "archetype": "ed-contagion",
@@ -24170,7 +24910,8 @@
           "stage": "acts",
           "fromAct1": false,
           "patch": "1.0",
-          "date": "2026-12-10"
+          "date": "2026-12-10",
+          "materialTitle": "Infernalist Arc-mage plan for 1.0"
         },
         {
           "author": "connerconverse",
@@ -24180,7 +24921,8 @@
           "stage": "maps",
           "fromAct1": false,
           "patch": "1.0",
-          "date": "2026-12-10"
+          "date": "2026-12-10",
+          "materialTitle": "Infernalist Arc-mage plan for 1.0"
         },
         {
           "author": "connerconverse",
@@ -24190,7 +24932,8 @@
           "stage": "bosses",
           "fromAct1": false,
           "patch": "1.0",
-          "date": "2026-12-10"
+          "date": "2026-12-10",
+          "materialTitle": "Infernalist Arc-mage plan for 1.0"
         }
       ]
     },
@@ -24216,7 +24959,8 @@
           "stage": "acts",
           "fromAct1": false,
           "patch": "1.0",
-          "date": "2026-12-10"
+          "date": "2026-12-10",
+          "materialTitle": "Why I'm Picking Master at Arms over Knight for Cyclone (PoE 1.0)"
         },
         {
           "author": "cyclondefinitiv",
@@ -24226,7 +24970,8 @@
           "stage": "acts",
           "fromAct1": true,
           "patch": "1.0",
-          "date": "2026-12-10"
+          "date": "2026-12-10",
+          "materialTitle": "The 3 Best Ways to Level Duelist at League Start in 1.0"
         },
         {
           "author": "cyclondefinitiv",
@@ -24237,7 +24982,8 @@
           "fromAct1": false,
           "patch": "1.0",
           "date": "2026-12-10",
-          "stance": "caution"
+          "stance": "caution",
+          "materialTitle": "The 3 Best Ways to Level Duelist at League Start in 1.0"
         },
         {
           "author": "cyclondefinitiv",
@@ -24259,7 +25005,8 @@
           "stage": "unknown",
           "fromAct1": false,
           "patch": "1.0",
-          "date": "2026-12-10"
+          "date": "2026-12-10",
+          "materialTitle": "[1.0] Cyclon's Definitiv Guide to Cyclone - PoE 2 Duelist Build Guide"
         },
         {
           "author": "kingkongor",
@@ -24269,7 +25016,8 @@
           "stage": "acts",
           "fromAct1": false,
           "patch": "1.0",
-          "date": "2026-12-10"
+          "date": "2026-12-10",
+          "materialTitle": "KingKongor on X: \"Cyclone master of arms tomorrow! 24hours to go!\" / X"
         },
         {
           "author": "kingkongor",
@@ -24279,7 +25027,8 @@
           "stage": "acts",
           "fromAct1": false,
           "patch": "1.0",
-          "date": "2026-12-10"
+          "date": "2026-12-10",
+          "materialTitle": "1.0 One Shotter - Titan & Gemling Stampede Supercharger"
         },
         {
           "author": "kingkongor",
@@ -24320,7 +25069,8 @@
           "text": "Предрелизная теория Infernal Step через Oro’s Sacrifice. Автор планирует проверить связку после получения оружия.",
           "date": "2026-12-11",
           "patch": "1.0",
-          "author": "ulfhednar"
+          "author": "ulfhednar",
+          "materialTitle": "Infernal Step Duelist Is INSANE 🔥 Oro's Sacrifice Endgame Plan (PoE 2 1.0)"
         },
         {
           "author": "magefist",
@@ -24330,7 +25080,8 @@
           "stage": "acts",
           "fromAct1": false,
           "patch": "1.0",
-          "date": "2026-12-10"
+          "date": "2026-12-10",
+          "materialTitle": "OUR ORO'S SACRIFICE STARTER BUILD | PATH OF EXILE 2 1.0 | KNIGHT | MASTER AT ARMS | DEADEYE?"
         },
         {
           "author": "magefist",
@@ -24340,7 +25091,8 @@
           "stage": "unknown",
           "fromAct1": false,
           "patch": "1.0",
-          "date": "2026-12-10"
+          "date": "2026-12-10",
+          "materialTitle": "OUR ORO'S SACRIFICE STARTER BUILD | PATH OF EXILE 2 1.0 | KNIGHT | MASTER AT ARMS | DEADEYE?"
         },
         {
           "author": "magefist",
@@ -24351,7 +25103,8 @@
           "fromAct1": false,
           "patch": "1.0",
           "date": "2026-12-10",
-          "stance": "caution"
+          "stance": "caution",
+          "materialTitle": "OUR ORO'S SACRIFICE STARTER BUILD | PATH OF EXILE 2 1.0 | KNIGHT | MASTER AT ARMS | DEADEYE?"
         }
       ]
     },
@@ -24375,7 +25128,8 @@
           "stage": "unknown",
           "fromAct1": false,
           "patch": "1.0",
-          "date": "2026-11-23"
+          "date": "2026-11-23",
+          "materialTitle": "【PoE2 1.0】デュエリストとシャドウを先行プレイ！サイクロンは弱すぎる？ジョナサンに低予算のおすすめクラスも聞いてきた"
         }
       ],
       "archetype": "cyclone-only",
@@ -24402,7 +25156,8 @@
           "text": "В акте I есть Perforate и Rending Dash, но основной поздний маршрут этого автора — Bleed Cyclone.",
           "date": "2026-12-11",
           "patch": "1.0",
-          "author": "lowepe"
+          "author": "lowepe",
+          "materialTitle": "[1.0] Bleed Cyclone Duelist Starter Build | Leveling & Endgame (GERMAN) - PoE 2 Duelist Build Guide"
         },
         {
           "kind": "start",
@@ -24412,7 +25167,8 @@
           "text": "Личный маршрут для Master at Arms с Cyclone для зачистки и Perforate + Rending Dash по боссам. Ранний маршрут с 3:20.",
           "date": "2026-12-11",
           "patch": "1.0",
-          "author": "p4wnyhof"
+          "author": "p4wnyhof",
+          "materialTitle": "My 2 Button Master at Arms Duelist League Starter - PoE 2 1.0"
         },
         {
           "author": "p4wnyhof",
@@ -24422,7 +25178,8 @@
           "stage": "acts",
           "fromAct1": false,
           "patch": "1.0",
-          "date": "2026-12-10"
+          "date": "2026-12-10",
+          "materialTitle": "Knight or Master at Arms? Building My PoE 2 Duelist Starter Live"
         },
         {
           "author": "p4wnyhof",
@@ -24432,7 +25189,8 @@
           "stage": "acts",
           "fromAct1": false,
           "patch": "1.0",
-          "date": "2026-12-10"
+          "date": "2026-12-10",
+          "materialTitle": "Knight or Master at Arms? Building My PoE 2 Duelist Starter Live"
         }
       ],
       "archetype": "duelist-bleed",
@@ -24459,7 +25217,8 @@
           "date": "2026-12-11",
           "patch": "1.0",
           "text": "Повторно подтвердил порядок восхождений. Перейдёт на Master at Arms после накопления валюты.",
-          "author": "gamerbinu"
+          "author": "gamerbinu",
+          "materialTitle": "그야말로 개사기 전직, 마스터 앳 암즈 과연 어떻길래... + 나이트로 스타트 하는 이유는? [패스 오브 엑자일 2]"
         },
         {
           "author": "gamerbinu",
@@ -24469,7 +25228,8 @@
           "stage": "acts",
           "fromAct1": false,
           "patch": "1.0",
-          "date": "2026-12-10"
+          "date": "2026-12-10",
+          "materialTitle": "마스터앳암즈 전직 패시브 보고 최종 전직 고르기 나이트 VS 마앳암 선택존 [패스 오브 엑자일 2]"
         },
         {
           "author": "gamerbinu",
@@ -24479,7 +25239,8 @@
           "stage": "acts",
           "fromAct1": true,
           "patch": "1.0",
-          "date": "2026-12-10"
+          "date": "2026-12-10",
+          "materialTitle": "듀얼리스트 출혈/회오리바람 스타팅 가이드! 검 관련 기본 기제와 스킬 세팅까지, 1.0이 열리면 보면서 따라해보세요! [패스 오브 엑자일 2]"
         }
       ],
       "archetype": "duelist-bleed",
@@ -24504,7 +25265,8 @@
           "date": "2026-12-10",
           "patch": "1.0",
           "text": "В названии видео о личном старте повторно подтвердил Tactician.",
-          "author": "daegiligyeoran"
+          "author": "daegiligyeoran",
+          "materialTitle": "드디어 POE2 1.0 정식출시! 저의 첫 시작은 택티션입니다 [POE2 1.0]"
         },
         {
           "author": "daegiligyeoran",
@@ -24514,7 +25276,8 @@
           "stage": "unknown",
           "fromAct1": false,
           "patch": "1.0",
-          "date": "2026-12-09"
+          "date": "2026-12-09",
+          "materialTitle": "[PoE2] 택티션 와류돌개+토템 으로 결정했습니다 !! 많은 관심 부탁 드립니다."
         }
       ]
     },
@@ -24545,7 +25308,8 @@
           "text": "Alohaa показал свою прокачку от первого акта. В следующем ролике от 11 декабря убрал Crit вплоть до красных карт, сохранил Oil Barrage для боссов.",
           "date": "2026-12-10",
           "patch": "1.0",
-          "author": "alohaa"
+          "author": "alohaa",
+          "materialTitle": "Taking YOU through the Early Levels of my Leaguestarter | Super Beginner Friendly PoE2"
         },
         {
           "author": "alohaa",
@@ -24555,7 +25319,8 @@
           "stage": "acts",
           "fromAct1": false,
           "patch": "1.0",
-          "date": "2026-12-09"
+          "date": "2026-12-09",
+          "materialTitle": "My 1.0 Martial Artist Wyvern League Starter – Insane Damage on a Budget! | Path of Exile 2"
         },
         {
           "author": "alohaa",
@@ -24564,7 +25329,8 @@
           "url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vQfCihh91I89T11Fb-50t-9TuBKmb8-nFZVKYnlSsMKju_gxVszEBRwgA0sk2he3MY2uVFIEKW_HdfC/pubhtml#gid=746013617",
           "stage": "acts",
           "fromAct1": true,
-          "patch": "1.0"
+          "patch": "1.0",
+          "materialTitle": "1.0 Martial Artist Wyvern · Прокачка"
         },
         {
           "author": "alohaa",
@@ -24573,7 +25339,8 @@
           "url": "https://mobalytics.gg/poe-2/profile/alohaatft-t1d6tx/builds/26b2ef19-9c8e-4167-9021-20974619f8a7",
           "stage": "acts",
           "fromAct1": true,
-          "patch": "1.0"
+          "patch": "1.0",
+          "materialTitle": "Martial Artist Wyvern · Rend и Oil Barrage 1.0"
         },
         {
           "author": "alohaa",
@@ -24583,7 +25350,8 @@
           "stage": "maps",
           "fromAct1": false,
           "patch": "1.0",
-          "stance": "caution"
+          "stance": "caution",
+          "materialTitle": "1.0 Martial Artist Wyvern · Обзор"
         },
         {
           "author": "alohaa",
@@ -24605,7 +25373,8 @@
           "stage": "acts",
           "fromAct1": false,
           "patch": "0.5",
-          "date": "2026-12-05"
+          "date": "2026-12-05",
+          "materialTitle": "Martial Artist Wyvern Act 1-4 with Commentary 3:35 | Path of Exile 2"
         },
         {
           "author": "alohaa",
@@ -24615,7 +25384,8 @@
           "stage": "bosses",
           "fromAct1": false,
           "patch": "0.5",
-          "date": "2026-12-07"
+          "date": "2026-12-07",
+          "materialTitle": "Level 1 to Arbiter of Ash 7:15 Martial Artist Wyvern | Path of Exile 2"
         }
       ]
     },
@@ -24641,7 +25411,8 @@
           "text": "После публикации дерева 1.0 обновил маршрут для Assassin с кинжалами с первого по шестой акт.",
           "date": "2026-12-11",
           "patch": "1.0",
-          "author": "guythatdies"
+          "author": "guythatdies",
+          "materialTitle": "Impale. Is. O. P. | Passive Tree Plan"
         },
         {
           "author": "guythatdies",
@@ -24651,7 +25422,8 @@
           "stage": "acts",
           "fromAct1": false,
           "patch": "1.0",
-          "date": "2026-12-10"
+          "date": "2026-12-10",
+          "materialTitle": "Assassin. Dagger. Here's How and Why"
         },
         {
           "author": "guythatdies",
@@ -24661,7 +25433,8 @@
           "stage": "acts",
           "fromAct1": true,
           "patch": "1.0",
-          "date": "2026-12-10"
+          "date": "2026-12-10",
+          "materialTitle": "[1.0] The ULTIMATE Shadow Leveling Build - PoE 2 Shadow Build Guide"
         }
       ]
     },
@@ -24687,7 +25460,8 @@
           "text": "Начинает в HCSSF с Infiltrator с ловушками. Для кампании называет Freezing Trap, позже Cluster Trap. После Атласа планирует Assassin.",
           "date": "2026-12-11",
           "patch": "1.0",
-          "author": "wudijo"
+          "author": "wudijo",
+          "materialTitle": "The PoE2 Launch is my Biggest Project yet..."
         },
         {
           "kind": "opinion",
@@ -24707,7 +25481,8 @@
           "stage": "acts",
           "fromAct1": false,
           "patch": "1.0",
-          "date": "2026-12-10"
+          "date": "2026-12-10",
+          "materialTitle": "My 1.0 League Start Plan: Shadow Traps - Path of Exile 2"
         },
         {
           "author": "imexile",
@@ -24717,7 +25492,8 @@
           "stage": "acts",
           "fromAct1": true,
           "patch": "1.0",
-          "date": "2026-12-10"
+          "date": "2026-12-10",
+          "materialTitle": "Freezing Trap + Cluster Trap · На старте сочетать Shrapnel Trap с Viper Strike. Со второго акта imexile планирует полностью перейти на ловушки. Связка на картах — Cluster Trap и Freezing Trap."
         }
       ]
     },
@@ -24743,7 +25519,8 @@
           "stage": "acts",
           "fromAct1": false,
           "patch": "1.0",
-          "date": "2026-12-10"
+          "date": "2026-12-10",
+          "materialTitle": "Infinite Eclipse Cobra Lash League Start Guide! // Path of Exile 2 Acoylte of Chayula Guide"
         },
         {
           "author": "moxsy",
@@ -24753,7 +25530,8 @@
           "stage": "acts",
           "fromAct1": false,
           "patch": "1.0",
-          "date": "2026-12-10"
+          "date": "2026-12-10",
+          "materialTitle": "Moxsy's Infinite Eclipse Cobra Lash Chayula Planner for Path of Exile 2"
         }
       ]
     },
@@ -24779,7 +25557,8 @@
           "stage": "acts",
           "fromAct1": false,
           "patch": "1.0",
-          "date": "2026-12-09"
+          "date": "2026-12-09",
+          "materialTitle": "POE2 - Phys Dagger Assassin | My 1.0 Starting Build"
         },
         {
           "author": "pohx",
@@ -24789,7 +25568,8 @@
           "stage": "acts",
           "fromAct1": false,
           "patch": "1.0",
-          "date": "2026-12-09"
+          "date": "2026-12-09",
+          "materialTitle": "POE2 - Phys Dagger Assassin | My 1.0 Starting Build"
         }
       ]
     },
@@ -24815,7 +25595,8 @@
           "stage": "acts",
           "fromAct1": false,
           "patch": "1.0",
-          "date": "2026-12-10"
+          "date": "2026-12-10",
+          "materialTitle": "THIS IS MY POE2 FULL RELEASE LEAGUE STARTER (ROUGH OUTLINE)"
         }
       ]
     },
@@ -24841,7 +25622,8 @@
           "stage": "acts",
           "fromAct1": false,
           "patch": "1.0",
-          "date": "2026-12-09"
+          "date": "2026-12-09",
+          "materialTitle": "PoE 2 - Everyone Is Sleeping on Assassin League Start Builds"
         },
         {
           "author": "lolcohol",
@@ -24851,7 +25633,8 @@
           "stage": "acts",
           "fromAct1": false,
           "patch": "1.0",
-          "date": "2026-12-09"
+          "date": "2026-12-09",
+          "materialTitle": "[WIP] Lolcohol Shadow League Starter - PoE 2 Shadow Build Guide"
         }
       ]
     },
@@ -24878,7 +25661,8 @@
           "stage": "acts",
           "fromAct1": false,
           "patch": "1.0",
-          "date": "2026-12-10"
+          "date": "2026-12-10",
+          "materialTitle": "Totem Changes in PoE 2 1.0, What Skills to Use Now, How to Sustain the Cost?"
         },
         {
           "author": "tatiantel2",
@@ -24888,7 +25672,8 @@
           "stage": "acts",
           "fromAct1": false,
           "patch": "1.0",
-          "date": "2026-12-10"
+          "date": "2026-12-10",
+          "materialTitle": "Totem Changes in PoE 2 1.0, What Skills to Use Now, How to Sustain the Cost?"
         }
       ]
     },
@@ -24913,7 +25698,8 @@
           "text": "Показывает прокачку Shadow с первых уровней. На 7:41 подтверждает Infiltrator и Stolen Sight, с 10:17 разбирает дерево по актам.",
           "date": "2026-12-11",
           "patch": "1.0",
-          "author": "peuget2"
+          "author": "peuget2",
+          "materialTitle": "Shadow LEVELING Build Guide and SKILL TREE - League Starter Guide for Path of Exile 2 1.0"
         },
         {
           "author": "peuget2",
@@ -24923,7 +25709,8 @@
           "stage": "acts",
           "fromAct1": false,
           "patch": "1.0",
-          "date": "2026-12-09"
+          "date": "2026-12-09",
+          "materialTitle": "Daggers are Broken! Shadow League Starter Build Guide for Path of Exile 2 1.0"
         },
         {
           "author": "peuget2",
@@ -24933,7 +25720,8 @@
           "stage": "acts",
           "fromAct1": false,
           "patch": "1.0",
-          "date": "2026-12-09"
+          "date": "2026-12-09",
+          "materialTitle": "[1.0] Blade of Night Infiltrator - League Start to Endgame - PoE 2 Shadow Build Guide"
         }
       ]
     },
@@ -24958,7 +25746,8 @@
           "stage": "acts",
           "fromAct1": false,
           "patch": "1.0",
-          "date": "2026-12-09"
+          "date": "2026-12-09",
+          "materialTitle": "Shadow Trap Leveling Guide 1.0 - Path of Exile 2"
         },
         {
           "author": "redviles",
@@ -24968,7 +25757,8 @@
           "stage": "acts",
           "fromAct1": true,
           "patch": "1.0",
-          "date": "2026-12-09"
+          "date": "2026-12-09",
+          "materialTitle": "Infiltrator · Freezing Trap и Concussive Trap до карт"
         }
       ]
     },
@@ -24994,7 +25784,8 @@
           "date": "2026-12-11",
           "patch": "1.0",
           "text": "Показывает прокачку с первых уровней до перехода на Null Trap.",
-          "author": "xthefarmerx"
+          "author": "xthefarmerx",
+          "materialTitle": "My Chayula Trap League Start Plan For 1.0 | Path of Exile 2"
         },
         {
           "kind": "start",
@@ -25004,7 +25795,8 @@
           "date": "2026-12-11",
           "patch": "1.0",
           "text": "Личный маршрут с первого акта до Null Trap и Cluster Trap.",
-          "author": "xthefarmerx"
+          "author": "xthefarmerx",
+          "materialTitle": "My Chayula Trap League Start Plan For 1.0 | Path of Exile 2"
         },
         {
           "kind": "start",
@@ -25014,7 +25806,8 @@
           "date": "2026-12-11",
           "patch": "1.0",
           "text": "Сменил Infiltrator на Acolyte of Chayula. Рассчитывает зачищать зоны с Null Trap уже в первый день.",
-          "author": "imexile"
+          "author": "imexile",
+          "materialTitle": "Swapping to Chayula Trapper - Path of Exile 2"
         },
         {
           "kind": "guide",
@@ -25024,7 +25817,8 @@
           "date": "2026-12-10",
           "patch": "1.0",
           "text": "Показывает прокачку с первых уровней до перехода на Null Trap.",
-          "author": "jungroan"
+          "author": "jungroan",
+          "materialTitle": "Chaos Null Trap Chayula - League Starter Build [Path of Exile 2 - 1.0]"
         },
         {
           "kind": "start",
@@ -25034,7 +25828,8 @@
           "text": "Объявил старт на Monk → Acolyte of Chayula. В видео есть маршрут с первого уровня.",
           "date": "2026-12-10",
           "patch": "1.0",
-          "author": "jungroan"
+          "author": "jungroan",
+          "materialTitle": "Chaos Null Trap Chayula - League Starter Build [Path of Exile 2 - 1.0]"
         }
       ]
     },
@@ -25059,7 +25854,8 @@
           "date": "2026-12-11",
           "patch": "1.0",
           "text": "Выбор сделан зрителями. Квесты нужно проходить в группе на HC. Подробного маршрута прокачки пока нет.",
-          "author": "ckaiba9"
+          "author": "ckaiba9",
+          "materialTitle": "Итоги аукциона и условия старта"
         }
       ]
     },
@@ -25083,7 +25879,8 @@
           "date": "2026-12-11",
           "patch": "1.0",
           "text": "Основной вариант — прокачка мечом. Резервный путь — арбалет с Permafrost Bolts и Fragmentation Rounds.",
-          "author": "mas0ny11"
+          "author": "mas0ny11",
+          "materialTitle": "[POE2 1.0] Rage-Stacking Master At Arms Leaguestart Guide for Path of Exile 2 Patch 1.0"
         }
       ]
     },
@@ -25109,7 +25906,8 @@
           "date": "2026-12-11",
           "patch": "1.0",
           "text": "Начать с булав, на 21-м уровне добавить Shield Wall. Автор планирует набирать Armour на щите.",
-          "author": "carnariusv2"
+          "author": "carnariusv2",
+          "materialTitle": "[PoE 2 1.0] The Behemoth - This League Starter Is Going To Destroy Everything"
         }
       ]
     },
@@ -25134,7 +25932,8 @@
           "date": "2026-12-11",
           "patch": "1.0",
           "text": "Планирует накапливать Impale через Whirling Blades и извлекать его с помощью Malachai’s Extraction. Полная прокачка пока не подтверждена.",
-          "author": "nugiyen"
+          "author": "nugiyen",
+          "materialTitle": "Path of Exile 2 1.0 League Starter: Impale Extraction Infiltrator Build"
         }
       ]
     },
@@ -25159,7 +25958,8 @@
           "date": "2026-12-11",
           "patch": "1.0",
           "text": "Для Master at Arms рассматривает сочетание булав с талисманом. Мечи оставляет запасным вариантом.",
-          "author": "talkativetri"
+          "author": "talkativetri",
+          "materialTitle": "PoE2 Just Revealed SICK 1.0 News (EPIC)"
         }
       ]
     },
@@ -25185,7 +25985,8 @@
           "date": "2026-12-11",
           "patch": "1.0",
           "text": "Планер прокачки из описания ролика.",
-          "author": "exmagistr"
+          "author": "exmagistr",
+          "materialTitle": "Infiltrator · от кинжалов к Cluster Trap"
         },
         {
           "kind": "start",
@@ -25195,7 +25996,8 @@
           "date": "2026-12-11",
           "patch": "1.0",
           "text": "Сначала кинжалы для Shroud и талисман для формы волка. Переход на ловушки между 31-м уровнем и картами, при необходимости раньше.",
-          "author": "exmagistr"
+          "author": "exmagistr",
+          "materialTitle": "НА ЧЁМ Я СТАРТУЮ В POE 2 1.0? | Планы на релиз и альтернативные билды"
         }
       ]
     },
@@ -25220,11 +26022,717 @@
           "date": "2026-12-11",
           "patch": "1.0",
           "text": "В обновлённом планере выбрал Bleed Cyclone и Master at Arms.",
-          "author": "lowepe"
+          "author": "lowepe",
+          "materialTitle": "[1.0] Bleed Cyclone Duelist Starter Build | Leveling & Endgame (GERMAN) - PoE 2 Duelist Build Guide"
         }
       ],
       "archetype": "duelist-bleed",
       "archetypeTitle": "Кровотечение на Дуэлисте"
     }
-  ]
+  ],
+  "videoStats": {
+    "video:-Ms_-07czLY": {
+      "views": 15664,
+      "likes": 80,
+      "time": 1796766448,
+      "duration": 13261
+    },
+    "video:-Zcoqb4Li0o": {
+      "views": 43966,
+      "likes": 656,
+      "time": 1795630062,
+      "duration": 1229
+    },
+    "video:08EkW9JsQ5w": {
+      "views": 75083,
+      "likes": 1298,
+      "time": 1796719947,
+      "duration": 1199
+    },
+    "video:0hqrLZGRTr8": {
+      "views": 77033,
+      "likes": 494,
+      "time": 1796908945,
+      "duration": 506
+    },
+    "video:1XdwMlZuJZY": {
+      "views": 28763,
+      "likes": 49,
+      "time": 1796912645,
+      "duration": 9392
+    },
+    "video:1rPdjhTEvkA": {
+      "views": 7849,
+      "likes": 211,
+      "time": 1796970847,
+      "duration": 955
+    },
+    "video:2urg7XT3Lsc": {
+      "views": 24888,
+      "likes": 366,
+      "time": 1796929685,
+      "duration": 981
+    },
+    "video:31E6j1S2s0c": {
+      "views": 11027,
+      "likes": 131,
+      "time": 1796938739,
+      "duration": 619
+    },
+    "video:3riGThokCGk": {
+      "views": 6099,
+      "likes": 99,
+      "time": 1796898629,
+      "duration": 692
+    },
+    "video:4sRaR9XNGqc": {
+      "views": 24868,
+      "likes": 408,
+      "time": 1796970829,
+      "duration": 1689
+    },
+    "video:5-3XikFEpPw": {
+      "views": 5297,
+      "likes": 21,
+      "time": 1796634225,
+      "duration": 1105
+    },
+    "video:7LHjhyjkrNQ": {
+      "views": 47772,
+      "likes": 912,
+      "time": 1796969682,
+      "duration": 933
+    },
+    "video:7RTqrT5_ZPY": {
+      "views": 2766,
+      "likes": 34,
+      "time": 1796964227,
+      "duration": 1248
+    },
+    "video:7yLy-eBAYlY": {
+      "views": 52388,
+      "likes": 840,
+      "time": 1796905892,
+      "duration": 385
+    },
+    "video:8WHruFpQKAs": {
+      "views": 14866,
+      "likes": 70,
+      "time": 1796725835,
+      "duration": 238
+    },
+    "video:8dGMXubPfAo": {
+      "views": 79486,
+      "likes": 650,
+      "time": 1796407357,
+      "duration": 724
+    },
+    "video:8j7DVYFAq_g": {
+      "views": 60606,
+      "likes": 715,
+      "time": 1796037396,
+      "duration": 967
+    },
+    "video:99jS_qMPkX8": {
+      "views": 57072,
+      "likes": 928,
+      "time": 1796891194,
+      "duration": 1008
+    },
+    "video:9xUdElHDzs0": {
+      "views": 5509,
+      "likes": 46,
+      "time": 1796869315,
+      "duration": 483
+    },
+    "video:A5xjL3P0TjQ": {
+      "views": 25701,
+      "likes": 444,
+      "time": 1796849622,
+      "duration": 495
+    },
+    "video:B0ZDPKvdfjo": {
+      "views": 240785,
+      "likes": 2424,
+      "time": 1796840424,
+      "duration": 1342
+    },
+    "video:BzOXX-3sjz0": {
+      "views": 40840,
+      "likes": 342,
+      "time": 1796439604,
+      "duration": 1422
+    },
+    "video:CQiyOw4rl50": {
+      "views": 50297,
+      "likes": 465,
+      "time": 1796909709,
+      "duration": 954
+    },
+    "video:CaReor1ZkJw": {
+      "views": 6288,
+      "likes": 80,
+      "time": 1796937596,
+      "duration": 643
+    },
+    "video:CuZallmmMc8": {
+      "views": 25914,
+      "likes": 244,
+      "time": 1796844609,
+      "duration": 551
+    },
+    "video:Dt4hw6u_BeY": {
+      "views": 31281,
+      "likes": 108,
+      "time": 1796951466,
+      "duration": 1200
+    },
+    "video:EZ46yGnARew": {
+      "views": 55981,
+      "likes": 1008,
+      "time": 1796907605,
+      "duration": 1690
+    },
+    "video:FQxO0dBoyDI": {
+      "views": 5149,
+      "likes": 45,
+      "time": 1796963843,
+      "duration": 506
+    },
+    "video:FaZXiQHC7YQ": {
+      "views": 45738,
+      "likes": 835,
+      "time": 1796735114,
+      "duration": 1319
+    },
+    "video:GxKUuvERpsQ": {
+      "views": 131686,
+      "likes": 1257,
+      "time": 1796665474,
+      "duration": 625
+    },
+    "video:H1bgAWi3qqo": {
+      "views": 35426,
+      "likes": 662,
+      "time": 1796812855,
+      "duration": 868
+    },
+    "video:IuzS1S8qSsY": {
+      "views": 13060,
+      "likes": 125,
+      "time": 1796907402,
+      "duration": 826
+    },
+    "video:JTGX9nYA5jc": {
+      "views": 6269,
+      "likes": 77,
+      "time": 1796839538,
+      "duration": 1132
+    },
+    "video:Jdo9js8IasQ": {
+      "views": 106905,
+      "likes": 369,
+      "time": 1796742136,
+      "duration": 13301
+    },
+    "video:JoxNbl3RWHk": {
+      "views": 173235,
+      "likes": 1921,
+      "time": 1796832914,
+      "duration": 1236
+    },
+    "video:LL9x5SGiI28": {
+      "views": 26741,
+      "likes": 600,
+      "time": 1796973322,
+      "duration": 788
+    },
+    "video:LakCYkCNuKc": {
+      "views": 21063,
+      "likes": 146,
+      "time": 1795430344,
+      "duration": 377
+    },
+    "video:LdZppajzllA": {
+      "views": 139084,
+      "likes": 983,
+      "time": 1796662600,
+      "duration": 1135
+    },
+    "video:LmoQYApEWEk": {
+      "views": 5284,
+      "likes": 45,
+      "time": 1796922347,
+      "duration": 1027
+    },
+    "video:OBQQ1RGUwNs": {
+      "views": 108779,
+      "likes": 1047,
+      "time": 1796875202,
+      "duration": 1158
+    },
+    "video:OPbBgJLh1Bk": {
+      "views": 37209,
+      "likes": 564,
+      "time": 1796863685,
+      "duration": 966
+    },
+    "video:ObpEJ2hMW_Q": {
+      "views": 21096,
+      "likes": 492,
+      "time": 1796968828,
+      "duration": 403
+    },
+    "video:OhLq_prsmn0": {
+      "views": 18678,
+      "likes": 242,
+      "time": 1796381237,
+      "duration": 666
+    },
+    "video:PX8i0bx2jB4": {
+      "views": 9789,
+      "likes": 154,
+      "time": 1796803376,
+      "duration": 825
+    },
+    "video:Pkcoj_zj3dY": {
+      "views": 13959,
+      "likes": 138,
+      "time": 1796828436,
+      "duration": 758
+    },
+    "video:Pm2SvWB4P_E": {
+      "views": 10878,
+      "likes": 58,
+      "time": 1796919114,
+      "duration": 40875
+    },
+    "video:RfcCW5e7LGQ": {
+      "views": 26414,
+      "likes": 324,
+      "time": 1796477278,
+      "duration": 431
+    },
+    "video:RvHbcTUN9lw": {
+      "views": 27355,
+      "likes": 334,
+      "time": 1796885372,
+      "duration": 641
+    },
+    "video:SKiNP3DxpG0": {
+      "views": 15864,
+      "likes": 194,
+      "time": 1796358403,
+      "duration": 1072
+    },
+    "video:SL7TfD2aric": {
+      "views": 2963,
+      "likes": 64,
+      "time": 1796972574,
+      "duration": 179
+    },
+    "video:SPv5GkfT8Oc": {
+      "views": 69207,
+      "likes": 1023,
+      "time": 1796936408,
+      "duration": 676
+    },
+    "video:T1fncddO1uI": {
+      "views": 7971,
+      "likes": 106,
+      "time": 1796962996,
+      "duration": 594
+    },
+    "video:U7XqKnLPqe0": {
+      "views": 9006,
+      "likes": 202,
+      "time": 1796830288,
+      "duration": 860
+    },
+    "video:UJwkrZMG4VM": {
+      "views": 32729,
+      "likes": 366,
+      "time": 1796907603,
+      "duration": 1291
+    },
+    "video:Ujnxr6nRdKA": {
+      "views": 39767,
+      "likes": 492,
+      "time": 1796838789,
+      "duration": 527
+    },
+    "video:V5un5W8EwYI": {
+      "views": 684,
+      "likes": 16,
+      "time": 1796965206,
+      "duration": 208
+    },
+    "video:VucjmdqbJw4": {
+      "views": 4167,
+      "likes": 47,
+      "time": 1796738302,
+      "duration": 4120
+    },
+    "video:WbTXpgfKH9w": {
+      "views": 131903,
+      "likes": 1780,
+      "time": 1796904838,
+      "duration": 493
+    },
+    "video:XDo2RF05vFE": {
+      "views": 7462,
+      "likes": 71,
+      "time": 1796662453,
+      "duration": 26131
+    },
+    "video:XEQRVq0Iz4g": {
+      "views": 27689,
+      "likes": 89,
+      "time": 1796715967,
+      "duration": 420
+    },
+    "video:XUIGGkWFEbI": {
+      "views": 52825,
+      "likes": 1394,
+      "time": 1796973204,
+      "duration": 724
+    },
+    "video:XjyGRfwk4qI": {
+      "views": 6501,
+      "likes": 49,
+      "time": 1796895508,
+      "duration": 2617
+    },
+    "video:YBt6eMNKMfs": {
+      "views": 13078,
+      "likes": 89,
+      "time": 1796498527,
+      "duration": 13017
+    },
+    "video:Yd6764pwHos": {
+      "views": 25836,
+      "likes": 397,
+      "time": 1796829692,
+      "duration": 910
+    },
+    "video:YftMmwmGYfM": {
+      "views": 21582,
+      "likes": 408,
+      "time": 1796921250,
+      "duration": 376
+    },
+    "video:ZgW4aRzgxdU": {
+      "views": 25971,
+      "likes": 633,
+      "time": 1796922018,
+      "duration": 561
+    },
+    "video:ZsjJ2T5FTVY": {
+      "views": 4851,
+      "likes": 25,
+      "time": 1796936692,
+      "duration": 9616
+    },
+    "video:aFig9dp00fM": {
+      "views": 18766,
+      "likes": 754,
+      "time": 1796874371,
+      "duration": 4223
+    },
+    "video:asf2iTfidNc": {
+      "views": 34183,
+      "likes": 448,
+      "time": 1796550262,
+      "duration": 1159
+    },
+    "video:cLHB9WDfkhE": {
+      "views": 29004,
+      "likes": 459,
+      "time": 1796940594,
+      "duration": 1138
+    },
+    "video:cNLK7pp0rLU": {
+      "views": 60260,
+      "likes": 771,
+      "time": 1796920137,
+      "duration": 1621
+    },
+    "video:cy-_lNIS_nQ": {
+      "views": 43801,
+      "likes": 299,
+      "time": 1796626830,
+      "duration": 938
+    },
+    "video:dEnAAZcv0ic": {
+      "views": 3854,
+      "likes": 76,
+      "time": 1796929762,
+      "duration": 1021
+    },
+    "video:eAyUedPTVOA": {
+      "views": 31728,
+      "likes": 530,
+      "time": 1796896233,
+      "duration": 904
+    },
+    "video:eKtXYVlujt4": {
+      "views": 6966,
+      "likes": 68,
+      "time": 1796921149,
+      "duration": 1550
+    },
+    "video:fAqm3YJ6Uzc": {
+      "views": 34272,
+      "likes": 672,
+      "time": 1796874611,
+      "duration": 1041
+    },
+    "video:fBECVNI5Pkc": {
+      "views": 8152,
+      "likes": 62,
+      "time": 1796630424,
+      "duration": 1115
+    },
+    "video:gkT5ucSHA-I": {
+      "views": 7490,
+      "likes": 172,
+      "time": 1796927953,
+      "duration": 932
+    },
+    "video:gp1Mw5Gdass": {
+      "views": 37234,
+      "likes": 457,
+      "time": 1796364036,
+      "duration": 4204
+    },
+    "video:gye4ijj079o": {
+      "views": 35474,
+      "likes": 497,
+      "time": 1796499090,
+      "duration": 1017
+    },
+    "video:iEK-9JL8Pfc": {
+      "views": 61368,
+      "likes": 667,
+      "time": 1796461451,
+      "duration": 3576
+    },
+    "video:ijMdMExko8g": {
+      "views": 58648,
+      "likes": 298,
+      "time": 1796894992,
+      "duration": 803
+    },
+    "video:ioi-Mf0GPaw": {
+      "views": 7065,
+      "likes": 90,
+      "time": 1796916450,
+      "duration": 1112
+    },
+    "video:isK6eCuvIgc": {
+      "views": 80689,
+      "likes": 761,
+      "time": 1796909190,
+      "duration": 835
+    },
+    "video:jcmYoN_eQek": {
+      "views": 4370,
+      "likes": 68,
+      "time": 1796963228,
+      "duration": 687
+    },
+    "video:jjhzZUZCz20": {
+      "views": 86697,
+      "likes": 400,
+      "time": 1796913846,
+      "duration": 13635
+    },
+    "video:kkLMpSXBp1o": {
+      "views": 15111,
+      "likes": 101,
+      "time": 1795880279,
+      "duration": 1711
+    },
+    "video:l79nmTe0rPg": {
+      "views": 9742,
+      "likes": 101,
+      "time": 1796311929,
+      "duration": 1058
+    },
+    "video:lBystGzx2oE": {
+      "views": 4055,
+      "likes": 63,
+      "time": 1796951511,
+      "duration": 950
+    },
+    "video:n9RZZPf3wYY": {
+      "views": 20725,
+      "likes": 395,
+      "time": 1796905136,
+      "duration": 1257
+    },
+    "video:nQH74wKQ8Xo": {
+      "views": 135397,
+      "likes": 1987,
+      "time": 1796839637,
+      "duration": 1002
+    },
+    "video:neYyMIR6rA0": {
+      "views": 8943,
+      "likes": 82,
+      "time": 1796764249,
+      "duration": 1500
+    },
+    "video:o1tv3-ri7GA": {
+      "views": 5972,
+      "likes": 33,
+      "time": 1796791297,
+      "duration": 418
+    },
+    "video:qD9jjOnf6E0": {
+      "views": 13660,
+      "likes": 141,
+      "time": 1796843748,
+      "duration": 805
+    },
+    "video:qoDRJFL-ONI": {
+      "views": 4400,
+      "likes": 19,
+      "time": 1796815830,
+      "duration": 726
+    },
+    "video:qxH1Yp_a9Vw": {
+      "views": 63642,
+      "likes": 936,
+      "time": 1796869356,
+      "duration": 1181
+    },
+    "video:rIZjU9h0OKo": {
+      "views": 70026,
+      "likes": 1303,
+      "time": 1796902199,
+      "duration": 471
+    },
+    "video:ru2JO-jsdEg": {
+      "views": 3216,
+      "likes": 21,
+      "time": 1796965271,
+      "duration": 535
+    },
+    "video:s1OXhIJbkdk": {
+      "views": 17332,
+      "likes": 175,
+      "time": 1796473530,
+      "duration": 698
+    },
+    "video:sEUEJChoBK8": {
+      "views": 101269,
+      "likes": 1411,
+      "time": 1796753180,
+      "duration": 832
+    },
+    "video:tKk8P2W2gsI": {
+      "views": 15581,
+      "likes": 245,
+      "time": 1796949117,
+      "duration": 1264
+    },
+    "video:tvTnTHMBb9E": {
+      "views": 36397,
+      "likes": 366,
+      "time": 1796833758,
+      "duration": 885
+    },
+    "video:txW1jEwESR4": {
+      "views": 8823,
+      "likes": 47,
+      "time": 1796925520,
+      "duration": 578
+    },
+    "video:u9gVjQ7xj5Y": {
+      "views": 10852,
+      "likes": 92,
+      "time": 1796311481,
+      "duration": 1187
+    },
+    "video:uYGGUzalHEc": {
+      "views": 1683,
+      "likes": 36,
+      "time": 1796976004,
+      "duration": 977
+    },
+    "video:uqS1Abd1wcQ": {
+      "views": 6952,
+      "likes": 108,
+      "time": 1796871553,
+      "duration": 1932
+    },
+    "video:vFbZ0P4f7C4": {
+      "views": 65315,
+      "likes": 1187,
+      "time": 1796846904,
+      "duration": 2253
+    },
+    "video:w0JHMAlf96M": {
+      "views": 18869,
+      "likes": 237,
+      "time": 1796931805,
+      "duration": 1160
+    },
+    "video:w8xBd5RnRKQ": {
+      "views": 10961,
+      "likes": 190,
+      "time": 1796901865,
+      "duration": 3534
+    },
+    "video:wNGcViCVK_M": {
+      "views": 10459,
+      "likes": 240,
+      "time": 1796892466,
+      "duration": 1003
+    },
+    "video:yFzYuimgUkM": {
+      "views": 14773,
+      "likes": 138,
+      "time": 1796892410,
+      "duration": 2157
+    },
+    "video:yiwegiykosI": {
+      "views": 14099,
+      "likes": 130,
+      "time": 1796923828,
+      "duration": 1176
+    },
+    "video:yojx8nv6o28": {
+      "views": 67166,
+      "likes": 584,
+      "time": 1796064374,
+      "duration": 984
+    },
+    "video:z4gVkM42IRA": {
+      "views": 53783,
+      "likes": 888,
+      "time": 1796167548,
+      "duration": 715
+    },
+    "video:zPKOss-Kv0Q": {
+      "views": 25760,
+      "likes": 244,
+      "time": 1796423863,
+      "duration": 524
+    },
+    "video:zZhK-kahzY8": {
+      "views": 6312,
+      "likes": 64,
+      "time": 1796485441,
+      "duration": 496
+    },
+    "video:znLgz3neW6Y": {
+      "views": 19595,
+      "likes": 164,
+      "time": 1796749213,
+      "duration": 1226
+    }
+  },
+  "videoStatsAsOf": "2026-12-11"
 }

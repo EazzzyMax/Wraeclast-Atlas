@@ -44,11 +44,15 @@
   function updateTwitch(a) {
     const live = streamStatus.get(a.dataset.login);
     a.classList.toggle('is-live',live === true);
-    a.title = 'Twitch · ' + (live === true ? 'Сейчас в эфире' : live === false ? 'Вне эфира' : 'Статус неизвестен');
+    a.title = (a.dataset.audience || 'Twitch') + ' · ' + (live === true ? 'Сейчас в эфире' : live === false ? 'Вне эфира' : 'Статус неизвестен');
     a.setAttribute('aria-label',a.dataset.login+' · '+a.title);
   }
   function authorLinks({original, handle, id, name}, full = false) {
-    const links = new Map([['YouTube', 'https://www.youtube.com/' + handle]]);
+    const channel = original.sources.find(s => s.kind === 'channel' && /^https:\/\/(www\.)?youtube\.com\/(channel\/|@)/.test(s.url));
+    const bili = original.sources.find(s => s.url.startsWith('https://space.bilibili.com/'));
+    const links = new Map();
+    if (channel || !bili) links.set('YouTube', channel?.url || 'https://www.youtube.com/' + handle);
+    else links.set('Bilibili', bili.url);
     const login = twitchLogin(original);
     if (login) links.set('Twitch','https://www.twitch.tv/'+login);
     const titles = {website:id==='neversink'?'FilterBlade':'Личный сайт', filters:'Фильтры GGG', ninja:'poe.ninja · профиль'};
@@ -103,7 +107,7 @@
     }
     const row = el('nav', 'author-links');
     row.setAttribute('aria-label', 'Ресурсы автора ' + name);
-    const order = ['youtube','telegram','twitch','discord','reddit','googlesheets','googledocs','mobalytics','ninja','filters','website'];
+    const order = ['youtube','bilibili','telegram','twitch','discord','reddit','googlesheets','googledocs','mobalytics','ninja','filters','website'];
     for (const [label, href] of links) {
       const service = label.startsWith('Таблица') ? 'googlesheets' :
         label.startsWith('Google Docs') ? 'googledocs' : label.toLowerCase();

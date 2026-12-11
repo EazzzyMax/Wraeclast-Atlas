@@ -575,5 +575,10 @@
     "artist": "Qordes",
     "page": "https://www.twitch.tv/qordes",
     "image": "https://static-cdn.jtvnw.net/jtv_user_pictures/cafe7a7f-29aa-4677-a7a1-511a5363b3d3-profile_image-600x600.png"
+  },
+  "filter-portraits/witchhunter.webp": {
+    "artist": "Grinding Gear Games",
+    "page": "https://poe.ninja/poe2/builds",
+    "image": "https://assets.poe.ninja/poe2/classes/witchhunter.webp"
   }
 }

@@ -2,20 +2,19 @@
 window.Starters=(()=>{
   const roles={start:'Личный старт',guide:'Гайд',test:'Личный тест',opinion:'Мнение',theory:'Теория'};
   const stages={acts:'Кампания',maps:'Карты',bosses:'Боссы'};
-  const defaults={buildQ:'',buildClass:'',buildSpec:'',act1:false,ownStart:false,ownTest:false,buildSort:''};
+  const defaults={buildQ:'',cls:[],spec:[],poe:false,live:false,play:false,difficulty:'',economy:'',act1:false,ownStart:false,ownTest:false};
   const quick={act1:'Есть гайд с первого акта',ownStart:'Автор сам стартует',ownTest:'Есть личный тест'};
   const aliases={Duelist:'дуалист дуэлянт',Knight:'рыцарь',Shadow:'шадоу',Infiltrator:'инфильтратор',Cyclone:'циклон вихрь',Trap:'ловушка трапер траппер',Flicker:'фликер фликерстрайк',Squire:'оруженосец',Worldcutter:'ворлдкаттер'};
   const esc=v=>String(v??'').replace(/[&<>"']/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
   const norm=v=>String(v).toLowerCase().replaceAll('ё','е');
   const plural=(n,one,few,many)=>n%10===1&&n%100!==11?one:n%10>=2&&n%10<=4&&(n%100<12||n%100>14)?few:many;
-  let root,builds,people,classes,save,state,byId;
+  let authorMatches,refreshPanel,releasePanel,root,builds,people,classes,save,state,byId;
   const exact=e=>e.patch==='1.0'&&!e.related;
   const has=(b,k)=>b.evidence.some(e=>exact(e)&&(k==='act1'?e.kind==='guide'&&e.fromAct1:e.kind===({ownStart:'start',ownTest:'test'})[k]));
   const authors=(b,kind)=>[...new Set(b.evidence.filter(e=>exact(e)&&e.kind===kind).map(e=>e.author))];
   const displayClass=b=>classes[b.cls]||'Класс не указан';
-  function option(value,title,selected){return '<option value="'+esc(value)+'"'+(value===selected?' selected':'')+'>'+esc(title)+'</option>'}
   function searchText(b){
-    const names=authors(b,'start').map(id=>people.get(id)?.name);
+    const names=b.evidence.filter(direct).map(e=>people.get(e.author)?.name);
     const values=[b.archetypeTitle||'',b.title,displayClass(b),b.cls,b.spec,...b.tags,b.intro,...names].join(' ');
     return norm(values+' '+Object.entries(aliases).filter(([key])=>norm(values).includes(norm(key))).map(([,term])=>term).join(' '));
   }
@@ -61,17 +60,6 @@ window.Starters=(()=>{
     const img=b.cls&&Object.hasOwn(classes,b.cls)?'<img src="assets/classes/'+esc(b.cls.toLowerCase())+'.webp" alt="" width="36" height="36">':'';
     return '<div class="sb-identity">'+img+'<span>'+esc(displayClass(b))+(b.spec?' · <strong>'+esc(b.spec)+'</strong>':' · Восхождение открыто')+'</span></div>';
   }
-  function materialLabel(item){
-    if(item.starterLabel)return item.starterLabel;
-    const url=new URL(item.url),host=url.hostname.replace(/^www\./,'');
-    if(host==='youtube.com'||host==='youtu.be'){
-      if(url.pathname.startsWith('/post/'))return 'Пост на YouTube';
-      return {guide:'YouTube-гайд',start:'План старта',test:'Плейтест',theory:'Разбор билда',opinion:'Разбор'}[item.kind];
-    }
-    if(host==='docs.google.com')return url.pathname.startsWith('/spreadsheets/')?(item.kind==='opinion'?'Особенности билда':'Таблица'):'Google Документ';
-    return {'mobalytics.gg':'Mobalytics','maxroll.gg':'Maxroll','poe-vault.com':'PoE Vault',
-      't.me':'Пост в Telegram','x.com':'Пост в X','pobb.in':'PoB'}[host]||host;
-  }
   function materialKey(href){
     const url=new URL(href);
     // Different timestamps for the same guide remain available in the full evidence list.
@@ -81,44 +69,53 @@ window.Starters=(()=>{
     }
     return href;
   }
+  const direct=e=>!e.related&&(exact(e)||e.kind==='guide');
+  function contributors(b,filters=state){
+    const list=b.evidence.filter(direct);
+    const main=list.filter(e=>e.kind==='guide'||e.kind==='start');
+    return [...new Set([...authors(b,'start'),...(filters.ownStart?[]:(main.length?main:list).map(e=>e.author))])].filter(id=>authorMatches(people.get(id),filters));
+  }
   function materialLinks(person,variants){
-    const records=variants.flatMap(v=>v.evidence.filter(e=>e.author===person.id&&exact(e)));
+    const records=variants.flatMap(v=>v.evidence.filter(e=>e.author===person.id&&direct(e)));
     const extra=person.original.sources.filter(s=>s.starterId&&variants.some(v=>s.starterId===v.id));
     const priority={guide:0,start:1,test:2,opinion:3,theory:4};
-    records.sort((a,b)=>priority[a.kind]-priority[b.kind]||(b.date||'').localeCompare(a.date||''));
+    records.sort((a,b)=>Number(exact(b))-Number(exact(a))||priority[a.kind]-priority[b.kind]||(b.date||'').localeCompare(a.date||''));
     const links=new Map();
     for(const item of [...extra,...records]){
       const key=materialKey(item.url);
       if(!links.has(key))links.set(key,item);
     }
-    const items=[...links.values()];
-    const labels=items.map(materialLabel);
-    return items.map((item,i)=>{
-      let label=labels[i];
-      if(labels.indexOf(label)!==labels.lastIndexOf(label)){
-        const stamp=clip(item.url).split(' · ')[1];
-        label+=' · '+(stamp&&stamp.includes(':')?stamp:labels.slice(0,i+1).filter(x=>x===label).length);
-      }
-      const link=window.AuthorDetail.sourceLink(label,item.url);
-      link.title=item.note||item.text||item.label||label;
+    return [...links.values()].map(item=>{
+      const titleText=item.materialTitle||item.label||person.original.sources.find(s=>s.url===item.url)?.label||item.text||sourceLabel(item.url);
+      const label=item.patch&&item.patch!=='1.0'?'Архив '+item.patch+' · '+titleText:titleText;
+      const link=window.AuthorDetail.sourceLink('',item.url);
+      const title=document.createElement('span');
+      title.className='sb-material-title';
+      title.textContent=label;
+      link.append(title);
+      link.dataset.material=materialKey(item.url);
       link.setAttribute('aria-label',person.name+' · '+label);
       return link.outerHTML;
     }).join('');
   }
   function starterAuthors(b){
-    const ids=authors(b,'start');
+    const ids=contributors(b);
     if(!ids.length)return '';
     const cards=ids.map(id=>{
       const person=people.get(id);
-      const variants=(b.variants||[b]).filter(v=>authors(v,'start').includes(id));
+      const variants=(b.variants||[b]).filter(v=>contributors(v).includes(id));
+      const entries=variants.flatMap(v=>v.evidence.filter(e=>e.author===id&&direct(e)));
+      const guide=entries.find(e=>e.kind==='guide'&&exact(e))||entries.find(e=>e.kind==='guide');
+      const role=authors(b,'start').includes(id)?'':guide?(exact(guide)?'Автор гайда':'Гайд для '+guide.patch):roles[entries[0].kind];
       const specs=[...new Set(variants.map(v=>v.spec||displayClass(v)))];
-      const spec=b.variants?.length>1?'<small>'+esc(specs.join(' / '))+'</small>':'';
+      const caption=[role,b.variants?.length>1?specs.join(' / '):''].filter(Boolean).join(' · ');
+      const spec=caption?'<small>'+esc(caption)+'</small>':'';
       return '<div class="sb-author" data-starter-author="'+esc(id)+'">'+
         '<div class="sb-author-head"><div class="sb-author-id">'+authorLink(id,true)+spec+'</div>'+
         window.AuthorDetail.authorLinks(person,true).outerHTML+'</div>'+
         '<div class="sb-materials">'+materialLinks(person,variants)+'</div></div>';
     });
-    return '<div class="sb-authors" role="group" aria-label="Личный старт">'+cards.join('')+'</div>';
+    return '<div class="sb-authors" role="group" aria-label="Авторы сборки">'+cards.join('')+'</div>';
   }
   function card(b){
     const tested=[...new Set(b.evidence.filter(e=>exact(e)&&e.kind==='test').map(e=>stages[e.stage]||'этап не указан'))];
@@ -136,7 +133,6 @@ window.Starters=(()=>{
     }
   });
   function layoutCards(grid){
-    masonry.disconnect();
     const cards=[...grid.querySelectorAll('.sb-card')];
     grid.classList.remove('sb-packed');
     const heights=cards.map(card=>card.getBoundingClientRect().height);
@@ -149,7 +145,7 @@ window.Starters=(()=>{
   function families(rows){
     const buckets=new Map();
     for(const row of rows){
-      const key=row.archetype||row.id;
+      const key=row.familyId;
       if(!buckets.has(key))buckets.set(key,[]);
       buckets.get(key).push(row);
     }
@@ -170,32 +166,53 @@ window.Starters=(()=>{
         }).join(' / ')};
     });
   }
-  function matchingFamilies(){
-    const words=norm(state.buildQ||'').trim().split(/\s+/).filter(Boolean);
-    return families(builds.filter(b=>(!state.buildClass||b.cls===state.buildClass)&&(!state.buildSpec||b.spec===state.buildSpec)&&Object.keys(quick).every(k=>!state[k]||has(b,k))&&words.every(w=>b.search.includes(w))));
+  function matchingBuilds(filters=state){
+    const words=norm(filters.buildQ||'').trim().split(/\s+/).filter(Boolean);
+    return builds.filter(b=>(!filters.cls.length||filters.cls.includes(b.cls))&&
+      (!filters.spec.length||filters.spec.includes(b.spec))&&
+      Object.keys(quick).every(k=>!filters[k]||has(b,k))&&
+      words.every(w=>b.search.includes(w))&&contributors(b,filters).length);
   }
+  function count(filters){return new Set(matchingBuilds(filters).map(b=>b.familyId)).size}
+  function matchingFamilies(){return families(matchingBuilds())}
+  function reset(){update({...defaults,cls:[],spec:[]});catalog()}
+  const collapsed=new Set();
   function results(){
     const rows=matchingFamilies();
-    if(state.buildSort==='authors')rows.sort((a,b)=>authors(b,'start').length-authors(a,'start').length);
-    if(state.buildSort==='tests')rows.sort((a,b)=>authors(b,'test').length-authors(a,'test').length);
-    if(state.buildSort==='name')rows.sort((a,b)=>a.title.localeCompare(b.title,'ru'));
     root.querySelector('.sb-count').textContent=rows.length+' '+plural(rows.length,'сборка','сборки','сборок');
-    root.querySelector('.sb-grid').innerHTML=rows.length?rows.map(card).join(''):'<div class="empty"><h3>Таких сборок пока нет</h3><p>Можно убрать один фильтр или очистить выбор.</p><button type="button" data-clear>Сбросить фильтры</button></div>';
-    layoutCards(root.querySelector('.sb-grid'));
-    root.querySelector('[data-reset]').disabled=!Object.keys(defaults).some(k=>state[k]);
+    masonry.disconnect();
+    const groups=new Map();
+    for(const row of rows){
+      const key=row.cls||'';
+      if(!groups.has(key))groups.set(key,[]);
+      groups.get(key).push(row);
+    }
+    const list=root.querySelector('.sb-groups');
+    list.innerHTML=[...groups].sort(([a,x],[b,y])=>!a?1:!b?-1:y.length-x.length||a.localeCompare(b)).map(([key,items])=>
+      '<details data-class="'+esc(key)+'" '+(collapsed.has(key)?'':'open')+'><summary>'+esc(displayClass(items[0]))+' <small>'+items.length+'</small></summary><div class="sb-grid">'+items.map(card).join('')+'</div></details>'
+    ).join('')||'<div class="empty"><h3>Таких сборок пока нет</h3><button type="button" data-clear>Сбросить фильтры</button></div>';
+    for(const group of list.children){
+      if(group.tagName!=='DETAILS')continue;
+      const grid=group.querySelector('.sb-grid');
+      if(group.open)layoutCards(grid);
+      group.ontoggle=()=>{
+        if(!group.isConnected)return;
+        if(group.open){collapsed.delete(group.dataset.class);if(!grid.classList.contains('sb-packed'))layoutCards(grid)}
+        else collapsed.add(group.dataset.class);
+      };
+    }
+    root.querySelector('[data-reset]').disabled=!Object.keys(defaults).some(k=>Array.isArray(state[k])?state[k].length:state[k]);
+    refreshPanel(rows.length);
   }
   function catalog(){
-    const cls=[...new Set(builds.map(b=>b.cls).filter(Boolean))].sort((a,b)=>classes[a].localeCompare(classes[b],'ru'));
-    const spec=[...new Set(builds.filter(b=>!state.buildClass||b.cls===state.buildClass).map(b=>b.spec).filter(Boolean))].sort();
     root.innerHTML='<div class="catalog-head"><h2>Каталог стартеров</h2><label class="searchbox"><input id="sb-search" type="search" aria-label="Найти сборку" placeholder="Автор, умение, класс или механика" value="'+esc(state.buildQ)+'"><kbd>/</kbd></label></div>'+
-    '<div class="sb-controls"><label>Класс<select data-filter="buildClass">'+option('','Все классы',state.buildClass)+cls.map(k=>option(k,classes[k],state.buildClass)).join('')+'</select></label>'+
-    '<label>Восхождение<select data-filter="buildSpec">'+option('','Все восхождения',state.buildSpec)+spec.map(k=>option(k,k,state.buildSpec)).join('')+'</select></label>'+
-    '<label>Сортировка<select data-filter="buildSort">'+[['','Сначала с гайдом по актам'],['authors','По числу личных стартов'],['tests','По числу тестировавших'],['name','По названию']].map(([v,l])=>option(v,l,state.buildSort)).join('')+'</select></label><button class="reset" type="button" data-reset>Сбросить</button></div><div class="sb-checks">'+Object.entries(quick).map(([k,label])=>'<label><input type="checkbox" data-filter="'+k+'"'+(state[k]?' checked':'')+'>'+label+'</label>').join('')+'</div>'+
-    '<div class="sb-count" aria-live="polite"></div><div class="sb-grid"></div>';
+    '<div class="catalog-grid" id="sb-layout"><div class="results" id="sb-results"><div class="sb-controls" id="sb-toolbar">'+
+    '<div class="sb-checks">'+Object.entries(quick).map(([k,label])=>'<label><input type="checkbox" data-filter="'+k+'"'+(state[k]?' checked':'')+'>'+label+'</label>').join('')+'</div>'+
+    '<button class="reset" type="button" data-reset>Сбросить</button></div><div class="sb-count" aria-live="polite"></div><div class="sb-groups"></div></div></div>';
     results();
   }
   function detail(b){
-    masonry.disconnect();
+    releasePanel();masonry.disconnect();
     const first=mainSource(b),current=b.evidence.filter(exact),related=b.evidence.filter(e=>e.related&&e.patch==='1.0'),arch=b.evidence.filter(e=>e.patch!=='1.0');
     const sections=[['Гайды и планеры',current.filter(e=>e.kind==='guide')],['Кто стартует и что говорят',current.filter(e=>['start','opinion','theory'].includes(e.kind))],['Что проверено',current.filter(e=>e.kind==='test')],['По отдельным умениям и смежным сборкам',related],['Материалы прошлых патчей',arch]];
     root.innerHTML=linkTo('','Все стартеры','sb-back')+'<article class="sb-detail">'+identity(b)+'<h2 tabindex="-1">'+esc(b.title)+'</h2>'+(b.variants?.length>1?'':'<p class="sb-intro">'+esc(b.intro)+'</p>')+starterAuthors(b)+'<div class="sb-stats">'+counters(b)+'</div><section class="sb-route"><h3>Как стартовать</h3><p>'+(b.variants?b.variants.map(v=>'<strong>'+esc(v.spec||displayClass(v))+' · '+esc([...new Set(v.evidence.filter(exact).map(e=>people.get(e.author)?.name))].join(', '))+'</strong><br>'+esc(v.intro)+' '+esc(v.route)).join('</p><p>'):esc(b.route))+'</p>'+
@@ -210,12 +227,85 @@ window.Starters=(()=>{
     detail(filtered||group);
   }
   function focusSearch(){if(state.build){update({build:''},'pushState');catalog()}root.querySelector('#sb-search')?.focus()}
-  function init(container,data,creators,classNames,onChange,openAuthor){
+  const relative=new Intl.RelativeTimeFormat('ru',{numeric:'always'});
+  const calendar=new Intl.DateTimeFormat('ru',{day:'numeric',month:'long',year:'numeric'});
+  function published(timestamp){
+    const date=new Date(timestamp*1000),seconds=(Date.now()-date)/1000;
+    if(seconds>604800||seconds<0)return calendar.format(date).replace(/\s*г\.$/,'');
+    if(seconds<60)return 'только что';
+    if(seconds<3600)return relative.format(-Math.floor(seconds/60),'minute');
+    if(seconds<86400)return relative.format(-Math.floor(seconds/3600),'hour');
+    return relative.format(-Math.floor(seconds/86400),'day');
+  }
+  function runtime(seconds){
+    const pad=n=>String(n).padStart(2,'0');
+    return (seconds>=3600?Math.floor(seconds/3600)+':':'')+pad(Math.floor(seconds/60)%60)+':'+pad(Math.floor(seconds)%60);
+  }
+  function setupTips(stats){
+    const tip=document.createElement('div');
+    tip.id='material-tip';tip.hidden=true;tip.setAttribute('role','tooltip');
+    document.body.append(tip);
+    let current;
+    function hide(){
+      current?.removeAttribute('aria-describedby');
+      current=null;tip.hidden=true;tip.querySelector('.tip-cover')?.remove();
+    }
+    function position(){
+      if(!current)return;
+      const r=current.getBoundingClientRect(),w=tip.offsetWidth,h=tip.offsetHeight;
+      if(!current.isConnected||!r.width||r.bottom<0||r.top>innerHeight)return hide();
+      tip.style.left=Math.max(8,Math.min(r.left,innerWidth-w-8))+'px';
+      tip.style.top=(r.top>=h+10?r.top-h-8:Math.min(innerHeight-h-8,r.bottom+8))+'px';
+    }
+    function show(e){
+      const a=e.target.closest('a[data-material]');
+      if(!a||current===a||e.pointerType==='touch')return;
+      hide();current=a;
+      const v=stats[a.dataset.material];
+      const meta=[];
+      const metric=(label,path,value)=>'<svg role="img" aria-label="'+label+'" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round">'+path+'</svg>'+esc(value);
+      if(v?.views!=null)meta.push(metric('Просмотры','<path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/>',v.views>=1000?(v.views/1000).toLocaleString('ru',{maximumFractionDigits:1})+'k':v.views));
+      if(v?.likes!=null)meta.push(metric('Лайки','<path d="M3 10h4v11H3zM7 10l5-8c2 0 3 1 3 3l-1 4h6a2 2 0 0 1 2 2.5l-2 8A2 2 0 0 1 18 21H7"/>',v.likes.toLocaleString('ru')));
+      if(v?.time)meta.push(esc(published(v.time)));
+      const icon=a.firstElementChild.cloneNode(true);
+      tip.innerHTML='<div class="tip-head"><span>'+esc(new URL(a.href).hostname.replace(/^www\./,''))+'</span>'+(v?.duration?'<b>'+runtime(v.duration)+'</b>':'')+'</div><strong>'+esc(a.querySelector('.sb-material-title').textContent)+'</strong>'+
+        (meta.length?'<div class="tip-meta">'+meta.map(x=>'<span>'+x+'</span>').join('')+'</div>':'');
+      tip.className=a.className;tip.firstElementChild.prepend(icon);
+      const video=/^video:([a-zA-Z0-9_-]{11})$/.exec(a.dataset.material);
+      if(video){
+        const img=new Image();
+        img.alt='';img.className='tip-cover';img.referrerPolicy='no-referrer';
+        img.onerror=()=>{if(img.parentNode===tip){img.remove();position()}};
+        tip.querySelector('strong').after(img);
+        img.src='https://i.ytimg.com/vi/'+video[1]+'/mqdefault.jpg';
+      }
+      tip.hidden=false;a.setAttribute('aria-describedby',tip.id);position();
+    }
+    root.addEventListener('pointerover',show);
+    root.addEventListener('focusin',show);
+    for(const type of ['pointerout','focusout'])root.addEventListener(type,e=>{
+      if(current?.contains(e.target)&&!current.contains(e.relatedTarget))hide();
+    });
+    root.addEventListener('click',hide);
+    document.addEventListener('keydown',e=>{if(e.key==='Escape')hide()});
+    window.addEventListener('scroll',position,true);
+    window.addEventListener('resize',hide);
+    new MutationObserver(()=>{if(current&&!current.isConnected)hide()}).observe(root,{childList:true,subtree:true});
+  }
+  function init(container,data,creators,classNames,onChange,openAuthor,stats={},matchesAuthor,onResults,onDetail){
+    authorMatches=matchesAuthor;refreshPanel=onResults;releasePanel=onDetail;
     root=container;people=new Map(creators.map(c=>[c.id,c]));classes=classNames;save=onChange;
+    setupTips(stats);
     builds=data.map(b=>({...b,search:searchText(b)})).sort((a,b)=>Number(has(b,'act1'))-Number(has(a,'act1'))||authors(b,'start').length-authors(a,'start').length||a.title.localeCompare(b.title,'ru'));
+    // Use a stable variant ID for families spanning different classes.
+    for(const b of builds){
+      const mixed=b.archetype&&builds.some(v=>v.archetype===b.archetype&&v.cls!==b.cls);
+      b.familyId=mixed?data.find(v=>v.archetype===b.archetype&&v.cls===b.cls).id:b.archetype||b.id;
+    }
     byId=new Map();
     for(const group of families(builds)){
       byId.set(group.id,group);
+      if(group.archetype&&!byId.has(group.archetype))byId.set(group.archetype,group);
       for(const v of group.variants||[])byId.set(v.id,group);
     }
     for(const c of creators)c.starterBuilds=[...new Set(byId.values())].flatMap(b=>{
@@ -228,8 +318,7 @@ window.Starters=(()=>{
     root.addEventListener('change',e=>{
       const k=e.target.dataset.filter;if(!k)return;
       const patch={[k]:e.target.type==='checkbox'?e.target.checked:e.target.value};
-      if(k==='buildClass'&&state.buildSpec&&!builds.some(b=>(!patch[k]||b.cls===patch[k])&&b.spec===state.buildSpec))patch.buildSpec='';
-      update(patch);if(k==='buildClass'){catalog();root.querySelector('[data-filter="buildClass"]').focus()}else results();
+      update(patch);results();
     });
     root.addEventListener('click',e=>{
       const author=e.target.closest('[data-author]');
@@ -242,8 +331,8 @@ window.Starters=(()=>{
         e.preventDefault();const previous=state.build;update({build:el.dataset.build},'pushState');render(state);
         const dest=state.build?root.querySelector('h2'):Array.from(root.querySelectorAll('[data-build]')).find(a=>a.dataset.build===previous);
         (dest||root).scrollIntoView({block:'nearest'});dest?.focus({preventScroll:true});
-      }else{update(defaults);catalog();focusSearch()}
+      }else{reset();focusSearch()}
     });
   }
-  return {init,render,focusSearch};
+  return {init,render,focusSearch,matchingBuilds,count,results,reset};
 })();
