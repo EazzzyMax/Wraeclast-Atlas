@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-11",
+  "asOf": "2026-12-12",
   "creators": [
     {
       "id": "poebota",
@@ -1149,7 +1149,7 @@
       "handle": "@madarapoe",
       "lang": "ru",
       "weight": 0.5,
-      "summary": "Начнёт за Duelist без готового плана. В обзоре выделил Cyclone и урон Worldcutter по боссам. Своё восхождение и основное умение пока не назвал.",
+      "summary": "На релизном эфире стартовал дуэлистом. В кадре маршрут Apex of Filth в акте III. Основное умение не установлено.",
       "picks": [
         {
           "role": "start",
@@ -1183,6 +1183,13 @@
           "url": ""
         },
         "sources": [
+          {
+            "kind": "resource",
+            "label": "Релизный эфир · 1.0",
+            "url": "https://www.twitch.tv/videos/2955751403",
+            "date": "2026-12-12",
+            "note": "На релизном эфире стартовал дуэлистом. В кадре маршрут Apex of Filth в акте III. Основное умение не установлено."
+          },
           {
             "label": "Личный выбор Duelist · 0:57–1:10",
             "url": "https://www.youtube.com/watch?v=ZwNA4dvYHuM&t=57s",
@@ -1366,12 +1373,14 @@
         }
       ],
       "review": {
-        "before": "Продолжает готовить прокачку Duelist и разбор нового восхождения. Конкретного личного старта в проверенных публикациях нет.",
-        "after": "Начнёт за Duelist без готового плана. В обзоре выделил Cyclone и урон Worldcutter по боссам. Своё восхождение и основное умение пока не назвал.",
+        "before": "Начнёт за Duelist без готового плана. В обзоре выделил Cyclone и урон Worldcutter по боссам. Своё восхождение и основное умение пока не назвал.",
+        "after": "На релизном эфире стартовал дуэлистом. В кадре маршрут Apex of Filth в акте III. Основное умение не установлено.",
+        "heading": "До релизного эфира",
+        "change": "update",
+        "checkedAt": "2026-12-12",
         "urls": [
-          "https://www.youtube.com/watch?v=ZwNA4dvYHuM&t=57s"
-        ],
-        "heading": "До обновления 11 декабря"
+          "https://www.twitch.tv/videos/2955751403"
+        ]
       },
       "audience": {
         "youtube": 18200,
@@ -2550,7 +2559,7 @@
       "handle": "@Dr3adful",
       "lang": "en",
       "weight": 1.0,
-      "summary": "Подтвердил Duelist → Knight с Blade Plunge и обновил дерево. Squire применяет Earthrend, игрок взрывает клинки через Blade Plunge. Разобрал, как набирать Impale.",
+      "summary": "На релизном эфире выбрал Blade Plunge Knight для кампании. По гайду использует Earthrend оруженосца.",
       "picks": [
         {
           "classId": "Duelist",
@@ -2610,6 +2619,15 @@
           "url": "https://www.youtube.com/watch?v=OhLq_prsmn0"
         },
         "sources": [
+          {
+            "kind": "resource",
+            "label": "Релизный эфир · 1.0",
+            "url": "https://www.youtube.com/watch?v=HzoH70oqD-g",
+            "date": "2026-12-12",
+            "note": "На релизном эфире выбрал Blade Plunge Knight для кампании. По гайду использует Earthrend оруженосца.",
+            "starterId": "blade-plunge-squire-knight",
+            "starterLabel": "Релизный эфир"
+          },
           {
             "label": "Дерево для Blade Plunge Knight обновлено",
             "url": "https://www.youtube.com/post/UgkxWor-Xhrm5QijvrE2BS_69OoQIZdmIlvr",
@@ -2763,13 +2781,14 @@
         }
       ],
       "review": {
-        "before": "Личный старт — Duelist → Knight → Blade Plunge. Squire применяет Earthrend, игрок взрывает клинки через Blade Plunge. Ранее тестировал вариант в Лос-Анджелесе. Планер предварительный.",
-        "after": "Подтвердил Duelist → Knight с Blade Plunge и обновил дерево. Squire применяет Earthrend, игрок взрывает клинки через Blade Plunge. Разобрал, как набирать Impale.",
+        "before": "Подтвердил Duelist → Knight с Blade Plunge и обновил дерево. Squire применяет Earthrend, игрок взрывает клинки через Blade Plunge. Разобрал, как набирать Impale.",
+        "after": "На релизном эфире выбрал Blade Plunge Knight для кампании. По гайду использует Earthrend оруженосца.",
+        "heading": "До релизного эфира",
+        "change": "update",
+        "checkedAt": "2026-12-12",
         "urls": [
-          "https://www.youtube.com/post/UgkxWor-Xhrm5QijvrE2BS_69OoQIZdmIlvr",
-          "https://www.youtube.com/watch?v=CPrg0SHJquY"
-        ],
-        "heading": "До обновления 11 декабря"
+          "https://www.youtube.com/watch?v=HzoH70oqD-g"
+        ]
       },
       "audience": {
         "youtube": 43000,
@@ -3020,7 +3039,7 @@
       "handle": "@FGKorbyn21",
       "lang": "en",
       "weight": 0.75,
-      "summary": "В акте II берёт Knight ради War Banner и Vaal Standard. После Trial of Chaos в акте III закладывает 7 000 золота на смену восхождения. На Master at Arms берёт Blood of the Arena и Manifold Master с Ruin. Для зачистки — Cyclone, для боссов — Worldcutter.",
+      "summary": "На стартовом эфире советует пока оставить Charged Slash: уроном раннего Cyclone недоволен. Это поправка к его предрелизному плану.",
       "picks": [
         {
           "classId": "Duelist",
@@ -3060,6 +3079,15 @@
           "url": "https://www.youtube.com/watch?v=GxKUuvERpsQ"
         },
         "sources": [
+          {
+            "kind": "resource",
+            "label": "Релизный эфир · 1.0",
+            "url": "https://www.youtube.com/watch?v=YbI8gRVWZ2Y",
+            "date": "2026-12-12",
+            "note": "На стартовом эфире советует пока оставить Charged Slash: уроном раннего Cyclone недоволен. Это поправка к его предрелизному плану.",
+            "starterId": "cyclone-knight",
+            "starterLabel": "Релизный эфир"
+          },
           {
             "label": "Первое восхождение Knight · 2:26",
             "url": "https://www.youtube.com/watch?v=2urg7XT3Lsc&t=146s",
@@ -3262,13 +3290,13 @@
         }
       ],
       "review": {
-        "before": "Во втором акте возьмёт Knight ради Vaal Standard и Blood Stance. В третьем после получения Blood Rage перейдёт на Master at Arms. Для зачистки выбрал Cyclone, для боссов — Worldcutter.",
-        "after": "В акте II берёт Knight ради War Banner и Vaal Standard. После Trial of Chaos в акте III закладывает 7 000 золота на смену восхождения. На Master at Arms берёт Blood of the Arena и Manifold Master с Ruin. Для зачистки — Cyclone, для боссов — Worldcutter.",
-        "heading": "До вечерней проверки 11 декабря",
+        "before": "В акте II берёт Knight ради War Banner и Vaal Standard. После Trial of Chaos в акте III закладывает 7 000 золота на смену восхождения. На Master at Arms берёт Blood of the Arena и Manifold Master с Ruin. Для зачистки — Cyclone, для боссов — Worldcutter.",
+        "after": "На стартовом эфире советует пока оставить Charged Slash: уроном раннего Cyclone недоволен. Это поправка к его предрелизному плану.",
+        "heading": "До релизного эфира",
         "change": "update",
-        "checkedAt": "2026-12-11",
+        "checkedAt": "2026-12-12",
         "urls": [
-          "https://mobalytics.gg/poe-2/profile/fgkorbyn21/builds/1-0-cyclone-worldcutter-duelist-league-starter-full-guide-breakdown-wip"
+          "https://www.youtube.com/watch?v=YbI8gRVWZ2Y"
         ]
       },
       "audience": {
@@ -3283,7 +3311,7 @@
       "handle": "@ronarray",
       "lang": "en",
       "weight": 0.75,
-      "summary": "Планирует элементальный Cyclone с Trinity на Master at Arms. Начинает с Bloodied Blade и Charged Slash. В видео переходит на Cyclone примерно на 23-м уровне, на Worldcutter для боссов — около 46-го. Первым хочет взять Manifold Master. Для усиления Worldcutter рассматривает Echoing Strikes и Heat Mirage.",
+      "summary": "На релизе играет Cyclone Master at Arms. На эфире дошёл в группе до Джаманры в конце акта II. По гайду до уровня 23 прокачивает Charged Slash, после 32 добавляет Blade Conduit для шокированной земли.",
       "picks": [
         {
           "role": "start",
@@ -3313,6 +3341,15 @@
           "url": ""
         },
         "sources": [
+          {
+            "kind": "resource",
+            "label": "Релизный эфир · 1.0",
+            "url": "https://www.youtube.com/watch?v=4L8m_oJEeSo",
+            "date": "2026-12-12",
+            "note": "На релизе играет Cyclone Master at Arms. На эфире дошёл в группе до Джаманры в конце акта II. По гайду до уровня 23 прокачивает Charged Slash, после 32 добавляет Blade Conduit для шокированной земли.",
+            "starterId": "cyclone-duelist",
+            "starterLabel": "Релизный эфир"
+          },
           {
             "label": "Прокачка Master at Arms · 3:06",
             "url": "https://www.youtube.com/watch?v=bIZXQbDTWZg&t=186s",
@@ -3466,13 +3503,13 @@
         }
       ],
       "review": {
-        "before": "Окончательный предрелизный старт — Duelist → Master at Arms с Cyclone + Worldcutter. Сначала берёт Manifold Master и прохождение кампании с мастерством Determination. Для боссов планирует Forge of the Molten One на третьем наборе оружия и Heat Mirage, чтобы дублировать Worldcutter вместе с Echoing Strikes. Для зачистки возможна ранняя альтернатива через Blood of the Arena и Herald of Blood.",
-        "after": "Планирует элементальный Cyclone с Trinity на Master at Arms. Начинает с Bloodied Blade и Charged Slash. В видео переходит на Cyclone примерно на 23-м уровне, на Worldcutter для боссов — около 46-го. Первым хочет взять Manifold Master. Для усиления Worldcutter рассматривает Echoing Strikes и Heat Mirage.",
-        "heading": "До вечерней проверки 11 декабря",
+        "before": "Планирует элементальный Cyclone с Trinity на Master at Arms. Начинает с Bloodied Blade и Charged Slash. В видео переходит на Cyclone примерно на 23-м уровне, на Worldcutter для боссов — около 46-го. Первым хочет взять Manifold Master. Для усиления Worldcutter рассматривает Echoing Strikes и Heat Mirage.",
+        "after": "На релизе играет Cyclone Master at Arms. На эфире дошёл в группе до Джаманры в конце акта II. По гайду до уровня 23 прокачивает Charged Slash, после 32 добавляет Blade Conduit для шокированной земли.",
+        "heading": "До релизного эфира",
         "change": "update",
-        "checkedAt": "2026-12-11",
+        "checkedAt": "2026-12-12",
         "urls": [
-          "https://www.youtube.com/watch?v=bIZXQbDTWZg&t=186s"
+          "https://www.youtube.com/watch?v=4L8m_oJEeSo"
         ]
       },
       "audience": {
@@ -4134,7 +4171,7 @@
       "handle": "@UlfhednarTV",
       "lang": "en",
       "weight": 0.75,
-      "summary": "Планирует Duelist → Master at Arms. Для кампании предлагает два маршрута: Earthrend + Blade Plunge или Cyclone. Поздняя цель — Infernal Step с Oro’s Sacrifice, Forge of the Molten One, Vaal Artefacts, Leech Overflow и Giant’s Blood со щитом. Связку с Ancestral Cry хочет проверить с оружием в игре. Knight оставляет защитной альтернативой.",
+      "summary": "Стартовый эфир за Duelist. В гайде Earthrend + Blade Plunge, позже Infernal Step с Oro’s Sacrifice. Умение на релизном эфире пока не подтверждено.",
       "picks": [
         {
           "classId": "Duelist",
@@ -4219,6 +4256,13 @@
           "url": ""
         },
         "sources": [
+          {
+            "kind": "resource",
+            "label": "Релизный эфир · 1.0",
+            "url": "https://www.youtube.com/watch?v=mspuFkxn-6I",
+            "date": "2026-12-12",
+            "note": "Стартовый эфир за Duelist. В гайде Earthrend + Blade Plunge, позже Infernal Step с Oro’s Sacrifice. Умение на релизном эфире пока не подтверждено."
+          },
           {
             "label": "Два маршрута Duelist · 0:11",
             "url": "https://www.youtube.com/watch?v=CaReor1ZkJw&t=11s",
@@ -4413,13 +4457,13 @@
         }
       ],
       "review": {
-        "before": "Планирует Duelist → Master at Arms. Для кампании предлагает два маршрута: Earthrend + Blade Plunge или Cyclone. Поздняя цель — Infernal Step с Oro’s Sacrifice, Forge of the Molten One, Vaal Artefacts, Leech Overflow и Giant’s Blood со щитом. Связку с Ancestral Cry хочет проверить с оружием в игре.",
-        "after": "Планирует Duelist → Master at Arms. Для кампании предлагает два маршрута: Earthrend + Blade Plunge или Cyclone. Поздняя цель — Infernal Step с Oro’s Sacrifice, Forge of the Molten One, Vaal Artefacts, Leech Overflow и Giant’s Blood со щитом. Связку с Ancestral Cry хочет проверить с оружием в игре. Knight оставляет защитной альтернативой.",
-        "heading": "До вечерней проверки 11 декабря",
+        "before": "Планирует Duelist → Master at Arms. Для кампании предлагает два маршрута: Earthrend + Blade Plunge или Cyclone. Поздняя цель — Infernal Step с Oro’s Sacrifice, Forge of the Molten One, Vaal Artefacts, Leech Overflow и Giant’s Blood со щитом. Связку с Ancestral Cry хочет проверить с оружием в игре. Knight оставляет защитной альтернативой.",
+        "after": "Стартовый эфир за Duelist. В гайде Earthrend + Blade Plunge, позже Infernal Step с Oro’s Sacrifice. Умение на релизном эфире пока не подтверждено.",
+        "heading": "До релизного эфира",
         "change": "update",
-        "checkedAt": "2026-12-11",
+        "checkedAt": "2026-12-12",
         "urls": [
-          "https://mobalytics.gg/poe-2/profile/ulfhednar/builds/1-0-ulf-s-duelist-league-starter"
+          "https://www.youtube.com/watch?v=mspuFkxn-6I"
         ]
       },
       "audience": {
@@ -4628,7 +4672,7 @@
       "handle": "@Zizaran",
       "lang": "en",
       "weight": 1.0,
-      "summary": "Подтвердил старт за Duelist с мечами. Рассматривает Knight с оруженосцем. Первые одну-две недели проведёт в SC Trade, затем планирует перейти в HCSSF.",
+      "summary": "Релизный эфир дошёл до Jungle Ruins (акт III, уровень зоны 34). Перед стартом рассматривал Knight с мечом и оруженосцем. Основное умение в проверенном кадре не установлено.",
       "picks": [
         {
           "classId": "Duelist",
@@ -4687,6 +4731,13 @@
           "url": "https://www.youtube.com/watch?v=Skk7YidRFYY"
         },
         "sources": [
+          {
+            "kind": "resource",
+            "label": "Релизный эфир · 1.0",
+            "url": "https://www.youtube.com/watch?v=ff7aNh0x_ts",
+            "date": "2026-12-12",
+            "note": "Релизный эфир дошёл до Jungle Ruins (акт III, уровень зоны 34). Перед стартом рассматривал Knight с мечом и оруженосцем. Основное умение в проверенном кадре не установлено."
+          },
           {
             "label": "Shadow исключён из личного старта · 5:45",
             "url": "https://www.youtube.com/watch?v=Q1gI5xatM-Y&t=345s",
@@ -4874,14 +4925,14 @@
         }
       ],
       "review": {
-        "before": "После раскрытия Master at Arms всё ещё склоняется к Duelist, но называет выбор между ним и Warrior равным. Допускает Warrior вторым персонажем. Конкретное восхождение на старт не зафиксировал.",
-        "after": "Подтвердил старт за Duelist с мечами. Рассматривает Knight с оруженосцем. Первые одну-две недели проведёт в SC Trade, затем планирует перейти в HCSSF.",
+        "before": "Подтвердил старт за Duelist с мечами. Рассматривает Knight с оруженосцем. Первые одну-две недели проведёт в SC Trade, затем планирует перейти в HCSSF.",
+        "after": "Релизный эфир дошёл до Jungle Ruins (акт III, уровень зоны 34). Перед стартом рассматривал Knight с мечом и оруженосцем. Основное умение в проверенном кадре не установлено.",
+        "heading": "До релизного эфира",
+        "change": "update",
+        "checkedAt": "2026-12-12",
         "urls": [
-          "https://www.youtube.com/watch?v=Q1gI5xatM-Y&t=345s",
-          "https://www.youtube.com/watch?v=WejWMwa9_4E&t=706s",
-          "https://www.youtube.com/watch?v=WejWMwa9_4E&t=1226s"
-        ],
-        "heading": "До обновления 11 декабря"
+          "https://www.youtube.com/watch?v=ff7aNh0x_ts"
+        ]
       },
       "audience": {
         "youtube": 333000,
@@ -6023,7 +6074,7 @@
       "handle": "@Lowepe",
       "lang": "de",
       "weight": 0.75,
-      "summary": "Цель — Bleed Cyclone на Master at Arms. Для зачистки использует Blood of the Arena и Herald of Blood. Лишь при нехватке урона по одиночной цели в первых актах допускает временного Knight. Charged Slash — запасной вариант до Cyclone.",
+      "summary": "В Дешаре на панели Bloodied Blade, Rending Dash, Parry и Perforate. На релизном эфире в Дешаре (акт II) с мечом. По гайду цель — Bleed Cyclone, Herald of Blood и Rending Dash. Точный момент перехода на Cyclone в эфире не установлен.",
       "picks": [
         {
           "classId": "Duelist",
@@ -6072,6 +6123,15 @@
           "url": "https://www.youtube.com/watch?v=-KieyhP9U4k&t=112s"
         },
         "sources": [
+          {
+            "kind": "resource",
+            "label": "Релизный эфир · 1.0",
+            "url": "https://www.twitch.tv/lowepe",
+            "date": "2026-12-12",
+            "note": "В Дешаре на панели Bloodied Blade, Rending Dash, Parry и Perforate. На релизном эфире в Дешаре (акт II) с мечом. По гайду цель — Bleed Cyclone, Herald of Blood и Rending Dash. Точный момент перехода на Cyclone в эфире не установлен.",
+            "starterId": "bleed-cyclone-master",
+            "starterLabel": "Релизный эфир"
+          },
           {
             "kind": "resource",
             "url": "https://www.youtube.com/watch?v=YftMmwmGYfM&t=163s",
@@ -6298,13 +6358,13 @@
         }
       ],
       "review": {
-        "before": "Личный старт — Duelist → Master at Arms с Bleed Cyclone. В обновлённом гайде на зачистку планирует Blood of the Arena + Herald of Blood, для перемещения и расхода Blood Loss — Rending Dash. В акте I рассматривает Bloodied Blade, Perforate и активный рывок Parry из Ready Stance. Прежний Charged Slash оставил запасом до Cyclone.",
-        "after": "Цель — Bleed Cyclone на Master at Arms. Для зачистки использует Blood of the Arena и Herald of Blood. Лишь при нехватке урона по одиночной цели в первых актах допускает временного Knight. Charged Slash — запасной вариант до Cyclone.",
-        "heading": "До вечерней проверки 11 декабря",
+        "before": "Цель — Bleed Cyclone на Master at Arms. Для зачистки использует Blood of the Arena и Herald of Blood. Лишь при нехватке урона по одиночной цели в первых актах допускает временного Knight. Charged Slash — запасной вариант до Cyclone.",
+        "after": "В Дешаре на панели Bloodied Blade, Rending Dash, Parry и Perforate. На релизном эфире в Дешаре (акт II) с мечом. По гайду цель — Bleed Cyclone, Herald of Blood и Rending Dash. Точный момент перехода на Cyclone в эфире не установлен.",
+        "heading": "До релизного эфира",
         "change": "update",
-        "checkedAt": "2026-12-11",
+        "checkedAt": "2026-12-12",
         "urls": [
-          "https://mobalytics.gg/poe-2/builds/duelist-starter-lowepe"
+          "https://www.twitch.tv/lowepe"
         ]
       },
       "audience": {
@@ -6319,7 +6379,7 @@
       "handle": "@YukiDNK",
       "lang": "ja",
       "weight": 0.75,
-      "summary": "Планирует двуручный меч и Cyclone в Blood Stance. В акте II хочет взять Knight и дать оруженосцу Earthrend. В акте III с четырьмя очками перейдёт на Master at Arms. Если второй акт пройдёт легко, отложит первое восхождение до третьего. Worldcutter рассматривает для позднего теста.",
+      "summary": "На эфире первого дня продолжает маршрут Knight → Master at Arms; в заголовке перечисляет Bloodied Blade, Charged Slash, Earthrend, Blade Plunge и Cyclone. Момент смены восхождения не установлен.",
       "picks": [
         {
           "role": "start",
@@ -6423,6 +6483,15 @@
           ]
         },
         "sources": [
+          {
+            "kind": "resource",
+            "label": "Релизный эфир · 1.0",
+            "url": "https://www.youtube.com/watch?v=deR_tk4VblM",
+            "date": "2026-12-12",
+            "note": "На эфире первого дня продолжает маршрут Knight → Master at Arms; в заголовке перечисляет Bloodied Blade, Charged Slash, Earthrend, Blade Plunge и Cyclone. Момент смены восхождения не установлен.",
+            "starterId": "cyclone-only-duelist",
+            "starterLabel": "Релизный эфир"
+          },
           {
             "label": "Первые комбинации и переход на Cyclone · 1:20",
             "url": "https://www.youtube.com/watch?v=2qi1kN-VL1o&t=80s",
@@ -6563,14 +6632,13 @@
         "limits": ""
       },
       "review": {
-        "before": "Сам стартует Дуэлистом. Раньше называл Cyclone, в новом видео подтвердил только класс. Новичкам советует Witch с Infernalist или Blood Mage, затем Spirit Walker и Disciple of Varashta.",
-        "after": "Планирует двуручный меч и Cyclone в Blood Stance. В акте II хочет взять Knight и дать оруженосцу Earthrend. В акте III с четырьмя очками перейдёт на Master at Arms. Если второй акт пройдёт легко, отложит первое восхождение до третьего. Worldcutter рассматривает для позднего теста.",
-        "heading": "До вечерней проверки 11 декабря",
-        "change": "start",
-        "checkedAt": "2026-12-11",
+        "before": "Планирует двуручный меч и Cyclone в Blood Stance. В акте II хочет взять Knight и дать оруженосцу Earthrend. В акте III с четырьмя очками перейдёт на Master at Arms. Если второй акт пройдёт легко, отложит первое восхождение до третьего. Worldcutter рассматривает для позднего теста.",
+        "after": "На эфире первого дня продолжает маршрут Knight → Master at Arms; в заголовке перечисляет Bloodied Blade, Charged Slash, Earthrend, Blade Plunge и Cyclone. Момент смены восхождения не установлен.",
+        "heading": "До релизного эфира",
+        "change": "update",
+        "checkedAt": "2026-12-12",
         "urls": [
-          "https://www.youtube.com/watch?v=2qi1kN-VL1o&t=132s",
-          "https://www.youtube.com/watch?v=2qi1kN-VL1o&t=80s"
+          "https://www.youtube.com/watch?v=deR_tk4VblM"
         ]
       },
       "audience": {
@@ -8211,7 +8279,7 @@
       "handle": "@mas0ny11",
       "lang": "en",
       "weight": 0.75,
-      "summary": "Стартует Duelist → Master at Arms через накопление Rage. Хочет качаться мечом через Bloodied Blade и Charged Slash, а если мечи не зайдут, перейдёт на Permafrost Bolts и Fragmentation Rounds. Mana Stacking Plants Infernalist выиграл опрос, и автор оставил ссылки на прокачку для тех, кто его выберет.",
+      "summary": "На эфире подтвердил Master at Arms. В гайде для старта берёт Bloodied Blade и Charged Slash для накопления Rage.",
       "picks": [
         {
           "role": "start",
@@ -8296,6 +8364,15 @@
           "note": "нет подтверждения"
         },
         "sources": [
+          {
+            "kind": "resource",
+            "label": "Релизный эфир · 1.0",
+            "url": "https://www.twitch.tv/mas0ny1",
+            "date": "2026-12-12",
+            "note": "На эфире подтвердил Master at Arms. В гайде для старта берёт Bloodied Blade и Charged Slash для накопления Rage.",
+            "starterId": "rage-swords-master",
+            "starterLabel": "Релизный эфир"
+          },
           {
             "label": "Мой старт Master at Arms",
             "url": "https://www.youtube.com/watch?v=T1fncddO1uI&t=43s",
@@ -8456,13 +8533,14 @@
         }
       ],
       "review": {
-        "before": "10 декабря вернулся к выбору стартера и запустил голосование. Помимо Mana Stacking Infernalist с растениями, рассматривает Poison Daggers Pathfinder и Incendiary Shot на Acolyte of Chayula. Для Pathfinder его привлекли изменения яда.",
-        "after": "Стартует Duelist → Master at Arms через накопление Rage. Хочет качаться мечом через Bloodied Blade и Charged Slash, а если мечи не зайдут, перейдёт на Permafrost Bolts и Fragmentation Rounds. Mana Stacking Plants Infernalist выиграл опрос, и автор оставил ссылки на прокачку для тех, кто его выберет.",
+        "before": "Стартует Duelist → Master at Arms через накопление Rage. Хочет качаться мечом через Bloodied Blade и Charged Slash, а если мечи не зайдут, перейдёт на Permafrost Bolts и Fragmentation Rounds. Mana Stacking Plants Infernalist выиграл опрос, и автор оставил ссылки на прокачку для тех, кто его выберет.",
+        "after": "На эфире подтвердил Master at Arms. В гайде для старта берёт Bloodied Blade и Charged Slash для накопления Rage.",
+        "heading": "До релизного эфира",
+        "change": "update",
+        "checkedAt": "2026-12-12",
         "urls": [
-          "https://www.youtube.com/watch?v=T1fncddO1uI&t=43s",
-          "https://www.youtube.com/post/Ugkx2fmbi7nzI2ihUzc7i1VSIscDaZRHZNaY"
-        ],
-        "heading": "До обновления 11 декабря"
+          "https://www.twitch.tv/mas0ny1"
+        ]
       },
       "audience": {
         "youtube": 7850,
@@ -10122,7 +10200,7 @@
       "handle": "@JayTX",
       "lang": "en",
       "weight": 0.75,
-      "summary": "Подтвердил личный старт Duelist → Master at Arms с луком. В первом акте берёт Charged Slash и Bloodied Blade, на уровне 14 переходит на Ice Shot и со второго акта добавляет Snipe. В эндгейме рассматривает переход на физический урон через Blood of the Arena.",
+      "summary": "На панели в акте III подтверждены Ice Shot, Snipe и Barrage. Стартовал на Bow Master at Arms, на эфире персонаж JayTX_BowMaster уже в акте III. Маршрут гайда: мечи в начале, Ice Shot с 14-го уровня, Snipe для боссов со второго акта.",
       "picks": [
         {
           "role": "start",
@@ -10163,6 +10241,15 @@
           "note": "нет подтверждения"
         },
         "sources": [
+          {
+            "kind": "resource",
+            "label": "Релизный эфир · 1.0",
+            "url": "https://www.youtube.com/watch?v=LP9U8k71NYw",
+            "date": "2026-12-12",
+            "note": "На панели в акте III подтверждены Ice Shot, Snipe и Barrage. Стартовал на Bow Master at Arms, на эфире персонаж JayTX_BowMaster уже в акте III. Маршрут гайда: мечи в начале, Ice Shot с 14-го уровня, Snipe для боссов со второго акта.",
+            "starterId": "ed-ice-shot-unassigned",
+            "starterLabel": "Релизный эфир"
+          },
           {
             "label": "Bow Master at Arms · личный стартер",
             "url": "https://www.youtube.com/watch?v=31E6j1S2s0c&t=48s",
@@ -10399,12 +10486,12 @@
       ],
       "review": {
         "before": "Подтвердил личный старт Duelist → Master at Arms с луком. В первом акте берёт Charged Slash и Bloodied Blade, на уровне 14 переходит на Ice Shot и со второго акта добавляет Snipe. В эндгейме рассматривает переход на физический урон через Blood of the Arena.",
-        "after": "Подтвердил личный старт Duelist → Master at Arms с луком. В первом акте берёт Charged Slash и Bloodied Blade, на уровне 14 переходит на Ice Shot и со второго акта добавляет Snipe. В эндгейме рассматривает переход на физический урон через Blood of the Arena.",
-        "heading": "До вечерней проверки 11 декабря",
+        "after": "На панели в акте III подтверждены Ice Shot, Snipe и Barrage. Стартовал на Bow Master at Arms, на эфире персонаж JayTX_BowMaster уже в акте III. Маршрут гайда: мечи в начале, Ice Shot с 14-го уровня, Snipe для боссов со второго акта.",
+        "heading": "До релизного эфира",
         "change": "update",
-        "checkedAt": "2026-12-11",
+        "checkedAt": "2026-12-12",
         "urls": [
-          "https://docs.google.com/spreadsheets/d/1Wg5baPcs8g2huDNImLGr-1Dh5rQR3DFNGXV0ioDEN24/edit#gid=1278234990"
+          "https://www.youtube.com/watch?v=LP9U8k71NYw"
         ]
       },
       "audience": {
@@ -11583,7 +11670,7 @@
       "handle": "@CyclonDefinitiv",
       "lang": "en",
       "weight": 0.5,
-      "summary": "Личный старт — Master at Arms. Начинает через Bloodied Blade и кровотечение. Cyclone и Worldcutter откладывает до появления Blood Rage и Frenzy Charges. Для зачистки планирует Herald of Blood, а в запасе держит арбалет.",
+      "summary": "На стартовом эфире подтвердил Cyclone Master at Arms. До перехода его гайд предлагает Bloodied Blade.",
       "picks": [
         {
           "role": "start",
@@ -11635,6 +11722,15 @@
           "note": "нет подтверждения"
         },
         "sources": [
+          {
+            "kind": "resource",
+            "label": "Релизный эфир · 1.0",
+            "url": "https://www.youtube.com/watch?v=BOze0fao010",
+            "date": "2026-12-12",
+            "note": "На стартовом эфире подтвердил Cyclone Master at Arms. До перехода его гайд предлагает Bloodied Blade.",
+            "starterId": "cyclone-only-master-at-arms",
+            "starterLabel": "Релизный эфир"
+          },
           {
             "label": "Как поднимать тир камней пути · 0:55",
             "url": "https://www.youtube.com/watch?v=wFBfYx3lyLA&t=55s",
@@ -11885,14 +11981,13 @@
         "topic": "Late Endgame Blasters"
       },
       "review": {
-        "before": "Личный старт — Duelist → Master at Arms с Cyclone. Хочет качаться мечами, но сомневается в ранней зачистке Cyclone. Запасной вариант — арбалет. Worldcutter пока рассматривает как возможное дополнение. Рекомендация Varashta остаётся отдельным вариантом.",
-        "after": "Личный старт — Master at Arms. Начинает через Bloodied Blade и кровотечение. Cyclone и Worldcutter откладывает до появления Blood Rage и Frenzy Charges. Для зачистки планирует Herald of Blood, а в запасе держит арбалет.",
-        "heading": "До вечерней проверки 11 декабря",
+        "before": "Личный старт — Master at Arms. Начинает через Bloodied Blade и кровотечение. Cyclone и Worldcutter откладывает до появления Blood Rage и Frenzy Charges. Для зачистки планирует Herald of Blood, а в запасе держит арбалет.",
+        "after": "На стартовом эфире подтвердил Cyclone Master at Arms. До перехода его гайд предлагает Bloodied Blade.",
+        "heading": "До релизного эфира",
         "change": "update",
-        "checkedAt": "2026-12-11",
+        "checkedAt": "2026-12-12",
         "urls": [
-          "https://mobalytics.gg/poe-2/profile/cyclon-definitiv/builds/1-0-cyclon-s-definitiv-guide-to-cyclone",
-          "https://www.youtube.com/watch?v=wFBfYx3lyLA&t=55s"
+          "https://www.youtube.com/watch?v=BOze0fao010"
         ]
       },
       "audience": {
@@ -12436,7 +12531,7 @@
       "handle": "@JorgenPOE",
       "lang": "en",
       "weight": 0.75,
-      "summary": "Стартует Duelist → Knight через Summon Squire и набор Strength. В прокачке рассматривает Earthshatter, Forge Hammer и Infernal Cry с Skittering Stone II. Планирует масштабировать урон оруженосца через Sturdy Ally и Brutus’ Lead Sprinkler. Срабатывание Molten Shower у оруженосца ещё нужно проверить в игре.",
+      "summary": "Назвал свой релизный старт Squire Knight. План гайда — Earthshatter и Forge Hammer через силу.",
       "picks": [
         {
           "role": "start",
@@ -12501,6 +12596,15 @@
           "note": "7 ноября. В авторском репортаже о личном опыте на ExileCon глава с 0:47 посвящена демо Shadow и Duelist. Конкретный класс личной сессии не установлен."
         },
         "sources": [
+          {
+            "kind": "resource",
+            "label": "Релизный эфир · 1.0",
+            "url": "https://www.youtube.com/watch?v=zWg1BSpSyfA",
+            "date": "2026-12-12",
+            "note": "Назвал свой релизный старт Squire Knight. План гайда — Earthshatter и Forge Hammer через силу.",
+            "starterId": "strength-squire-knight",
+            "starterLabel": "Релизный эфир"
+          },
           {
             "label": "Мой старт · Strength Stacking Squire Knight",
             "url": "https://www.youtube.com/watch?v=w0JHMAlf96M&t=4s",
@@ -12809,14 +12913,14 @@
         }
       ],
       "review": {
-        "before": "Точно собирается начать на Duelist. Основной кандидат — Knight с оруженосцем, для которого рассматривает Brutus’ Lead Sprinkler и набор силы. Master at Arms заинтересовал для последующих экспериментов. Manifest Weapon на старте играть не собирается.",
-        "after": "Стартует Duelist → Knight через Summon Squire и набор Strength. В прокачке рассматривает Earthshatter, Forge Hammer и Infernal Cry с Skittering Stone II. Планирует масштабировать урон оруженосца через Sturdy Ally и Brutus’ Lead Sprinkler. Срабатывание Molten Shower у оруженосца ещё нужно проверить в игре.",
+        "before": "Стартует Duelist → Knight через Summon Squire и набор Strength. В прокачке рассматривает Earthshatter, Forge Hammer и Infernal Cry с Skittering Stone II. Планирует масштабировать урон оруженосца через Sturdy Ally и Brutus’ Lead Sprinkler. Срабатывание Molten Shower у оруженосца ещё нужно проверить в игре.",
+        "after": "Назвал свой релизный старт Squire Knight. План гайда — Earthshatter и Forge Hammer через силу.",
+        "heading": "До релизного эфира",
+        "change": "update",
+        "checkedAt": "2026-12-12",
         "urls": [
-          "https://www.youtube.com/watch?v=w0JHMAlf96M&t=4s",
-          "https://mobalytics.gg/poe-2/profile/jorgen/builds/1-0-strength-stacking-squire-knight",
-          "https://www.youtube.com/watch?v=TjeoBN5a6Hw&t=41s"
-        ],
-        "heading": "До обновления 11 декабря"
+          "https://www.youtube.com/watch?v=zWg1BSpSyfA"
+        ]
       },
       "audience": {
         "youtube": 46800,
@@ -14853,7 +14957,7 @@
       "handle": "@Gamerbinu",
       "lang": "ko",
       "weight": 0.75,
-      "summary": "Начинает на Knight с Bleed Cyclone, после заработка валюты планирует перейти на Master at Arms. Перед запуском добавил предварительное дерево в свою таблицу. В отдельном видео разобрал восемь вариантов для зрителей.",
+      "summary": "На панели в акте III видны Perforate и Bloodied Blade. На релизном эфире дошёл до Игнагдук в Azak Bog, акт III (уровень зоны 40). Предрелизный выбор — Bleed Cyclone на Knight.",
       "picks": [
         {
           "role": "start",
@@ -14913,6 +15017,15 @@
           "note": "В описании прямо говорит, что лично играл на обоих новых классах."
         },
         "sources": [
+          {
+            "kind": "resource",
+            "label": "Релизный эфир · 1.0",
+            "url": "https://www.youtube.com/watch?v=lneWcSAjMS0",
+            "date": "2026-12-12",
+            "note": "На панели в акте III видны Perforate и Bloodied Blade. На релизном эфире дошёл до Игнагдук в Azak Bog, акт III (уровень зоны 40). Предрелизный выбор — Bleed Cyclone на Knight.",
+            "starterId": "bleed-cyclone-knight",
+            "starterLabel": "Релизный эфир"
+          },
           {
             "label": "Подборка стартеров · 5:59",
             "url": "https://www.youtube.com/watch?v=Xx8HktIU37g&t=359s",
@@ -15093,14 +15206,13 @@
         }
       ],
       "review": {
-        "before": "Начинает на Knight с Bleed Cyclone. Сначала хочет заработать валюту, затем перейти на Master at Arms. Считает его сильным в эндгейме, но новичкам будет сложнее освоить три набора оружия.",
-        "after": "Начинает на Knight с Bleed Cyclone, после заработка валюты планирует перейти на Master at Arms. Перед запуском добавил предварительное дерево в свою таблицу. В отдельном видео разобрал восемь вариантов для зрителей.",
-        "heading": "До вечерней проверки 11 декабря",
+        "before": "Начинает на Knight с Bleed Cyclone, после заработка валюты планирует перейти на Master at Arms. Перед запуском добавил предварительное дерево в свою таблицу. В отдельном видео разобрал восемь вариантов для зрителей.",
+        "after": "На панели в акте III видны Perforate и Bloodied Blade. На релизном эфире дошёл до Игнагдук в Azak Bog, акт III (уровень зоны 40). Предрелизный выбор — Bleed Cyclone на Knight.",
+        "heading": "До релизного эфира",
         "change": "update",
-        "checkedAt": "2026-12-11",
+        "checkedAt": "2026-12-12",
         "urls": [
-          "https://www.youtube.com/post/UgkxfI_kUtToBR9pTTUKYIDNmYeTBWSZw5tM",
-          "https://www.youtube.com/watch?v=Xx8HktIU37g&t=359s"
+          "https://www.youtube.com/watch?v=lneWcSAjMS0"
         ]
       },
       "audience": {
@@ -15115,15 +15227,16 @@
       "handle": "@저먼스플랙스",
       "lang": "ko",
       "weight": 0.75,
-      "summary": "Выпустил версию 1.0.1 своего браузерного гайда по актам I–IV с маршрутом для Duelist. В приложенной таблице разобрал Gas Grenade. Сам выбрал Duelist, Master at Arms указан в гайде как вариант.",
+      "summary": "На релизном эфире прямо назвал свой старт: арбалетный Master at Arms. Gas Grenade есть в его гайде, используемый на эфире боеприпас пока не установлен.",
       "picks": [
         {
           "role": "start",
           "classId": "Duelist",
-          "spec": "",
-          "build": "",
+          "spec": "Master at Arms",
+          "build": "Арбалет",
           "archetypes": [],
-          "source": "https://rallyt.kr/channel/chzzk/672f33ee806ccadf70e60a7bac468dee"
+          "source": "https://www.youtube.com/watch?v=DGdQRBXxGDQ",
+          "date": "2026-12-12"
         },
         {
           "role": "recommend",
@@ -15170,6 +15283,13 @@
           "note": "Разбор собственного опыта на закрытом демо в Пусане."
         },
         "sources": [
+          {
+            "kind": "resource",
+            "label": "Релизный эфир · 1.0",
+            "url": "https://www.youtube.com/watch?v=DGdQRBXxGDQ",
+            "date": "2026-12-12",
+            "note": "На релизном эфире прямо назвал свой старт: арбалетный Master at Arms. Gas Grenade есть в его гайде, используемый на эфире боеприпас пока не установлен."
+          },
           {
             "label": "Маршрут актов I–IV · версия 1.0.1",
             "url": "https://www.youtube.com/post/UgkxsN2nSNfY037xKWw2aKYct0uRoOXH9XMz",
@@ -15286,13 +15406,13 @@
         "checked_on": "2026-12-09"
       },
       "review": {
-        "before": "Объединил маршрут актов и гайд по гранатам Duelist в одном файле. Личный выбор класса остаётся в силе. Master at Arms указан в гайде как вариант.",
-        "after": "Выпустил версию 1.0.1 своего браузерного гайда по актам I–IV с маршрутом для Duelist. В приложенной таблице разобрал Gas Grenade. Сам выбрал Duelist, Master at Arms указан в гайде как вариант.",
-        "heading": "До вечерней проверки 11 декабря",
+        "before": "Выпустил версию 1.0.1 своего браузерного гайда по актам I–IV с маршрутом для Duelist. В приложенной таблице разобрал Gas Grenade. Сам выбрал Duelist, Master at Arms указан в гайде как вариант.",
+        "after": "На релизном эфире прямо назвал свой старт: арбалетный Master at Arms. Gas Grenade есть в его гайде, используемый на эфире боеприпас пока не установлен.",
+        "heading": "До релизного эфира",
         "change": "update",
-        "checkedAt": "2026-12-11",
+        "checkedAt": "2026-12-12",
         "urls": [
-          "https://www.youtube.com/post/UgkxsN2nSNfY037xKWw2aKYct0uRoOXH9XMz"
+          "https://www.youtube.com/watch?v=DGdQRBXxGDQ"
         ]
       },
       "audience": {
@@ -16295,19 +16415,19 @@
       "handle": "@KingKongor",
       "lang": "en",
       "weight": null,
-      "summary": "Начинает за Duelist → Master at Arms с мечами и Cyclone. На плейтесте в Мюнхене прошёл пятый акт за Duelist и Shadow. Stampede рекомендует зрителям.",
+      "summary": "Уточнил личный старт в названии эфира: Bleed Cyclone на Master at Arms.",
       "picks": [
         {
           "role": "start",
           "classId": "Duelist",
           "spec": "Master at Arms",
-          "build": "Cyclone",
+          "build": "Bleed Cyclone",
           "archetypes": [
             "Мечи",
             "Cyclone"
           ],
-          "source": "https://x.com/KingKongor/status/2131091475882762305",
-          "date": "2026-12-10"
+          "source": "https://www.youtube.com/watch?v=ntrQyKTqzbA",
+          "date": "2026-12-12"
         },
         {
           "role": "test",
@@ -16365,6 +16485,15 @@
           ]
         },
         "sources": [
+          {
+            "kind": "resource",
+            "label": "Релизный эфир · 1.0",
+            "url": "https://www.youtube.com/watch?v=ntrQyKTqzbA",
+            "date": "2026-12-12",
+            "note": "Уточнил личный старт в названии эфира: Bleed Cyclone на Master at Arms.",
+            "starterId": "bleed-cyclone-master",
+            "starterLabel": "Релизный эфир"
+          },
           {
             "label": "Релизный эфир · Cyclone",
             "url": "https://www.youtube.com/watch?v=ntrQyKTqzbA",
@@ -16568,13 +16697,14 @@
       },
       "poeMain": true,
       "review": {
-        "before": "Начнёт с мечами. На плейтесте в Мюнхене прошёл пятый акт за Duelist и Shadow. Stampede советует зрителям.",
-        "after": "Начинает за Duelist → Master at Arms с мечами и Cyclone. На плейтесте в Мюнхене прошёл пятый акт за Duelist и Shadow. Stampede рекомендует зрителям.",
-        "heading": "До вечерней проверки 11 декабря",
+        "before": "Начинает за Duelist → Master at Arms с мечами и Cyclone. На плейтесте в Мюнхене прошёл пятый акт за Duelist и Shadow. Stampede рекомендует зрителям.",
+        "after": "Уточнил личный старт в названии эфира: Bleed Cyclone на Master at Arms.",
+        "heading": "До релизного эфира",
         "change": "update",
-        "checkedAt": "2026-12-11",
+        "checkedAt": "2026-12-12",
         "urls": [
-          "https://www.youtube.com/watch?v=ntrQyKTqzbA"
+          "https://www.youtube.com/watch?v=ntrQyKTqzbA",
+          "https://www.twitch.tv/videos/2955523084"
         ]
       }
     },
@@ -20594,7 +20724,7 @@
       "lang": "en",
       "weight": null,
       "aliases": "talkativetri три талкатив три talkativetri",
-      "summary": "Стартует за Duelist → Master at Arms в Trade. Хочет сочетать булавы с формой медведя через талисман и Forge of the Molten One. Мечи с Worldcutter и Heat Mirage рассматривает как альтернативу.",
+      "summary": "В названии эфира указал Master at Arms с булавой, медведем и мечом. Порядок переходов пока не подтверждён.",
       "picks": [
         {
           "classId": "Duelist",
@@ -20620,6 +20750,15 @@
           "other_evidence": []
         },
         "sources": [
+          {
+            "kind": "resource",
+            "label": "Релизный эфир · 1.0",
+            "url": "https://www.youtube.com/watch?v=JViC8WuRhuc",
+            "date": "2026-12-12",
+            "note": "В названии эфира указал Master at Arms с булавой, медведем и мечом. Порядок переходов пока не подтверждён.",
+            "starterId": "bear-master-at-arms",
+            "starterLabel": "Релизный эфир"
+          },
           {
             "label": "Twitch · теория Mace Bear и мечей Master at Arms",
             "url": "https://www.twitch.tv/talkativetri/videos",
@@ -20708,13 +20847,14 @@
         "ssf": false
       },
       "review": {
-        "before": "Разбирает Master at Arms и Assassin. В подкасте о старте 1.0 выбор Duelist с Worldcutter озвучил его гость P4wnyhof. Собственный старт Tri пока не уточнён.",
-        "after": "Стартует за Duelist → Master at Arms в Trade. Хочет сочетать булавы с формой медведя через талисман и Forge of the Molten One. Мечи с Worldcutter и Heat Mirage рассматривает как альтернативу.",
+        "before": "Стартует за Duelist → Master at Arms в Trade. Хочет сочетать булавы с формой медведя через талисман и Forge of the Molten One. Мечи с Worldcutter и Heat Mirage рассматривает как альтернативу.",
+        "after": "В названии эфира указал Master at Arms с булавой, медведем и мечом. Порядок переходов пока не подтверждён.",
+        "heading": "До релизного эфира",
+        "change": "update",
+        "checkedAt": "2026-12-12",
         "urls": [
-          "https://www.twitch.tv/talkativetri/videos",
-          "https://www.youtube.com/watch?v=7LHjhyjkrNQ&t=464s"
-        ],
-        "heading": "До обновления 11 декабря"
+          "https://www.youtube.com/watch?v=JViC8WuRhuc"
+        ]
       },
       "audience": {
         "youtube": 63100,
@@ -22383,7 +22523,7 @@
       "lang": "ru",
       "weight": null,
       "aliases": "кордес кардес кордэс qordes",
-      "summary": "Анонсировал старт за Duelist на 11 декабря. До этого выбирал между Duelist и Shadow. Восхождение пока не уточнил.",
+      "summary": "Провёл эфир о своём старте дуэлистом. Основное умение и восхождение не уточнены.",
       "picks": [
         {
           "role": "start",
@@ -22406,6 +22546,13 @@
           "other_evidence": []
         },
         "sources": [
+          {
+            "kind": "resource",
+            "label": "Релизный эфир · 1.0",
+            "url": "https://www.youtube.com/watch?v=VJxgPySz6Ak",
+            "date": "2026-12-12",
+            "note": "Провёл эфир о своём старте дуэлистом. Основное умение и восхождение не уточнены."
+          },
           {
             "label": "Assassin и Infiltrator · сравнение",
             "url": "https://www.youtube.com/watch?v=0iQnWzsB-qU&t=714s",
@@ -22494,12 +22641,12 @@
       "poeMain": true,
       "review": {
         "before": "Анонсировал старт за Duelist на 11 декабря. До этого выбирал между Duelist и Shadow. Восхождение пока не уточнил.",
-        "after": "Анонсировал старт за Duelist на 11 декабря. До этого выбирал между Duelist и Shadow. Восхождение пока не уточнил.",
-        "heading": "До вечерней проверки 11 декабря",
+        "after": "Провёл эфир о своём старте дуэлистом. Основное умение и восхождение не уточнены.",
+        "heading": "До релизного эфира",
         "change": "update",
-        "checkedAt": "2026-12-11",
+        "checkedAt": "2026-12-12",
         "urls": [
-          "https://www.youtube.com/watch?v=0iQnWzsB-qU&t=714s"
+          "https://www.youtube.com/watch?v=VJxgPySz6Ak"
         ]
       }
     }
@@ -22540,8 +22687,19 @@
         "Worldcutter"
       ],
       "intro": "FGKorbyn21 начнёт за Knight с Cyclone и Worldcutter, затем перейдёт на Master at Arms.",
-      "route": "Сначала Bloodied Blade и Charged Slash. Во втором акте Knight даст Vaal Standard ради Blood Stance. В третьем после Blood Rage и Trial of Chaos автор сменит восхождение. Для смены после Trial of Chaos FGKorbyn21 закладывает 7 000 золота. Затем берёт Blood of the Arena и Manifold Master с Ruin.",
+      "route": "Сначала Bloodied Blade и Charged Slash. Во втором акте Knight даст Vaal Standard ради Blood Stance. В третьем после Blood Rage и Trial of Chaos автор сменит восхождение. Для смены после Trial of Chaos FGKorbyn21 закладывает 7 000 золота. Затем берёт Blood of the Arena и Manifold Master с Ruin. После старта FGKorbyn21 советует пока оставить Charged Slash из-за урона Cyclone.",
       "evidence": [
+        {
+          "author": "fgkorbyn21",
+          "kind": "opinion",
+          "text": "На стартовом эфире советует пока оставить Charged Slash: уроном раннего Cyclone недоволен. Это поправка к его предрелизному плану.",
+          "url": "https://www.youtube.com/watch?v=YbI8gRVWZ2Y",
+          "stage": "acts",
+          "fromAct1": false,
+          "patch": "1.0",
+          "date": "2026-12-12",
+          "materialTitle": "Стартовый эфир · 1.0"
+        },
         {
           "kind": "start",
           "stage": "acts",
@@ -22719,6 +22877,17 @@
       "evidence": [
         {
           "author": "dr3adful",
+          "kind": "start",
+          "text": "На релизном эфире выбрал Blade Plunge Knight для кампании. По гайду использует Earthrend оруженосца.",
+          "url": "https://www.youtube.com/watch?v=HzoH70oqD-g",
+          "stage": "acts",
+          "fromAct1": false,
+          "patch": "1.0",
+          "date": "2026-12-12",
+          "materialTitle": "Стартовый эфир · 1.0"
+        },
+        {
+          "author": "dr3adful",
           "kind": "test",
           "text": "Собственная запись боёв за Рыцаря с оруженосцем в акте V.",
           "url": "https://www.youtube.com/watch?v=OhLq_prsmn0",
@@ -22801,6 +22970,17 @@
       "route": "Для прокачки рассматривает Earthshatter, Forge Hammer и Infernal Cry. Позже планирует усилить оруженосца через Sturdy Ally и Brutus’ Lead Sprinkler. Срабатывание Molten Shower ещё предстоит проверить.",
       "evidence": [
         {
+          "author": "jorgenpoe",
+          "kind": "start",
+          "text": "Назвал свой релизный старт Squire Knight. План гайда — Earthshatter и Forge Hammer через силу.",
+          "url": "https://www.youtube.com/watch?v=zWg1BSpSyfA",
+          "stage": "acts",
+          "fromAct1": false,
+          "patch": "1.0",
+          "date": "2026-12-12",
+          "materialTitle": "Стартовый эфир · 1.0"
+        },
+        {
           "kind": "start",
           "stage": "acts",
           "fromAct1": true,
@@ -22860,8 +23040,19 @@
         "Master at Arms"
       ],
       "intro": "ronarray выбрал элементальную версию с Trinity и Master at Arms.",
-      "route": "Bloodied Blade и Charged Slash с первых уровней. В видео ronarray планирует Cyclone примерно на 23-м уровне и Worldcutter для боссов около 46-го. Это ориентиры автора. Первым в Master at Arms берёт Manifold Master.",
+      "route": "Bloodied Blade и Charged Slash с первых уровней. В видео ronarray планирует Cyclone примерно на 23-м уровне и Worldcutter для боссов около 46-го. Это ориентиры автора. Первым в Master at Arms берёт Manifold Master. Первым духом рекомендует Herald of Ash, с уровня 32 добавляет Blade Conduit перед Cyclone.",
       "evidence": [
+        {
+          "author": "ronarray",
+          "kind": "start",
+          "text": "На релизе играет Cyclone Master at Arms. На эфире дошёл в группе до Джаманры в конце акта II. По гайду до уровня 23 прокачивает Charged Slash, после 32 добавляет Blade Conduit для шокированной земли.",
+          "url": "https://www.youtube.com/watch?v=4L8m_oJEeSo",
+          "stage": "acts",
+          "fromAct1": false,
+          "patch": "1.0",
+          "date": "2026-12-12",
+          "materialTitle": "Стартовый эфир · 1.0"
+        },
         {
           "author": "ronarray",
           "kind": "guide",
@@ -24985,6 +25176,17 @@
       "route": "В первом акте берёт Charged Slash и Bloodied Blade. На 14-м уровне переходит на Ice Shot и со второго акта добавляет Snipe. Позже рассматривает Blood of the Arena.",
       "evidence": [
         {
+          "author": "jaytx",
+          "kind": "start",
+          "text": "На панели в акте III подтверждены Ice Shot, Snipe и Barrage. Стартовал на Bow Master at Arms, на эфире персонаж JayTX_BowMaster уже в акте III. Маршрут гайда: мечи в начале, Ice Shot с 14-го уровня, Snipe для боссов со второго акта.",
+          "url": "https://www.youtube.com/watch?v=LP9U8k71NYw",
+          "stage": "acts",
+          "fromAct1": false,
+          "patch": "1.0",
+          "date": "2026-12-12",
+          "materialTitle": "Стартовый эфир · 1.0"
+        },
+        {
           "kind": "start",
           "stage": "acts",
           "fromAct1": true,
@@ -25689,8 +25891,19 @@
         "Кровотечение"
       ],
       "intro": "KingKongor и CyclonDefinitiv выбрали Cyclone на Master at Arms. KingKongor начнёт с мечами. CyclonDefinitiv сомневается в радиусе и скорости зачистки по актам.",
-      "route": "У CyclonDefinitiv первым идёт Bloodied Blade с кровотечением. Переход на Cyclone и Worldcutter планирует после появления Blood Rage и Frenzy Charges. В запасе держит Permafrost Bolts и Fragmentation Rounds. KingKongor подтвердил только Cyclone с мечами.",
+      "route": "У CyclonDefinitiv первым идёт Bloodied Blade с кровотечением. Переход на Cyclone и Worldcutter планирует после появления Blood Rage и Frenzy Charges. В запасе держит Permafrost Bolts и Fragmentation Rounds. KingKongor уточнил выбор на релизном эфире: Bleed Cyclone.",
       "evidence": [
+        {
+          "author": "cyclondefinitiv",
+          "kind": "start",
+          "text": "На стартовом эфире подтвердил Cyclone Master at Arms. До перехода его гайд предлагает Bloodied Blade.",
+          "url": "https://www.youtube.com/watch?v=BOze0fao010",
+          "stage": "acts",
+          "fromAct1": false,
+          "patch": "1.0",
+          "date": "2026-12-12",
+          "materialTitle": "Стартовый эфир · 1.0"
+        },
         {
           "author": "cyclondefinitiv",
           "kind": "start",
@@ -25862,6 +26075,17 @@
       "evidence": [
         {
           "author": "yukidnk",
+          "kind": "start",
+          "text": "На эфире первого дня продолжает маршрут Knight → Master at Arms; в заголовке перечисляет Bloodied Blade, Charged Slash, Earthrend, Blade Plunge и Cyclone. Момент смены восхождения не установлен.",
+          "url": "https://www.youtube.com/watch?v=deR_tk4VblM",
+          "stage": "acts",
+          "fromAct1": false,
+          "patch": "1.0",
+          "date": "2026-12-12",
+          "materialTitle": "Стартовый эфир · 1.0"
+        },
+        {
+          "author": "yukidnk",
           "kind": "guide",
           "stage": "acts",
           "fromAct1": true,
@@ -25982,6 +26206,17 @@
       "intro": "Gamerbinu начнёт на Knight через Bleed Cyclone, заработает валюту и затем планирует перейти на Master at Arms.",
       "route": "В первом испытании берёт Knight ради Vaal Standard. В дальнейшем добавляет Squire. Поздний переход на Master at Arms отдельно от старта.",
       "evidence": [
+        {
+          "author": "gamerbinu",
+          "kind": "start",
+          "text": "На панели в акте III видны Perforate и Bloodied Blade. На релизном эфире дошёл до Игнагдук в Azak Bog, акт III (уровень зоны 40). Предрелизный выбор — Bleed Cyclone на Knight.",
+          "url": "https://www.youtube.com/watch?v=lneWcSAjMS0",
+          "stage": "acts",
+          "fromAct1": false,
+          "patch": "1.0",
+          "date": "2026-12-12",
+          "materialTitle": "Стартовый эфир · 1.0"
+        },
         {
           "kind": "start",
           "stage": "acts",
@@ -26700,6 +26935,17 @@
       "route": "Основной вариант — прокачка мечом. Резервный путь — арбалет с Permafrost Bolts и Fragmentation Rounds.",
       "evidence": [
         {
+          "author": "mas0ny11",
+          "kind": "start",
+          "text": "На эфире подтвердил Master at Arms. В гайде для старта берёт Bloodied Blade и Charged Slash для накопления Rage.",
+          "url": "https://www.twitch.tv/mas0ny1",
+          "stage": "acts",
+          "fromAct1": false,
+          "patch": "1.0",
+          "date": "2026-12-12",
+          "materialTitle": "Стартовый эфир · 1.0"
+        },
+        {
           "kind": "start",
           "stage": "acts",
           "fromAct1": false,
@@ -26790,6 +27036,17 @@
       "route": "Для Master at Arms рассматривает сочетание булав с талисманом. Мечи оставляет запасным вариантом.",
       "evidence": [
         {
+          "author": "talkativetri",
+          "kind": "start",
+          "text": "В названии эфира указал Master at Arms с булавой, медведем и мечом. Порядок переходов пока не подтверждён.",
+          "url": "https://www.youtube.com/watch?v=JViC8WuRhuc",
+          "stage": "acts",
+          "fromAct1": false,
+          "patch": "1.0",
+          "date": "2026-12-12",
+          "materialTitle": "Стартовый эфир · 1.0"
+        },
+        {
           "kind": "start",
           "stage": "acts",
           "fromAct1": false,
@@ -26864,6 +27121,28 @@
       "intro": "Lowepe выбрал Master at Arms для Bleed Cyclone.",
       "route": "В первом акте рассматривает Bloodied Blade, Perforate и Parry. Charged Slash оставляет в запасе. При нехватке урона по боссам допускает временного Knight до акта III. Для движения на Bleed Cyclone использует Rending Dash.",
       "evidence": [
+        {
+          "author": "kingkongor",
+          "kind": "start",
+          "text": "Уточнил личный старт в названии эфира: Bleed Cyclone на Master at Arms.",
+          "url": "https://www.youtube.com/watch?v=ntrQyKTqzbA",
+          "stage": "acts",
+          "fromAct1": false,
+          "patch": "1.0",
+          "date": "2026-12-12",
+          "materialTitle": "Стартовый эфир · 1.0"
+        },
+        {
+          "author": "lowepe",
+          "kind": "start",
+          "text": "В Дешаре на панели Bloodied Blade, Rending Dash, Parry и Perforate. На релизном эфире в Дешаре (акт II) с мечом. По гайду цель — Bleed Cyclone, Herald of Blood и Rending Dash. Точный момент перехода на Cyclone в эфире не установлен.",
+          "url": "https://www.twitch.tv/lowepe",
+          "stage": "acts",
+          "fromAct1": false,
+          "patch": "1.0",
+          "date": "2026-12-12",
+          "materialTitle": "Стартовый эфир · 1.0"
+        },
         {
           "author": "lowepe",
           "kind": "guide",
