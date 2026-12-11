@@ -10,7 +10,6 @@
  document.querySelectorAll('[data-icon]').forEach(s=>s.innerHTML=ico(s.dataset.icon));
  const classes={Duelist:'Duelist',Shadow:'Shadow',Warrior:'Warrior',Ranger:'Ranger',Witch:'Witch',Sorceress:'Sorceress',Monk:'Monk',Mercenary:'Mercenary',Druid:'Druid',Huntress:'Huntress'};
  const languages={ru:'Русский',en:'Английский',pl:'Польский',de:'Немецкий',ja:'Японский',zh:'Китайский',ko:'Корейский'};
- const flagFiles={ru:'ru',en:'gb',pl:'pl',de:'de',ja:'jp',zh:'cn',ko:'kr'};
  const roles={start:'Личный старт',lean:'Склоняется',recommend:'Советует',test:'Тестировал',endgame:'Поздний эндгейм',theory:'Теория',doubt:'Сомневается'};
  const modes={
   difficulty:{label:'Сложность',flag:'hc',options:{sc:'SC',hc:'HC'}},
@@ -249,7 +248,7 @@
   const who=multiLean?[...new Set(alternatives.map(p=>nameClass(p.classId)))].join(' / '):state.group==='spec'&&pick?.spec?[pick.classId,pick.spec,pick.build].filter(Boolean).join(' → '):pick?nameClass(pick.classId)||pick.archetypes[0]||pick.build:'';
   const status=multiLean?'Рассматривает':pick?roles[pick.role]:'Личный старт не подтверждён';
   const bookmarked=saved.has(c.id);
-  return '<article class="person" data-person="'+c.id+'"><div class="card-body"><div class="identity"><div class="avatar" aria-hidden="true">'+escape(c.name.slice(0,1))+'<img alt="" loading="lazy" width="46" height="46" src="assets/avatars/'+encodeURIComponent(c.handle.slice(1).toLowerCase())+'.webp"></div><div class="namebox"><div class="name-line"><span class="card-language" data-language="'+languages[c.lang]+'"><img src="assets/flags/'+flagFiles[c.lang]+'.svg" alt="'+languages[c.lang]+'"></span><button class="author-name" type="button" data-action="open" data-id="'+c.id+'" aria-label="Открыть профиль '+escape(c.name)+' · '+languages[c.lang]+'">'+escape(c.name)+'</button><button type="button" class="copy-name" data-action="copy-name" title="Скопировать имя" aria-label="Скопировать имя '+escape(c.name)+'">'+ico('copy')+'</button>'+window.AuthorDetail.modeBadges(c)+window.AuthorDetail.liveBadge(c.twitch)+'</div><div class="meta">'+catalogLinks(c)+'</div></div><button class="fav-btn" type="button" data-action="fav" data-id="'+c.id+'" aria-pressed="'+bookmarked+'" aria-label="'+(bookmarked?'Убрать из избранного':'В избранное')+' — '+escape(c.name)+'">'+ico('bookmark')+'</button></div>'+startHTML+(pick?.role==='start'?'':'<div class="card-pick">'+(who?'<span class="class-label" data-class="'+escape(pick.classId)+'">'+escape(who)+'</span>':'')+'<span class="role-label">'+escape(status)+'</span></div>')+'<p class="card-summary">'+escape(c.summary)+'</p></div>'+'</article>';
+  return '<article class="person" data-person="'+c.id+'"><div class="card-body"><div class="identity"><div class="avatar" aria-hidden="true">'+escape(c.name.slice(0,1))+'<img alt="" loading="lazy" width="46" height="46" src="assets/avatars/'+encodeURIComponent(c.handle.slice(1).toLowerCase())+'.webp"></div><div class="namebox"><div class="name-line">'+window.AuthorDetail.languageFlag(c)+'<button class="author-name" type="button" data-action="open" data-id="'+c.id+'" aria-label="Открыть профиль '+escape(c.name)+' · '+languages[c.lang]+'">'+escape(c.name)+'</button>'+window.AuthorDetail.modeBadges(c)+window.AuthorDetail.liveBadge(c.twitch)+'</div><div class="meta">'+catalogLinks(c)+'</div></div><button class="fav-btn" type="button" data-action="fav" data-id="'+c.id+'" aria-pressed="'+bookmarked+'" aria-label="'+(bookmarked?'Убрать из избранного':'В избранное')+' — '+escape(c.name)+'">'+ico('bookmark')+'</button></div>'+startHTML+(pick?.role==='start'?'':'<div class="card-pick">'+(who?'<span class="class-label" data-class="'+escape(pick.classId)+'">'+escape(who)+'</span>':'')+'<span class="role-label">'+escape(status)+'</span></div>')+'<p class="card-summary">'+escape(c.summary)+'</p></div>'+'</article>';
  }
  const collapsedGroups=new Set();
  function groupRows(list){
@@ -357,16 +356,6 @@
  $('workspace').addEventListener('click',e=>{
   const b=e.target.closest('[data-action]');if(!b)return;const {action,key,val,id}=b.dataset;
   if(action==='mode'){state[key]=state[key]===val?'':val;applySidebar()}
-  if(action==='copy-name'){
-   const name=b.previousElementSibling.textContent;
-   navigator.clipboard.writeText(name).then(()=>{
-    b.innerHTML=ico('verified');b.title='Скопировано';
-   },()=>{b.innerHTML=ico('x');b.title='Не удалось скопировать'}).finally(()=>{
-    clearTimeout(b.restoreIcon);
-    b.restoreIcon=setTimeout(()=>{b.innerHTML=ico('copy');b.title='Скопировать имя'},1200);
-   });
-   return;
-  }
   if(action==='toggle-group'){
    const group=$(b.getAttribute('aria-controls'));
    group.hidden=!group.hidden;

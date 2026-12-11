@@ -190,6 +190,11 @@
     b.addEventListener('click', action);
     return b;
   }
+  const flagFiles={ru:'ru',en:'gb',pl:'pl',de:'de',ja:'jp',zh:'cn',ko:'kr'};
+  function languageFlag({lang}) {
+    const language = labels.languages[lang];
+    return language ? '<span class="card-language" data-language="'+language+'"><img src="assets/flags/'+flagFiles[lang]+'.svg" alt="'+language+'"></span>' : '';
+  }
   function modeBadges({modes}) {
     return (modes?.hc ? '<span class="mode-badge mode-hc" title="Hardcore">HC</span>' : '') +
       (modes?.ssf ? '<span class="mode-badge mode-ssf" title="Solo Self-Found">SSF</span>' : '');
@@ -514,5 +519,5 @@
     if (state.dialog.open) state.dialog.close();
     cleanup(state);
   }
-  window.AuthorDetail = { twitchLogin, streamStatus, updateTwitch, open, close, authorLinks, sourceLink, liveBadge, modeBadges, fitNames };
+  window.AuthorDetail = { twitchLogin, streamStatus, updateTwitch, open, close, authorLinks, sourceLink, liveBadge, modeBadges, languageFlag, fitNames };
 })();

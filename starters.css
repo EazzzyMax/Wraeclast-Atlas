@@ -33,7 +33,7 @@
 .sb-author .author-links .ninja-logo{width:19px;height:19px}
 .sb-materials{display:grid;grid-template-columns:minmax(0,1fr);gap:4px;margin-top:8px}
 .sb-material-title{min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.sb-materials .acd-platform{display:flex;align-items:center;gap:8px;min-height:31px;min-width:0;max-width:100%;padding:3px 7px;border-radius:4px;font-size:.81rem;line-height:1.25;font-weight:550;text-decoration:none;color:var(--ink);background:color-mix(in srgb,var(--ink) 6%,transparent)}
+.sb-materials .acd-platform{display:flex;align-items:center;gap:8px;min-height:31px;min-width:0;max-width:100%;padding:3px 7px;border-radius:4px;font-size:.81rem;line-height:1.25;font-weight:550;text-decoration:none;color:var(--ink);background:rgb(126 179 224 / 11%)}
 .sb-materials .acd-platform:is(:hover,:focus-visible){background:color-mix(in srgb,var(--brand,var(--rust)) 18%,transparent)}
 .sb-materials .source-icon{margin:0;color:var(--brand,var(--muted));width:15px;height:15px}
 .sb-materials .service-youtube .source-icon{width:17px;height:17px}
@@ -108,3 +108,8 @@
 #sb-toolbar .sb-checks{margin:0}
 #sb-toolbar{padding-bottom:8px}
 @media(max-width:900px){#sb-toolbar .sb-checks{order:3;width:100%}}
+
+.sb-nick{display:flex;align-items:center;gap:5px;min-width:0}
+.sb-nick .card-language{width:21px;height:21px;margin-right:1px}
+.sb-nick .mode-badge{flex:none;white-space:nowrap}
+.sb-author-id:has(.sb-nick) small{margin-top:0;margin-left:68px}

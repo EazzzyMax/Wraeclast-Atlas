@@ -410,7 +410,7 @@ body {display:flex;flex-direction:column;min-height:100vh;min-height:100dvh}
 .name-line .card-language{display:inline-flex}
 .name-line .card-language img{border-radius:50%;object-fit:cover}
 .name-line .mode-badge{margin-left:5px;height:auto;padding:3px 6px 1px;font-size:12px;line-height:14px;border-radius:4px}
-.name-line .copy-name + .mode-badge{margin-left:10px}
+.name-line .author-name + .mode-badge{margin-left:10px}
 .name-line .live-badge{align-self:center}
 .name-line .author-name {width:auto;min-width:0;display:block;text-box:trim-both cap alphabetic}
 .name-line {min-height:1.2em}
@@ -447,9 +447,6 @@ a.live-badge:is(:hover,:focus-visible) {background:#8448dc;transform:scale(1.06)
 .person .author-links a:is(:hover,:focus-visible){background:color-mix(in srgb,var(--brand) 19%,transparent)}
 .with-count small{font:600 12px/1.15 system-ui;font-variant-numeric:tabular-nums}
 
-.copy-name{position:relative;z-index:2;flex:none;display:grid;place-items:center;width:24px;height:24px;padding:0;margin-left:4px;border:0;border-radius:4px;background:transparent;color:var(--muted)}
-.copy-name .svg-ico{width:15px;height:15px}
-.copy-name:is(:hover,:focus-visible){background:var(--hover);color:var(--rust-dark)}
 
 /* Hover highlights the button, while the bookmark keeps its state color. */
 [data-theme] .fav-btn[aria-pressed="false"],

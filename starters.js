@@ -40,7 +40,9 @@ window.Starters=(()=>{
     const url=new URL(location.href);url.searchParams.set('author',id);
     const person=people.get(id);
     const photo=avatar?'<img width="32" height="32" alt="" loading="lazy" src="assets/avatars/'+encodeURIComponent(person.handle.slice(1).toLowerCase())+'.webp">':'';
-    return '<a class="sb-author-name" data-author="'+esc(id)+'" href="'+esc(url.pathname+url.search)+'">'+photo+'<span>'+esc(person?.name||id)+'</span></a>';
+    const name = '<span>'+esc(person?.name||id)+'</span>';
+    const identity = avatar ? '<span class="sb-nick">'+window.AuthorDetail.languageFlag(person)+name+window.AuthorDetail.modeBadges(person)+'</span>' : name;
+    return '<a class="sb-author-name" data-author="'+esc(id)+'" href="'+esc(url.pathname+url.search)+'">'+photo+identity+'</a>';
   }
   function strength(e){return people.get(e.author)?.weight||0}
   function orderedEvidence(list){return [...list].sort((a,b)=>Number(b.patch==='1.0')-Number(a.patch==='1.0')||strength(b)-strength(a)||(b.date||'').localeCompare(a.date||''))}
