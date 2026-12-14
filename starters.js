@@ -3,7 +3,7 @@ window.Starters=(()=>{
   const roles={start:'Личный старт',guide:'Гайд',test:'Личный тест',opinion:'Мнение',theory:'Теория'};
   const stages={acts:'Кампания',maps:'Карты',bosses:'Боссы'};
   const defaults={buildQ:'',cls:[],spec:[],poe:false,live:false,play:false,difficulty:'',economy:'',act1:false,ownStart:false,ownTest:false};
-  const quick={act1:'Есть гайд с первого акта',ownStart:'Автор сам стартует',ownTest:'Есть личный тест'};
+  const quick={act1:'Есть гайд с первого акта',ownStart:'Автор сам стартовал',ownTest:'Есть личный тест'};
   const aliases={Duelist:'дуалист дуэлянт',Knight:'рыцарь',Shadow:'шадоу',Infiltrator:'инфильтратор',Cyclone:'циклон вихрь',Trap:'ловушка трапер траппер',Flicker:'фликер фликерстрайк',Squire:'оруженосец',Worldcutter:'ворлдкаттер'};
   const esc=v=>String(v??'').replace(/[&<>"']/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
   const norm=v=>String(v).toLowerCase().replaceAll('ё','е');
@@ -216,8 +216,8 @@ window.Starters=(()=>{
   function detail(b){
     releasePanel();masonry.disconnect();
     const first=mainSource(b),current=b.evidence.filter(exact),related=b.evidence.filter(e=>e.related&&e.patch==='1.0'),arch=b.evidence.filter(e=>e.patch!=='1.0');
-    const sections=[['Гайды и планеры',current.filter(e=>e.kind==='guide')],['Кто стартует и что говорят',current.filter(e=>['start','opinion','theory'].includes(e.kind))],['Что проверено',current.filter(e=>e.kind==='test')],['По отдельным умениям и смежным сборкам',related],['Материалы прошлых патчей',arch]];
-    root.innerHTML=linkTo('','Все стартеры','sb-back')+'<article class="sb-detail">'+identity(b)+'<h2 tabindex="-1">'+esc(b.title)+'</h2>'+(b.variants?.length>1?'':'<p class="sb-intro">'+esc(b.intro)+'</p>')+starterAuthors(b)+'<div class="sb-stats">'+counters(b)+'</div><section class="sb-route"><h3>Как стартовать</h3><p>'+(b.variants?b.variants.map(v=>'<strong>'+esc(v.spec||displayClass(v))+' · '+esc([...new Set(v.evidence.filter(exact).map(e=>people.get(e.author)?.name))].join(', '))+'</strong><br>'+esc(v.intro)+' '+esc(v.route)).join('</p><p>'):esc(b.route))+'</p>'+
+    const sections=[['Гайды и планеры',current.filter(e=>e.kind==='guide')],['Как прошёл старт',current.filter(e=>['start','opinion','theory'].includes(e.kind))],['Что проверено',current.filter(e=>e.kind==='test')],['По отдельным умениям и смежным сборкам',related],['Материалы прошлых патчей',arch]];
+    root.innerHTML=linkTo('','Все стартеры','sb-back')+'<article class="sb-detail">'+identity(b)+'<h2 tabindex="-1">'+esc(b.title)+'</h2>'+(b.variants?.length>1?'':'<p class="sb-intro">'+esc(b.intro)+'</p>')+starterAuthors(b)+'<div class="sb-stats">'+counters(b)+'</div><section class="sb-route"><h3>Прокачка и материалы</h3><p>'+(b.variants?b.variants.map(v=>'<strong>'+esc(v.spec||displayClass(v))+' · '+esc([...new Set(v.evidence.filter(exact).map(e=>people.get(e.author)?.name))].join(', '))+'</strong><br>'+esc(v.intro)+' '+esc(v.route)).join('</p><p>'):esc(b.route))+'</p>'+
       (first?'<div class="sb-primary">'+esc(people.get(first.author)?.name||first.author)+' · '+esc(roles[first.kind])+' '+source(first)+'</div>':'')+'</section>'+
       sections.map(([title,list])=>list.length?'<section><h3>'+title+'</h3>'+evidenceList(list)+'</section>':title==='Что проверено'?'<section><h3>'+title+'</h3><p>Для этой сборки в подборке пока нет записи личного теста 1.0.</p></section>':'').join('')+'</article>';
   }

@@ -2,13 +2,8 @@
   'use strict';
 
   const modes = [
-    ['start', 'Личный старт', 'Объявленный личный старт'],
-    ['lean', 'Склоняются', 'Предварительный выбор автора'],
-    ['recommend', 'Рекомендуют', 'Рекомендации зрителям'],
-    ['test', 'Пробовали', 'Собственный тест в 1.0'],
-    ['endgame', 'Эндгейм', 'Идеи для позднего эндгейма'],
-    ['theory', 'Теории', 'Идеи сборок до проверки в клиенте'],
-    ['doubt', 'Сомневаются', 'Сомнения и критика'],
+    ['start','Старт','На чём стартовали'],
+    ['current','Сейчас','Последний подтверждённый билд'],
   ];
 
   const classes = {
@@ -70,6 +65,7 @@
           byGroup.get(key).push(pick);
         }
       }
+      if (!byGroup.size) byGroup.set('', []);
       if (byGroup.size - Number(byGroup.has('')) > 0) namedCount += 1;
       for (const [key, picks] of byGroup) {
         if (!key) {
@@ -117,15 +113,15 @@
     let selected = options.classId || '';
     const authors = Array.isArray(creators) ? creators : [];
     const root = el('section', 'op-root');
-    root.setAttribute('aria-label', 'Карта мнений');
+    root.setAttribute('aria-label', 'Карта билдов');
     const head = el('header', 'op-head');
-    head.append(el('h2', 'op-title', 'Карта мнений'));
+    head.append(el('h2', 'op-title', 'Карта билдов'));
     const summary = el('p', 'op-summary');
     summary.setAttribute('aria-live', 'polite');
     head.append(summary);
     const modesBar = el('div', 'op-modes');
     modesBar.setAttribute('role','group');
-    modesBar.setAttribute('aria-label','Какие мнения показать');
+    modesBar.setAttribute('aria-label','Этап игры');
     const modeButtons = new Map();
     const panes = el('div', 'op-panes');
     for (const [key, label] of modes) {
@@ -180,7 +176,7 @@
       const rows = el('div', 'op-rows');
       const foot = el('p', 'op-foot');
       let footnote = 'Автор учитывается один раз для каждого ' + units[1] + '.';
-      if (role === 'start') footnote += ' Подтверждённый выбор ' + units[1] + ' есть у ' + namedCount + ' из ' + authors.length + '.';
+      footnote += ' Данные о выборе ' + units[1] + ' есть у ' + namedCount + ' из ' + authors.length + '.';
       foot.textContent = footnote;
 
       if (!entries.some(entry => entry[0] === selected)) selected = entries[0]?.[0] || '';
@@ -240,7 +236,7 @@
         drawAuthorList(group, side);
         const openCatalog = byArch ? options.showArchetype : options.showClass;
         if (typeof openCatalog === 'function') {
-          side.append(button('op-catalog-link', byArch ? 'Все мнения в каталоге' : 'Личные старты в каталоге', () => openCatalog(key)));
+          side.append(button('op-catalog-link', role==='current'?'Текущие билды в каталоге':'В каталоге за оба этапа', () => openCatalog(key)));
         }
       }
 

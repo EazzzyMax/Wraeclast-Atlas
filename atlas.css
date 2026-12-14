@@ -74,3 +74,26 @@ footer{border-top:1px solid var(--faint);margin-top:45px;color:#686356;font-size
 #filter-groups .check small{color:rgb(157 206 242 / 68%);font-variant-numeric:tabular-nums;flex:none;padding-right:2px}
 [data-theme=light] #filter-groups .check small{color:rgb(31 85 125 / 78%)}
 #filter-groups .check span{font-size:.81rem;line-height:1.15}
+/* Release snapshots share the author button's large click target. */
+#as-of {display:block;margin-top:3px;color:var(--muted);font-size:.8rem}
+#stage-filter {display:grid;grid-template-columns:1fr auto;align-items:center;gap:4px;padding:12px 3px 1px;cursor:pointer;font-size:.85rem;font-weight:600}
+#stage-filter input {appearance:none;grid-column:2;grid-row:1;width:32px;height:18px;border:1px solid var(--control-line);background:var(--faint);border-radius:1rem;margin:0;padding:2px;cursor:pointer}
+#stage-filter input::after {content:"";display:block;width:12px;height:12px;border-radius:50%;background:var(--muted)}
+#stage-filter input:checked {background:var(--gold);border-color:var(--gold)}
+#stage-filter input:checked::after {background:var(--paper);transform:translateX(14px)}
+#stage-hint {grid-column:1/-1;color:var(--muted);font-weight:400;font-size:.73rem;line-height:1.35}
+.build-stages {display:grid;margin-top:12px;gap:6px;grid-template-rows:1fr 1fr}
+.build-stage {display:grid;grid-template-columns:57px 1fr;gap:9px;align-items:center;min-height:48px}
+.build-stage+.build-stage {border-top:1px solid var(--faint);padding-top:6px}
+.stage-label {font-size:.79rem;line-height:1.5;color:var(--muted);font-weight:600}
+.current .stage-label {color:var(--rust-dark)}
+.stage-label time {display:block;font-variant-numeric:tabular-nums;font-weight:400;font-size:.72rem;color:var(--muted)}
+.stage-build {display:flex;align-items:center;gap:9px;min-width:0;line-height:1.37;font-size:.88rem;color:var(--body-copy);overflow-wrap:anywhere}
+.stage-build img {flex:none;border-radius:50%}
+.stage-build strong,.stage-build span {display:block}
+.stage-build strong {font-weight:600;color:var(--ink)}
+.stage-build span {font-size:.83rem}
+.no-build {color:var(--muted);font-weight:400}
+.stage-sources {display:flex;gap:.3rem 1rem;flex-wrap:wrap}
+@media(max-width:370px){.build-stage{grid-template-columns:48px 1fr}.stage-build{gap:6px}.stage-build img{width:26px;height:26px}}
+@media(max-height:560px){.filters.is-open{overflow-y:auto}.filters.is-open .filter-fields{flex:none;overflow-y:visible}}

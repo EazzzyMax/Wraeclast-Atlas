@@ -3,16 +3,16 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#090d11">
 <script src="theme.js?v=shadow1"></script>
-<title>Атлас стартеров — Path of Exile 2</title><meta name="description" content="Кого выбирают авторы к старту Path of Exile 2: классы, сборки, плейтесты и первоисточники.">
-<link rel="icon" href="brand.svg?v=cool1" type="image/svg+xml"><link rel="stylesheet" href="assets/fonts/fonts.css"><link rel="stylesheet" href="atlas.css?v=bars2"><link rel="stylesheet" href="detail.css"><link rel="stylesheet" href="opinions.css">
-<script defer src="detail.js?v=flags1"></script><script defer src="opinions.js?v=starts2"></script><link rel="stylesheet" href="starters.css?v=blue1"><script defer src="starters.js?v=flags1"></script><script defer src="atlas.js?v=flags1"></script>
+<title>Атлас стартеров — Path of Exile 2</title><meta name="description" content="На чём стартовали и чем играют авторы Path of Exile 2. Сравнение классов, билдов и источники.">
+<link rel="icon" href="brand.svg?v=cool1" type="image/svg+xml"><link rel="stylesheet" href="assets/fonts/fonts.css"><link rel="stylesheet" href="atlas.css?v=release14"><link rel="stylesheet" href="detail.css?v=release14"><link rel="stylesheet" href="opinions.css?v=release14">
+<script defer src="detail.js?v=release14"></script><script defer src="opinions.js?v=release14"></script><link rel="stylesheet" href="starters.css?v=release14"><script defer src="starters.js?v=release14"></script><script defer src="atlas.js?v=release14"></script>
 <link rel="stylesheet" href="theme.css?v=nickname1">
 </head>
 <body>
 <a class="skip" href="#workspace">К каталогу</a>
 <header class="masthead"><div class="wrap mastinner">
 <a class="brand" href="./" aria-label="Wraeclast Atlas, главная"><img src="brand.svg?v=cool1" width="39" height="39" alt=""><span>Wraeclast <b>Atlas</b></span></a>
-<nav class="topnav" aria-label="Разделы"><button type="button" id="nav-catalog" class="nav-item on" aria-pressed="true">Каталог авторов</button><button type="button" id="nav-map" class="nav-item" aria-pressed="false">Карта мнений</button><button type="button" id="nav-starters" class="nav-item" aria-pressed="false">Стартеры</button></nav>
+<nav class="topnav" aria-label="Разделы"><button type="button" id="nav-catalog" class="nav-item on" aria-pressed="true">Каталог авторов</button><button type="button" id="nav-map" class="nav-item" aria-pressed="false">Карта билдов</button><button type="button" id="nav-starters" class="nav-item" aria-pressed="false">Стартеры</button></nav>
 <div class="mast-actions">
 <button id="top-fav" type="button" class="saved" aria-pressed="false"><span data-icon="bookmark"></span><span>Избранное</span><b id="fav-count">0</b></button>
 <button id="theme-toggle" type="button" aria-label="Тёмная тема" aria-pressed="false" hidden>
@@ -24,7 +24,7 @@
 <main id="workspace" class="wrap workspace">
 
 <section id="catalog" aria-labelledby="catalog-title">
-<div class="catalog-head"><div class="headtitle"><h2 id="catalog-title">Каталог авторов</h2></div>
+<div class="catalog-head"><div class="headtitle"><h2 id="catalog-title">Каталог авторов</h2><span id="as-of"></span></div>
 <label class="searchbox"><span data-icon="search"></span><input id="q" type="search" placeholder="Автор, класс или умение" aria-label="Поиск по автору, классу или умению" autocomplete="off"><kbd>/</kbd></label></div>
 <div class="catalog-grid">
 <div id="filter-scrim" class="filter-scrim" hidden></div>
@@ -35,18 +35,19 @@
 <label class="check"><input type="checkbox" id="live"><span>Online</span><small id="live-count">…</small></label><small id="live-health" role="status"></small>
 <label class="check"><input type="checkbox" id="play"><span>Плейтест 1.0</span><small id="play-count"></small></label>
 <div class="mode-options" id="mode-options"></div>
+<label id="stage-filter" for="current"><input type="checkbox" role="switch" id="current" aria-describedby="stage-hint"><span>Только сейчас</span><small id="stage-hint">Класс и восхождение на старте или сейчас</small></label>
 </div>
 <div class="filter-fields" id="filter-groups"></div>
 <button class="filter-apply" id="apply-filters" type="button">Показать авторов</button>
 </aside>
 <div class="results">
 <div class="result-toolbar"><div id="result-count" class="result-count" role="status" aria-live="polite"></div><button class="mobile-filter" id="open-filters" type="button" aria-expanded="false" aria-controls="filters"><span data-icon="sliders"></span>Фильтры</button>
-<div class="toolbar-actions"><label class="compact-select"><span data-icon="sort"></span><select id="sort" aria-label="Сортировка"><option value="default">По умолчанию</option><option value="alpha">По алфавиту</option><option value="sources">По числу ссылок</option><option value="audience">По числу подписчиков</option></select></label><label class="compact-select"><span data-icon="group"></span><select id="group" aria-label="Группировка"><option value="none">Без групп</option><option value="language" selected>По языку</option><option value="class">По классу</option><option value="spec">По восхождению</option><option value="role">По позиции</option></select></label></div></div>
+<div class="toolbar-actions"><label class="compact-select"><span data-icon="sort"></span><select id="sort" aria-label="Сортировка"><option value="default">По умолчанию</option><option value="alpha">По алфавиту</option><option value="sources">По числу ссылок</option><option value="audience">По числу подписчиков</option></select></label><label class="compact-select"><span data-icon="group"></span><select id="group" aria-label="Группировка"><option value="none">Без групп</option><option value="language" selected>По языку</option><option value="class">По классу</option><option value="spec">По восхождению</option><option value="role">По этапу</option></select></label></div></div>
 <div id="active-filters" class="active-filters"></div><div id="cards"><p class="loading" role="status">Загружаем справочник…</p></div></div></div>
 </section>
 
 <section id="starters" hidden aria-label="Каталог стартеров"></section>
-<section id="map" hidden aria-label="Карта мнений"></section>
+<section id="map" hidden aria-label="Карта билдов"></section>
 </main>
 <footer><div class="wrap"><span>Wraeclast Atlas</span><span>Path of Exile 2 <b>·</b> 1.0</span><button id="to-top" type="button">Наверх</button></div></footer>
 <noscript>Для поиска и фильтрации авторов включите JavaScript. <a href="data.json">Скачать данные</a></noscript>

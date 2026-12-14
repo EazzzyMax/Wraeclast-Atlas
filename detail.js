@@ -132,7 +132,7 @@
   }
 
   const labels = {
-    roles: { start: 'Личный старт', lean: 'Рассматривает', recommend: 'Рекомендует', test: 'Тестировал', endgame: 'Поздний эндгейм', theory: 'Теория', doubt: 'Сомневается' },
+    roles: {start:'Старт',current:'Сейчас'},
     languages: { ru: 'Русский', en: 'Английский', de: 'Немецкий', pl: 'Польский', ja: 'Японский', zh: 'Китайский', ko: 'Корейский' },
     checks: {
       responded: 'Адрес доступен', invite_valid: 'Приглашение активно', restricted: 'Автопроверка ограничена',
@@ -245,42 +245,33 @@
     return hostname(url) + (u.pathname === '/' ? '' : u.pathname.replace(/\/$/, ''));
   }
   function overview(state) {
-    const c = state.creator, o = c.original || {};
+    const c = state.creator;
     const frag = document.createDocumentFragment();
-    if (c.summary) frag.append(el('p', 'acd-lead', c.summary));
-    frag.append(modeInfo(c));
-    if (c.review) {
-      const update = section(c.review.heading || 'По сравнению с 9 декабря');
-      update.append(el('p', '', c.review.before));
-      if (c.review.heading && c.review.urls.length) update.append(el('strong', '', 'Новые источники'));
-      if (c.review.after !== c.summary) update.append(el('p', '', c.review.after));
-      for (const url of c.review.urls) {
-        const item = o.sources.find(s => s.url === url);
-        if (item) {
-          const line = el('p');
-          line.append(anchor(item.label, url, 'acd-pick-source'));
-          update.append(line);
+    const box = section('Path of Exile 2 · 1.0');
+    for (const [key,label] of Object.entries(labels.roles)) {
+      const pick = c.picks.find(p=>p.role===key);
+      const row = el('div', 'acd-pick');
+      const role = el('span', 'acd-role', label);
+      role.dataset.role = key;
+      const info = el('div', 'acd-pick-info');
+      if (pick) {
+        const title = [pick.classId,pick.spec].filter(Boolean).join(' · ');
+        info.append(el('strong','',title || pick.build));
+        if (title && pick.build) info.append(el('span','',pick.build));
+        if (pick.note) info.append(el('span','',pick.note));
+        const links = el('div','stage-sources');
+        for (const source of pick.evidence) {
+          if (safeUrl(source.url)) links.append(anchor(source.label+(source.checked?' · проверено ':' · ')+source.date.slice(5).split('-').reverse().join('.'),source.url,'acd-pick-source'));
         }
-      }
-      frag.append(update);
+        info.append(links);
+      } else info.append(el('span','no-build','Нет подтверждения'));
+      row.append(role,info);
+      box.append(row);
     }
-    if (c.picks?.length) {
-      const box = section('Классы и билды');
-      for (const pick of c.picks) {
-        const p = el('div', 'acd-pick');
-        const role = el('span', 'acd-role', labels.roles[pick.role] || pick.role);
-        role.dataset.role = pick.role;
-        const info = el('div', 'acd-pick-info');
-        const title = [pick.classId, pick.spec].filter(Boolean).join(' · ');
-        if (title) info.append(el('strong', '', title));
-        const detail = pick.build || (pick.archetypes || []).join(' · ');
-        if (detail) info.append(el('span', '', detail));
-        if (safeUrl(pick.source)) info.append(anchor('Источник', pick.source, 'acd-pick-source'));
-        p.append(role, info);
-        box.append(p);
-      }
-      frag.append(box);
-    }
+    box.append(el('p','acd-limit','«Сейчас» — последний подтверждённый билд. Дата рядом со ссылкой относится к публикации, началу эфира или проверке снимка.'));
+    frag.append(box);
+    if (c.summary) frag.append(el('p','acd-lead',c.summary));
+    if (c.modes) frag.append(modeInfo(c));
     if(c.starterBuilds?.length){
       const box=section('В каталоге стартеров'), list=el('ul','acd-evidence');
       for(const build of c.starterBuilds){
@@ -290,25 +281,6 @@
       box.append(list);frag.append(box);
     }
 
-    if (o.prior_notes || o.limits) {
-      const notes = section('Архив на 9 декабря');
-      prose(notes, o.prior_notes);
-      if (o.limits) notes.append(el('p', 'acd-limit', o.limits));
-      frag.append(notes);
-    }
-    const pages = Array.from(new Set([...(o.prior_research_links || []).map(v => v.url), ...(o.profile_and_evidence_pages || [])].filter(Boolean)));
-    if (pages.length) {
-      const more = el('details', 'acd-extra');
-      more.append(el('summary', '', 'Материалы проверки · ' + pages.length));
-      const list = el('ul', 'acd-evidence');
-      for (const url of pages) {
-        const li = el('li');
-        li.append(anchor(knownPageLabel(url, o), url));
-        list.append(li);
-      }
-      more.append(list);
-      frag.append(more);
-    }
     return frag;
   }
   function fold(v) { return String(v || '').toLocaleLowerCase('ru').replace(/ё/g, 'е'); }
