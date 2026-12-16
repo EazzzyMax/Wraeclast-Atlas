@@ -113,3 +113,32 @@
 .sb-nick .card-language{width:21px;height:21px;margin-right:1px}
 .sb-nick .mode-badge{flex:none;white-space:nowrap}
 .sb-author-id:has(.sb-nick) small{margin-top:0;margin-left:68px}
+
+.sb-materials .acd-platform small {flex:none;margin-left:auto;color:var(--muted);font-size:.7rem}
+.sb-material-title {white-space:normal;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+#sb-toolbar select {font:inherit;font-size:.89rem;min-height:38px;cursor:pointer}
+@media(max-width:620px){
+ #sb-toolbar select {min-width:0;flex:1 1 40%}
+ #sb-toolbar .sb-checks label {flex-direction:row;align-items:center;line-height:1.25}
+ #sb-toolbar .sb-checks input {flex:none}
+}
+#sb-toolbar select {
+  appearance:none;
+  padding-right:2rem;
+  background-image:linear-gradient(45deg,transparent 50%,var(--muted) 50%),linear-gradient(135deg,var(--muted) 50%,transparent 50%);
+  background-position:calc(100% - 15px) center,calc(100% - 10px) center;
+  background-size:5px 5px;
+  background-repeat:no-repeat;
+}
+@container (max-width:345px) {
+ .sb-author-head {grid-template-columns:minmax(0,1fr);gap:3px}
+ .sb-author .author-links {justify-content:flex-start;margin-left:36px;max-width:calc(100% - 36px)}
+ .sb-author-id:has(.sb-nick) small {margin-left:67px}
+}
+@media (max-width:620px) {
+ #sb-toolbar {display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:.55rem}
+ #sb-toolbar select {width:100%;padding-left:.5rem;font-size:.82rem}
+ #sb-toolbar .sb-checks {grid-column:1/-1;order:3}
+ #sb-toolbar .mobile-filter {order:2;justify-self:start}
+ #sb-toolbar .reset {order:2;justify-self:end}
+}

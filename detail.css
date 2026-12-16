@@ -129,3 +129,8 @@ html.acd-lock { overflow: hidden; }
 @media(max-width:360px) { .acd-pick { grid-template-columns: 1fr; gap:.35rem; } }
 
 .acd-pick-source { width: fit-content; font-size: .83rem; }
+
+.acd-skill-set {margin:.55rem 0 .45rem}
+.acd-skill-set small {color:var(--muted);font-size:.79rem}
+.acd-skills {display:flex;flex-wrap:wrap;gap:5px;list-style:none;padding:0;margin:.38rem 0 0}
+.acd-skills li {padding:.22rem .48rem;border-radius:5px;background:color-mix(in srgb,var(--rust) 10%,transparent);font-size:.83rem;line-height:1.35}

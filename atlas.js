@@ -19,7 +19,7 @@
  const preferred=['skladic','fubgun','zizaran','poebota','dr3adful','madarapoe','jungroan','mistercop','kondyss','lowepe'];
  const nicks={alohaa:'алоха алохаа aloha alohaatwitch alohaatft ll566847#3765 монах виверна',kingkongor:'кингконгор кинг конгор конгор king kongor kongor KingKongor#1831',talamoana:'таламоана тала моана таламоан тала моан таламоана2 talamoana2 talamoan mrshock3d',ckaiba9:'скайба скаиба скарабей скарабеевы мысли скарабьи мысли scarab9 ckaiba9 skaiba skyba',magefist:'магeфист магефист мейджфист мейдж фист',mathilification:'матил матхил',jorgenpoe:'йорген джорген',aer0:'аэро аэрo',unclejay69:'анклджей анкл джей',forefinger404:'форфингер',asmodeusclips:'асмодеус',poebota:'поебота пое бота батон',fubgun:'фубган фубгун фабган фабгун',jungroan:'джангроан жангроан джангроуан',skladic:'складик',mistercop:'мистер коп мистеркоп коп',kingpinuwu:'кингпин',ronarray:'ронаррей',mordarim:'мордарим',zizaran:'зизаран зиз',madarapoe:'мадара',spicysushi:'спайси суши спайсисуши',ruetoo:'руету руэто руиту',cardiff:'кардифф кардиф',coldvision:'колдвижн колдвизион',dr3adful:'дредфул дредфулл dreadful',lowepe:'ловепе',kondyss:'кондис кондыс'};
  const terms={Duelist:'дуалист дуэлянт дуэлист дуелист',Shadow:'шадоу',Ranger:'рейнджер охотница с луком',Huntress:'huntress охотница амазонка',Knight:'рыцарь',Infiltrator:'инфильтратор',Assassin:'ассасин',Deadeye:'снайпер',Witch:'ведьма',Druid:'друид',Warrior:'вар воин',Mercenary:'наемник',Monk:'монах',Sorceress:'сорка',Ловушки:'траппер трапер трапы ловушки ловушками trap trapper traps',Мечи:'мечник мечами sword swords','Миньоны':'миньонщик приспешники summoner minions',Cyclone:'циклон вихрь',Тотемы:'тотемщик totems'};
- const stateDefault={tab:'catalog',build:'',buildClass:'',buildSpec:'',buildQ:'',act1:false,ownStart:false,ownTest:false,q:'',cls:[],spec:[],arch:'',current:false,live:false,play:false,poe:false,difficulty:'',economy:'',fav:false,sort:'default',group:'language',mapMode:'start',mapClass:'',mapAxis:'class'};
+ const stateDefault={tab:'catalog',build:'',buildClass:'',buildSpec:'',buildQ:'',buildSite:'',buildStage:'',act1:false,ownStart:false,ownTest:false,q:'',cls:[],spec:[],arch:'',current:false,live:false,play:false,poe:false,difficulty:'',economy:'',fav:false,sort:'default',group:'language',mapMode:'start',mapClass:'',mapAxis:'class'};
  const empty=()=>({...stateDefault});
  const escape=s=>String(s??'').replace(/[&<>"']/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
  const norm=s=>String(s??'').toLowerCase().replaceAll('ё','е').normalize('NFKC');
@@ -42,7 +42,7 @@
    if(!a||!count)continue;
    const number=document.createElement('small');
    number.textContent=new Intl.NumberFormat('en',{notation:'compact',maximumFractionDigits:1}).format(count);
-   const info=name+' · '+count.toLocaleString('ru-RU')+(key==='telegram'&&a.href.includes('t.me/+')?' участников':' подписчиков')+(key==='twitch'&&c.twitchAudienceDate?' · 14 декабря 2026':' · 11 декабря 2026');
+   const info=name+' · '+count.toLocaleString('ru-RU')+(key==='telegram'&&a.href.includes('t.me/+')?' участников':' подписчиков')+(key==='twitch'&&c.twitchAudienceDate?(' · '+new Intl.DateTimeFormat('ru',{day:'numeric',month:'long',year:'numeric'}).format(new Date(c.twitchAudienceDate+'T12:00:00'))):' · 11 декабря 2026');
    a.classList.add('with-count');a.title=info;a.setAttribute('aria-label',c.name+' · '+info);
    a.dataset.audience=info;
    a.append(number);
@@ -57,13 +57,16 @@
  }
  function readURL(){
   const params=new URLSearchParams(location.search),s=empty();
-  for(const k of ['q','sort','group','mapMode','mapClass','mapAxis','tab','build','buildClass','buildSpec','buildQ' ])if(params.has(k))s[k]=params.get(k);
+  for(const k of ['q','sort','group','mapMode','mapClass','mapAxis','tab','build','buildClass','buildSpec','buildQ','buildSite','buildStage' ])if(params.has(k))s[k]=params.get(k);
   for(const k of ['current','live','play','fav','act1','ownStart','ownTest'])s[k]=params.get(k)==='1';
   s.poe=['yes','1'].includes(params.get('poe'));
   for(const [key,mode] of Object.entries(modes)){
    const v=params.get(key);
    if(Object.hasOwn(mode.options,v))s[key]=v;
   }
+  if(s.tab==='guides')s.tab='starters';
+  if(!['guides','all','youtube','mobalytics','maxroll'].includes(s.buildSite))s.buildSite='';
+  if(!['acts','maps','update','general'].includes(s.buildStage))s.buildStage='';
   if(!['catalog','map','starters'].includes(s.tab))s.tab='catalog';
   for(const key of Object.keys(fields)){
    const valid=new Set(filterOptions(key).map(([value])=>value));
@@ -88,6 +91,7 @@
   for(const [k,v] of Object.entries(state)){
    const buildField=k.startsWith('build')||['act1','ownStart','ownTest'].includes(k);
    if(state.tab==='starters'&&!['tab','cls','spec','poe','live','play','difficulty','economy'].includes(k)&&!buildField||state.tab!=='starters'&&buildField)continue;
+   if(k==='tab'&&v==='starters'){u.searchParams.set('tab','guides');continue}
    if(Array.isArray(v)){for(const value of v)u.searchParams.append(k,value);continue}
    if(v!==stateDefault[k]&&v!=='')u.searchParams.set(k==='arch'?'direction':k,typeof v==='boolean'?'1':v);
   }
@@ -102,8 +106,8 @@
   return inScope(p,filters)&&(!filters.cls.length||filters.cls.includes(p.classId))&&
    (!filters.spec.length||filters.spec.includes(p.spec));
  }
- function searchText(c){
-  const words=[c.name,c.handle,c.aliases,c.original.topic,nicks[c.id]||'',c.summary,languages[c.lang],...c.picks.flatMap(p=>[p.classId,nameClass(p.classId),p.spec,p.build,roles[p.role],...p.archetypes,...[p.classId,p.spec,...p.archetypes].map(a=>terms[a]||'')])];
+ function searchText(c,current=false){
+  const words=[c.name,c.handle,c.aliases,c.original.topic,nicks[c.id]||'',current?'':c.summary,languages[c.lang],...c.picks.filter(p=>!current||p.role==='current').flatMap(p=>[p.classId,nameClass(p.classId),p.spec,p.build,...(p.skills||[]),roles[p.role],...p.archetypes,...[p.classId,p.spec,...p.archetypes].map(a=>terms[a]||'')])];
   return norm(words.join(' '));
  }
  function matchesAuthor(c,filters=state){
@@ -115,7 +119,7 @@
   if(filters.live && window.AuthorDetail.streamStatus.get(c.twitch)!==true)return false;
   if(filters.play&&c.original.prerelease_hands_on_poe2_1_0.status!=='yes')return false;
 
-  return filters.tab==='starters'||!filters.q.trim()||norm(filters.q).trim().split(/\s+/).every(t=>c.searchable.includes(t));
+  return filters.tab==='starters'||!filters.q.trim()||norm(filters.q).trim().split(/\s+/).every(t=>(filters.current?c.currentSearch:c.searchable).includes(t));
  }
  function isMatch(c){
   return matchesWith(c,state);
@@ -194,7 +198,7 @@
   ).join('');
   $('filter-groups').innerHTML=Object.entries(fields).map(([key,title])=>{
    const rows=filterOptions(key).map(([value,label],i)=>{
-    const file=value.toLowerCase().replaceAll(' ','-');
+    const file=({Invoker:'Monk',Chronomancer:'Sorceress'}[value]||value).toLowerCase().replaceAll(' ','-');
     const portrait='<img class="filter-portrait" alt="" src="assets/filter-portraits/'+escape(file)+'.webp?v=alpha10">';
     return '<label class="check" data-index="'+i+'"><input type="checkbox" data-field="'+key+'" value="'+escape(value)+'">'+portrait+'<span>'+escape(label)+'</span><small></small></label>';
    });
@@ -426,10 +430,10 @@
  }
  async function init(){
   try{
-   const r=await fetch('data.json?v=release14',{cache:'no-cache'});if(!r.ok)throw Error('data');const data=await r.json();
+   const r=await fetch('data.json?v=guides16',{cache:'no-cache'});if(!r.ok)throw Error('data');const data=await r.json();
    $('as-of').textContent='Срез на '+new Intl.DateTimeFormat('ru',{day:'numeric',month:'long'}).format(new Date(data.asOf+'T12:00:00'));
    creators=data.creators;loadFavorites();specs=[...new Set([...data.ascendancies,...creators.flatMap(c=>c.picks.map(p=>p.spec))].filter(Boolean))].sort();archs=[...new Set(creators.flatMap(c=>c.picks.flatMap(p=>p.archetypes)))].sort((a,b)=>a.localeCompare(b,'ru'));
-   creators.forEach((c,i)=>{c.order=i;c.totalAudience=(c.audience?.youtube??0)+(c.audience?.telegram??0)+(c.audience?.twitch??0);c.twitch=window.AuthorDetail.twitchLogin(c.original);c.searchable=searchText(c)});
+   creators.forEach((c,i)=>{c.order=i;c.totalAudience=(c.audience?.youtube??0)+(c.audience?.telegram??0)+(c.audience?.twitch??0);c.twitch=window.AuthorDetail.twitchLogin(c.original);c.searchable=searchText(c);c.currentSearch=searchText(c,true)});
    window.Starters.init($('starters'),data.starters||[],creators,classes,(patch,method='replaceState')=>{
     Object.assign(state,patch);writeURL(method);
    },openAuthor,data.videoStats,matchesAuthor,starterPanel,()=>mountFilters(originalGrid,toolbar,$('cards').parentElement));

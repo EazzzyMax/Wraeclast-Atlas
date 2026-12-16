@@ -258,6 +258,14 @@
         const title = [pick.classId,pick.spec].filter(Boolean).join(' · ');
         info.append(el('strong','',title || pick.build));
         if (title && pick.build) info.append(el('span','',pick.build));
+        if (pick.skills?.length) {
+          const set=el('div','acd-skill-set');
+          set.append(el('small','',pick.skillsLabel || 'Подтверждённые умения'));
+          const list=el('ul','acd-skills');
+          for (const name of pick.skills) list.append(el('li','',name));
+          set.append(list);
+          info.append(set);
+        }
         if (pick.note) info.append(el('span','',pick.note));
         const links = el('div','stage-sources');
         for (const source of pick.evidence) {
@@ -273,10 +281,10 @@
     if (c.summary) frag.append(el('p','acd-lead',c.summary));
     if (c.modes) frag.append(modeInfo(c));
     if(c.starterBuilds?.length){
-      const box=section('В каталоге стартеров'), list=el('ul','acd-evidence');
+      const box=section('Гайды и материалы автора'), list=el('ul','acd-evidence');
       for(const build of c.starterBuilds){
         const li=el('li'), a=el('a','',build.title);
-        a.href='?tab=starters&build='+encodeURIComponent(build.id);li.append(a);list.append(li);
+        a.href='?tab=guides&build='+encodeURIComponent(build.id);li.append(a);list.append(li);
       }
       box.append(list);frag.append(box);
     }
